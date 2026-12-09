@@ -1,5 +1,5 @@
 // 公開用のフォルダ dist/ を組み立てる。
-//  - 画面のファイル（index.html, app.js, engine.js, styles.css, manifest, icons/, sounds/, data/）を写す
+//  - 画面のファイル（index.html, app.js, engine.js, styles.css, manifest, icons/, sounds/, fonts/, movies/, data/）を写す
 //  - index.html と app.js が読み込むファイル名に版の印（?v=…）を付ける（ブラウザの一時保存に古い版が残っても、新しい画面は新しい計算を読む）
 //  - sw.js（サービスワーカー＝電波が弱くても開けるようにする裏方）に、保存しておくファイル一覧と版の印を書き込む
 //  - version.json に組み立てた日時と git のコミット（変更の番号）を書く
@@ -33,6 +33,7 @@ export function build(root, dist, { writeRootCopies = true } = {}) {
   cpSync(resolve(root, "icons"), resolve(dist, "icons"), { recursive: true });
   cpSync(resolve(root, "sounds"), resolve(dist, "sounds"), { recursive: true });   // デデデンボタンの曲
   cpSync(resolve(root, "fonts"), resolve(dist, "fonts"), { recursive: true });     // 丸い文字（アプリで使う文字だけに絞ったフォント）とライセンス
+  cpSync(resolve(root, "movies"), resolve(dist, "movies"), { recursive: true });   // いちばん下の絵と、押すと流れる動画
   cpSync(resolve(root, "data"), resolve(dist, "data"), { recursive: true });
 
   // 読み込み先に版の印を付ける（index.html → app.js / styles.css、app.js → engine.js）
@@ -49,7 +50,8 @@ export function build(root, dist, { writeRootCopies = true } = {}) {
   const iconFiles = readdirSync(resolve(root, "icons")).map(f => "./icons/" + f);
   const soundFiles = readdirSync(resolve(root, "sounds")).map(f => "./sounds/" + f);
   const fontFiles = readdirSync(resolve(root, "fonts")).filter(f => f.endsWith(".woff2")).map(f => "./fonts/" + f);
-  const precache = ["./", ...shell.map(f => "./" + f), ...iconFiles, ...soundFiles, ...fontFiles, ...dataFiles, "./version.json"];
+  const movieFiles = readdirSync(resolve(root, "movies")).map(f => "./movies/" + f);
+  const precache = ["./", ...shell.map(f => "./" + f), ...iconFiles, ...soundFiles, ...fontFiles, ...movieFiles, ...dataFiles, "./version.json"];
 
   const sw = fill("sw.template.js", readFileSync(resolve(root, "sw.template.js"), "utf8"), [
     ["__VERSION__", version],

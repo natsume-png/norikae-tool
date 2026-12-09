@@ -12,6 +12,10 @@
 //       前の版の出し方：git archive <コミット> | tar -x -C <空のフォルダ> のあと、node <そのフォルダ>/scripts/serve.mjs 8081
 //       差の数字は目安。丸い文字にする前の版（b0eeb45 まで）は、この作業場に入っている代わりの文字で出るので、
 //       iPhone の文字とは数字や記号の幅が違う（行の折り返しが1行ずれることがある）。
+//   node scripts/look.cjs movie [出すフォルダ]
+//       いちばん下の絵を押して、動画が流れるか・終わると絵に戻るか・流れているあいだに押すと止まるかを見る。
+//       出すフォルダを書くと、押す前・回っている場面・爆発の場面・終わったあとの写真も撮る。
+//       見られるのは、この作業場のブラウザ（Chromium）での動きだけ。iPhone の Safari での動きと音は、実機で見てもらう。
 //
 // 今の版のアドレスは、環境変数 BASE で変えられる（何も書かなければ http://localhost:8080/）。
 // 横幅 402 は夏目さんの iPhone の画面の横幅（夏目さんの画面の写真が横 1206 画素＝402 の3倍）。
@@ -93,7 +97,7 @@ async function overflow() {
         const out = [];
         const de = document.documentElement;
         if (de.scrollWidth > de.clientWidth) out.push(`ページ全体 ${de.scrollWidth}>${de.clientWidth}`);
-        for (const el of document.querySelectorAll(".card,.gtt,.opts,.opt,.medal-box,.tabs button,.seg,.ctrl,details,.gtt table,.gtt-btn,header,.route,.leg,.same-item")) {
+        for (const el of document.querySelectorAll(".card,.gtt,.opts,.opt,.medal-box,.tabs button,.seg,.ctrl,details,.gtt table,.gtt-btn,header,.route,.leg,.same-item,.chon")) {
           if (!el.offsetParent) continue;
           const rc = el.getBoundingClientRect();
           if (rc.right > de.clientWidth + 0.5 || rc.left < -0.5) out.push(`${el.className || el.tagName} が画面の外 ${Math.round(rc.left)}..${Math.round(rc.right)}`);
@@ -147,10 +151,47 @@ async function compare(oldBase, width) {
   console.log("いちばん大きい差（一覧全体の高さは除く）", worst, "px（横幅", width + "）");
 }
 
+// いちばん下の絵と動画。時計は止めない（止めると動画が進まない）
+async function movie(out) {
+  if (out) fs.mkdirSync(out, { recursive: true });
+  const b = await chromium.launch(JA);
+  const ctx = await b.newContext({ viewport: { width: 402, height: 874 }, deviceScaleFactor: 2, timezoneId: "Asia/Tokyo", locale: "ja-JP", serviceWorkers: "block" });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on("pageerror", e => errors.push(e.message));
+  await page.goto(BASE, { waitUntil: "load" });
+  await page.waitForFunction(() => document.querySelector("#status") && document.querySelector("#status").textContent === "");
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  const st = () => page.evaluate(() => { const f = document.getElementById("chonFrame"), v = document.getElementById("chonVideo"); return { 流れている: f.classList.contains("on"), 位置: +v.currentTime.toFixed(2), 止まっている: v.paused, 読めた動画: v.src.slice(0, 5), 文: document.getElementById("chonMsg").hidden ? "" : document.getElementById("chonMsg").textContent }; });
+  const on = (yes, sec = 0) => page.waitForFunction(([y, s]) => document.getElementById("chonFrame").classList.contains("on") === y && document.getElementById("chonVideo").currentTime >= s, [yes, sec], { timeout: 15000 });
+  const shot = async name => { if (out) await page.screenshot({ path: `${out}/movie-${name}.png` }); };
+  await page.waitForFunction(() => document.getElementById("chonVideo").src.startsWith("blob:"), null, { timeout: 15000 });
+  await page.waitForTimeout(400);
+  const size = await page.evaluate(() => { const r = document.getElementById("chonFrame").getBoundingClientRect(), i = document.querySelector("#chonFrame img").getBoundingClientRect(); return `枠 ${Math.round(r.width)}×${Math.round(r.height)}、絵 ${Math.round(i.width)}×${Math.round(i.height)}、絵の下のふちからページのいちばん下まで ${Math.round(document.documentElement.scrollHeight - (r.bottom + scrollY))}px`; });
+  console.log("押す前　", JSON.stringify(await st()), size);
+  await shot("1-before");
+  const t0 = Date.now();
+  await page.click("#chonBtn");
+  await on(true);
+  console.log("押した　", JSON.stringify(await st()), "押してから流れだすまで", Date.now() - t0, "ミリ秒");
+  await on(true, 3.5); await shot("2-kurukuru");
+  await on(true, 6.3); await shot("3-bon");
+  await on(false);
+  console.log("終わった", JSON.stringify(await st()), "押してから", ((Date.now() - t0) / 1000).toFixed(1), "秒");
+  await page.waitForTimeout(600); await shot("4-after");
+  await page.click("#chonBtn"); await on(true, 1);
+  await page.click("#chonBtn"); await page.waitForTimeout(500);
+  console.log("もう一度押して、流れている途中で押した", JSON.stringify(await st()));
+  console.log("エラー", errors.length ? errors.join(" / ") : "なし");
+  await b.close();
+  if (errors.length) process.exitCode = 1;
+}
+
 (async () => {
   const [cmd, a, b, c] = process.argv.slice(2);
   if (cmd === "shots" && a) await shots(a, Number(b || 402), c || "light");
   else if (cmd === "overflow") await overflow();
   else if (cmd === "compare" && a) await compare(a, Number(b || 402));
-  else console.log("使い方は、このファイルのいちばん上の説明を見る（shots・overflow・compare）");
+  else if (cmd === "movie") await movie(a);
+  else console.log("使い方は、このファイルのいちばん上の説明を見る（shots・overflow・compare・movie）");
 })();

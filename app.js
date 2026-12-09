@@ -583,7 +583,7 @@ async function main() {
   renderAll();
   document.addEventListener("visibilitychange", () => { if (!document.hidden) renderDay(); });
 }
-main();
+const mainDone = main();   // 画面が出そろったあとに始めたいこと（いちばん下の動画の読み込み）が、これを待つ
 
 // ---- デデデンボタン・和風ボタン（夏目さん 2026-11-14・11-17。曲は夏目さんの鼻歌から作ったもの）----
 // どのタブでも時刻の右に出る（和風が上、デデデンが下）。押すと頭から鳴り、子豚とカエルのクッションに雷が落ちる絵
@@ -636,6 +636,7 @@ for (const s of SOUNDS) {
   s.audio.addEventListener("timeupdate", () => { if (ddNow === s && s.audio.currentTime >= s.showSec) ddClose(); });
   buttons.forEach(b => b.addEventListener("click", () => {
     for (const o of SOUNDS) if (o !== s && o.audio) o.audio.pause();   // 鳴らすのは1つだけ
+    chonStop();                                                        // いちばん下の動画が流れていたら止める
     ddNow = s;
     if (!s.audio.src) s.audio.src = s.url;
     try { s.audio.currentTime = 0; } catch (e) {}
@@ -647,6 +648,97 @@ for (const s of SOUNDS) {
 const ddStop = () => { if (ddNow) ddNow.audio.pause(); ddClose(); };
 ddShow.addEventListener("click", ddStop);
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !ddShow.hidden) ddStop(); });
+
+// ---- いちばん下の絵と動画（夏目さん 2026-12-10 3:24：「この動画を載せてください。まずは絵が出てます。子豚がだんせいの鼻をちょんってしてる絵です。
+//      で、そこをタップするとこの動画が流れる」。場所は、いちばん下の草むらの飾りのところ）----
+// 絵（movies/kobuta-chon.jpg）は、動画（movies/kobuta-chon.mp4。8秒、音あり）のはじめの場面。
+// 絵を押すと、その場で動画が頭から流れる。終わると絵に戻る。流れているあいだに押すと、止まって絵に戻る。
+// 動画は、デデデンの曲と同じように、先に丸ごと読み込んで（blob＝メモリの中の写し）から流す。iPhone の Safari は動画を
+// 「一部だけ読む」要求で少しずつ読もうとするが、裏方（sw.js）が保存してある丸ごとの動画を返すと流れないことがあるため。
+// 読み込むのは、絵が画面に近づいたとき（いちばん下まで見ないときは読み込まない）。裏方が保存したあとは、電波が無くても流れる。
+const chonFrame = $("chonFrame"), chonBtn = $("chonBtn"), chonVideo = $("chonVideo"), chonMsg = $("chonMsg");
+const CHON = { movie: "./movies/kobuta-chon.mp4", pic: "./movies/kobuta-chon.jpg" };
+const CHON_LABEL = { go: "子豚の動画を流す", stop: "子豚の動画を止める" };
+let chonWait = null;      // 動画の読み込み（Promise。読めたら video に入る）
+let chonWant = false;     // 押されて、流そうとしている・流しているあいだ true
+let chonMsgTimer = 0;
+function chonLoad() {
+  if (!chonWait) {
+    chonVideo.poster = CHON.pic;   // 動画の1こまめが出るまでのあいだも、同じ絵が見えるように
+    chonWait = fetch(CHON.movie)
+      .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.blob(); })
+      .then(b => { chonVideo.src = URL.createObjectURL(b.slice(0, b.size, "video/mp4")); })
+      .catch(e => { chonWait = null; throw e; });   // 読めなかったら、次に呼ばれたときにやり直す
+    chonWait.catch(() => {});
+  }
+  return chonWait;
+}
+function chonSay(text) {
+  clearTimeout(chonMsgTimer);
+  chonMsg.textContent = text;
+  chonMsg.hidden = false;
+  chonMsgTimer = setTimeout(() => { chonMsg.hidden = true; }, 6000);
+}
+function chonGo() {       // 頭から流す（動画が読めているとき）
+  if (chonVideo.error) chonVideo.load();   // 前に流せなかったあとは、読み直してから
+  try { chonVideo.currentTime = 0; } catch (e) {}
+  const p = chonVideo.play();
+  if (p && p.catch) p.catch(e => {
+    const name = e && e.name;
+    // AbortError＝流しはじめる前に止めた・読み直した。NotSupportedError＝動画を読めなかった（下の error のところで、じかの住所に切り替える）
+    if (!chonWant || name === "AbortError" || name === "NotSupportedError") return;
+    chonStop();
+    // NotAllowedError＝ブラウザが「押したその場」と見なさなかった（読み込みを待ってから流そうとしたとき）。動画はもう読めているので、次は押せばすぐ流れる
+    if (name === "NotAllowedError") chonSay("もう一度押してな。");
+  });
+}
+function chonStop() {     // 止めて、絵に戻す
+  chonWant = false;
+  chonFrame.classList.remove("on", "wait");
+  chonBtn.setAttribute("aria-label", CHON_LABEL.go);
+  if (!chonVideo.paused) chonVideo.pause();
+}
+chonBtn.addEventListener("click", () => {
+  clearTimeout(chonMsgTimer); chonMsg.hidden = true;
+  if (chonWant) { chonStop(); return; }   // 流れているあいだ（読み込みを待っているあいだ）に押したら、止める
+  chonWant = true;
+  ddStop();                               // デデデン・和風が鳴っていたら止める
+  if (chonVideo.src) { chonGo(); return; }
+  // 動画がまだ読めていない：読めしだい流す。iPhone の Safari は「押したその場で呼んだ play」しか音を出させてくれないので、
+  // ここで1回 play を呼んでおく（中身が無いので何も流れないが、この video は「押して流したもの」と覚えてもらえて、あとから流せる）
+  chonFrame.classList.add("wait");
+  const p = chonVideo.play();
+  if (p && p.catch) p.catch(() => {});
+  chonLoad().then(() => { if (chonWant) chonGo(); },
+    () => { if (chonWant) { chonStop(); chonSay("動画を読み込めへんかった。電波のあるところで、もう一度押してな。"); } });
+});
+chonVideo.addEventListener("playing", () => {
+  if (!chonWant) { chonVideo.pause(); return; }
+  chonFrame.classList.remove("wait"); chonFrame.classList.add("on");
+  chonBtn.setAttribute("aria-label", CHON_LABEL.stop);
+});
+chonVideo.addEventListener("ended", chonStop);
+// イヤホンを抜いた、ほかの音が鳴りだした、などで端末のほうが止めたとき
+chonVideo.addEventListener("pause", () => { if (chonFrame.classList.contains("on") && !chonVideo.ended) chonStop(); });
+// メモリの中の写し（blob）から流せなかったとき：1回だけ、動画の住所からじかに流してみる
+// （裏方が、保存してある動画を「一部だけ」の形で返せるようにしてある）。それでも流せなければ、絵の上に文を出す
+let chonDirect = false;
+chonVideo.addEventListener("error", () => {
+  if (!chonDirect && chonVideo.src.startsWith("blob:")) {
+    chonDirect = true;
+    chonVideo.src = CHON.movie;
+    if (chonWant) chonGo();
+    return;
+  }
+  if (chonWant) { chonStop(); chonSay("動画を流せへんかった。もう一度押してみてな。"); }
+});
+document.addEventListener("visibilitychange", () => { if (document.hidden) chonStop(); });   // ほかのアプリに切り替えたら止める
+// 絵が、画面の下のふちから300pxのところまで近づいたら、動画を読み込む。見はじめるのは、時刻表が読めてカードが出そろったあと
+// （その前はページが短く、絵が画面のすぐ下にあるので、開いただけで読み込んでしまう）
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); chonLoad().catch(() => {}); } }, { rootMargin: "300px 0px" });
+  mainDone.finally(() => requestAnimationFrame(() => io.observe(chonFrame)));
+}
 
 // ---- 版の表示（画面のいちばん下。「この版」が新しいか、ここで分かる）----
 fetch("./version.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(v => {

@@ -28,9 +28,12 @@ html{-webkit-text-size-adjust:100%;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;font-weight:500;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
   padding-top:max(12px,env(safe-area-inset-top,0px));padding-bottom:0}
-/* ページのいちばん下の、草むらの飾り（左下と右下） */
+/* ページのいちばん下の、草むらの飾り（左下と右下）。
+   上の余白をマイナスにして、いちばん下の絵（.chon-box）のうしろへもぐりこませてある：絵の下のふちが、ページのいちばん下から46px上に来る
+   （草むらのいちばん高いところは下から60pxなので、草むらの頭が絵のうしろに少し隠れる）。
+   iPhone のホーム画面から開いたときの下の余白（safe-area-inset-bottom）のぶんも同じだけ引くので、絵と草むらの重なり方はどの開き方でも同じ */
 body::after{content:"";display:block;height:calc(104px + env(safe-area-inset-bottom,0px));pointer-events:none;
-  margin:14px calc(-1 * max(16px,env(safe-area-inset-right,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  margin:calc(-58px - env(safe-area-inset-bottom,0px)) calc(-1 * max(16px,env(safe-area-inset-right,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 80'%3E %3Cg fill='%237fb85e'%3E%3Ccircle cx='40' cy='58' r='38'/%3E%3Ccircle cx='92' cy='66' r='32'/%3E%3Ccircle cx='-2' cy='70' r='30'/%3E%3C/g%3E %3Cg fill='%239ccd77'%3E%3Ccircle cx='128' cy='78' r='24'/%3E%3Ccircle cx='66' cy='84' r='28'/%3E%3Ccircle cx='164' cy='88' r='20'/%3E%3Ccircle cx='14' cy='88' r='22'/%3E%3C/g%3E %3Cg fill='%23c3e39f'%3E%3Ccircle cx='30' cy='38' r='3.2'/%3E%3Ccircle cx='55' cy='50' r='2.6'/%3E%3Ccircle cx='95' cy='50' r='2.6'/%3E%3Ccircle cx='120' cy='66' r='2.2'/%3E%3C/g%3E %3C/svg%3E") left bottom/190px auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 80'%3E %3Cg fill='%237fb85e'%3E%3Ccircle cx='118' cy='60' r='36'/%3E%3Ccircle cx='164' cy='70' r='28'/%3E%3C/g%3E %3Cg fill='%239ccd77'%3E%3Ccircle cx='70' cy='80' r='26'/%3E%3Ccircle cx='110' cy='88' r='26'/%3E%3Ccircle cx='32' cy='90' r='18'/%3E%3Ccircle cx='150' cy='90' r='22'/%3E%3C/g%3E %3Cg fill='%23c3e39f'%3E%3Ccircle cx='126' cy='42' r='3'/%3E%3Ccircle cx='102' cy='56' r='2.4'/%3E%3Ccircle cx='66' cy='66' r='2.2'/%3E%3C/g%3E %3C/svg%3E") right bottom/160px auto no-repeat}
 .wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
 /* 行の切れ目が言葉の途中に来ないようにする囲み（この中では折り返さない） */
@@ -188,6 +191,29 @@ details li::marker{color:#9ccd77}
 .stay{background:var(--warn-soft);color:var(--ink);border-radius:16px;padding:8px 12px;font-size:13px;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:3.55em 1fr;gap:4px 6px;align-items:baseline}
 .stay .t{font-weight:800;font-size:15px}
 .status{font-size:13px;color:var(--sub);text-align:center}
+/* いちばん下の絵（夏目さんの動画のはじめの場面。夏目さん 2026-12-10：「画面の一番下、左と右に緑色のまるで樹木のような絵が描いてある部分があるよね。
+   そこにこの絵を入れてほしい」「そこをタップするとこの動画が流れる」）。押すと、その場で動画が流れる。
+   白いふちの写真のように置く。下の草むらの飾り（body::after）を絵のうしろへもぐりこませてあるので、絵が草むらに立っているように見える。
+   絵（img）が箱の大きさを決め、動画（video）はその上にぴったり重ねてある（流れているあいだだけ見える）。
+   いちばん上に、何も描いていないボタン（.chon-btn）を重ねてあり、押すのはこのボタン */
+.chon-box{position:relative;z-index:1;margin-top:2px}
+.chon{position:relative;border:4px solid var(--card);border-radius:20px;overflow:hidden;isolation:isolate;background:var(--chiyoda-soft);
+  box-shadow:0 2px 0 rgba(122,96,48,.2),0 10px 22px rgba(122,96,48,.16);transition:transform .12s}
+.chon img{display:block;width:100%;height:auto;border-radius:16px;pointer-events:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.chon video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:16px;pointer-events:none;opacity:0;transition:opacity .35s}
+.chon.on video{opacity:1;transition:none}
+.chon-btn{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;margin:0;padding:0;border:0;border-radius:16px;background:transparent;cursor:pointer;
+  -webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+.chon:has(.chon-btn:active){transform:scale(.985)}
+.chon-btn:focus-visible{outline:0;box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 6px var(--chiyoda)}
+/* 押したのに動画がまだ読めていないときだけ出る、くるくる回る輪（0.3秒たっても読めていないときに出る） */
+.chon.wait::after{content:"";position:absolute;z-index:1;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:5px solid rgba(255,254,249,.95);border-top-color:var(--chiyoda);
+  background:rgba(255,254,249,.35);box-shadow:0 2px 10px rgba(58,43,32,.35);pointer-events:none;opacity:0;animation:chonMawaru .8s linear infinite,chonDeru .2s .3s forwards}
+@keyframes chonMawaru{to{transform:rotate(360deg)}}
+@keyframes chonDeru{to{opacity:1}}
+/* 動画を読み込めなかったときの知らせ（絵の下のほうに重ねて出す。数秒で消える） */
+.chon-msg{position:absolute;z-index:3;left:12px;right:12px;bottom:12px;margin:0;padding:8px 12px;border-radius:14px;background:rgba(255,254,249,.96);color:var(--ink);font-size:14px;font-weight:700;line-height:1.5;text-align:center;box-shadow:var(--sh-up);pointer-events:none}
+@media (prefers-reduced-motion: reduce){.chon{transition:none}.chon:has(.chon-btn:active){transform:none}.chon video{transition:none}}
 .update{background:var(--chiyoda-soft);border:1.5px solid var(--leaf-edge);border-radius:16px;padding:10px 12px;font-size:15px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .update[hidden],[hidden]{display:none}
 .update button{font:inherit;font-weight:800;padding:8px 14px;min-height:44px;border-radius:999px;border:1.5px solid var(--chiyoda);background:var(--card);color:var(--ink);box-shadow:var(--sh)}

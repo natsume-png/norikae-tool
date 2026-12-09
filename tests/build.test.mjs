@@ -3,7 +3,7 @@
 // 裏方（サービスワーカー）が一度も動いてへんかった。二度と起きんように、組み立てた結果を実際に動かして確かめる。
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { readFileSync, existsSync, mkdtempSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -50,6 +50,9 @@ test("組み立て：sw.js は読み込みで落ちず、install / activate / fe
   // 丸い文字のフォント（3つの太さ）。ライセンスの文書は dist に写すが、保存一覧には入れない
   for (const w of ["Medium", "Bold", "ExtraBold"]) assert.ok(PRECACHE.includes(`./fonts/MPLUSRounded1c-${w}.woff2`), `フォント（${w}）が保存一覧に無い`);
   assert.ok(existsSync(join(dist, "fonts/OFL.txt")), "フォントのライセンスの文書が dist に無い");
+  // いちばん下の絵と、押すと流れる動画
+  assert.ok(PRECACHE.includes("./movies/kobuta-chon.jpg"), "いちばん下の絵が保存一覧に無い");
+  assert.ok(PRECACHE.includes("./movies/kobuta-chon.mp4"), "いちばん下の動画が保存一覧に無い");
   for (const u of PRECACHE) {
     const f = u === "./" ? "./index.html" : u;
     assert.ok(existsSync(join(dist, f)), `${u} が dist に無い`);
@@ -119,6 +122,76 @@ test("組み立て：文字のフォントは、保存してあればネット�
   assert.equal(calls, 1);
   assert.equal(await respond(req, async () => { calls++; throw new Error("ネットは使わないはず"); }), font);   // 2回めは保存から
   assert.equal(calls, 1);
+});
+
+test("組み立て：いちばん下の絵と動画（movies/）も、保存してあればネットに確かめずにすぐ返す", async () => {
+  const { listeners, sandbox } = runSw();
+  const store = new Map();
+  sandbox.caches = { open: async () => ({ put: async (req, res) => { store.set(req.url, res); }, match: async req => store.get(req.url) || undefined }) };
+  const respond = async (req, fetchImpl) => {
+    sandbox.fetch = fetchImpl;
+    let out;
+    listeners.fetch({ request: req, respondWith: p => { out = p; } });
+    return out;
+  };
+  for (const name of ["kobuta-chon.mp4", "kobuta-chon.jpg"]) {
+    const req = { method: "GET", url: "https://example.test/norikae-tool/movies/" + name };
+    const body = { ok: true, status: 200, body: name, clone() { return this; } };
+    let calls = 0;
+    assert.equal(await respond(req, async () => { calls++; return body; }), body);   // 1回めはネットから
+    assert.equal(await respond(req, async () => { calls++; throw new Error("ネットは使わないはず"); }), body);   // 2回めは保存から
+    assert.equal(calls, 1);
+  }
+});
+
+test("組み立て：保存してある動画に「一部だけ読む」要求が来たら、その範囲だけを 206 で返す（iPhone の Safari が動画を住所からじかに流すとき用）", async () => {
+  const { listeners, sandbox } = runSw();
+  // ブラウザの Response の代わり（中身と、状態の番号と、見出しを覚えるだけ）
+  sandbox.Response = class { constructor(body, init = {}) { this.body = body; this.status = init.status ?? 200; this.headers = new Map(Object.entries(init.headers || {})); } };
+  const bytes = Uint8Array.from({ length: 1000 }, (_, i) => i % 251);
+  const whole = { ok: true, status: 200, headers: { get: k => (k.toLowerCase() === "content-type" ? "video/mp4" : null) }, arrayBuffer: async () => bytes.buffer.slice(0), clone() { return this; } };
+  const url = "https://example.test/norikae-tool/movies/kobuta-chon.mp4";
+  sandbox.caches = { open: async () => ({ put: async () => {}, match: async req => (req.url === url ? whole : undefined) }) };
+  sandbox.fetch = async () => { throw new Error("ネットは使わないはず"); };
+  const ask = async range => {
+    let out;
+    listeners.fetch({ request: { method: "GET", url, headers: { get: k => (k.toLowerCase() === "range" ? range : null) } }, respondWith: p => { out = p; } });
+    return out;
+  };
+  // 範囲を求めていない要求（画面がふだん出す、丸ごと読む要求）には、丸ごとをそのまま返す
+  assert.equal(await ask(null), whole);
+  const cut = (r, from, to) => {
+    assert.equal(r.status, 206);
+    assert.equal(r.headers.get("Content-Range"), `bytes ${from}-${to}/1000`);
+    assert.equal(r.headers.get("Content-Length"), String(to - from + 1));
+    assert.equal(r.headers.get("Content-Type"), "video/mp4");
+    assert.deepEqual([...new Uint8Array(r.body)], [...bytes.subarray(from, to + 1)]);
+  };
+  cut(await ask("bytes=0-1"), 0, 1);          // Safari が最初に出す「はじめの2バイトだけ」
+  cut(await ask("bytes=100-199"), 100, 199);
+  cut(await ask("bytes=900-"), 900, 999);     // 900バイトめから最後まで
+  cut(await ask("bytes=-50"), 950, 999);      // うしろの50バイト
+  cut(await ask("bytes=990-5000"), 990, 999); // 終わりを通りこした求めは、最後までに直す
+  const bad = await ask("bytes=2000-");       // 動画より先から、は返せない
+  assert.equal(bad.status, 416);
+  assert.equal(bad.headers.get("Content-Range"), "bytes */1000");
+});
+
+test("いちばん下の絵と動画：画面が読み込むファイルがあり、動画は大きすぎない", () => {
+  const html = readFileSync(join(root, "index.html"), "utf8");
+  const app = readFileSync(join(root, "app.js"), "utf8");
+  assert.ok(html.includes('src="./movies/kobuta-chon.jpg"'), "index.html が絵を読み込んでいない");
+  assert.ok(app.includes('"./movies/kobuta-chon.mp4"'), "app.js が動画を読み込んでいない");
+  // 画面は、動画を自分からは流さない（押したときだけ）。iPhone で画面いっぱいに切り替わらないよう playsinline を付ける
+  const video = html.match(/<video[^>]*id="chonVideo"[^>]*>/)[0];
+  assert.ok(video.includes("playsinline") && !/\b(autoplay|controls|loop|muted)\b/.test(video), video);
+  const mp4 = statSync(join(dist, "movies/kobuta-chon.mp4")).size, jpg = statSync(join(dist, "movies/kobuta-chon.jpg")).size;
+  // 夏目さんにもらったもとの動画は約10MB。画面用に小さくしたもの（約1.5MB）を入れる。もとの動画をそのまま入れたら気づけるように
+  assert.ok(mp4 > 200_000 && mp4 < 3_000_000, `動画の大きさ ${mp4}`);
+  assert.ok(jpg > 20_000 && jpg < 400_000, `絵の大きさ ${jpg}`);
+  // 動画の入れ物は、目次（moov）が中身（mdat）より前（読み込みながら流せる並び）
+  const head = readFileSync(join(dist, "movies/kobuta-chon.mp4")).subarray(0, 4096).toString("latin1");
+  assert.ok(head.indexOf("moov") > 0 && (head.indexOf("mdat") < 0 || head.indexOf("moov") < head.indexOf("mdat")), "moov が mdat より後ろ");
 });
 
 test("画面の言葉：丸い文字のフォントに、画面のファイル（index.html・app.js・engine.js）の文字が全部入っている", () => {

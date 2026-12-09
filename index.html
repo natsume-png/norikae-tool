@@ -196,6 +196,16 @@
   </details>
   <p class="status" id="status"></p>
   <p class="status" id="buildInfo"></p>
+  <!-- いちばん下の絵（夏目さんの動画のはじめの場面）。押すと、その場で動画が流れる（音が出る）。終わると絵に戻る。流れているあいだに押すと止まる。
+       絵（img）の上に動画（video）をぴったり重ね、そのまた上に、何も見えないボタンを重ねてある（押すのはこのボタン） -->
+  <div class="chon-box">
+    <div id="chonFrame" class="chon">
+      <img src="./movies/kobuta-chon.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" draggable="false">
+      <video id="chonVideo" playsinline webkit-playsinline preload="none" width="1280" height="720" tabindex="-1" aria-hidden="true"></video>
+      <button id="chonBtn" class="chon-btn" type="button" aria-label="子豚の動画を流す"></button>
+    </div>
+    <p id="chonMsg" class="chon-msg" role="status" hidden></p>
+  </div>
 </div>
 <!-- デデデンボタンを押すと、奥からどーんと出てくる絵（押すと閉じる） -->
 <div id="dededenShow" class="dededen-show" hidden><div class="dd-yure"><img src="./icons/dededen.jpg" alt="" width="1280" height="721" decoding="async"></div></div>
