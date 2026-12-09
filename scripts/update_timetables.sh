@@ -10,6 +10,8 @@ cd "$(dirname "$0")/.."
 echo "== 1/3 取り込み =="
 python3 scripts/fetch_jr.py
 python3 scripts/fetch_jr_shinagawa.py
+# 列車ごとに番線が変わる駅（北千住の常磐線快速 上り）の各列車の番線。うまくいかなくても、ほかの取り込みは続ける
+python3 scripts/fetch_jr_platforms.py || echo "!! 番線の取り込み（fetch_jr_platforms.py）がうまくいかへんかった。前の data/jr-platforms-*.json のまま"
 python3 scripts/fetch_ekitan.py
 
 echo "== 2/3 答え合わせテスト =="
