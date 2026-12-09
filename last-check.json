@@ -6,10 +6,7 @@
    "2612"
   ],
   "changed": false,
-  "missing": [
-   "jr-platforms-kitasenju-joban-up-weekday.json（取り込み方を直したので取り込み直し）",
-   "jr-platforms-kitasenju-joban-up-holiday.json（取り込み方を直したので取り込み直し）"
-  ]
+  "missing": []
  },
  "ekitan": [
   {
@@ -171,6 +168,16 @@
    "name": "keisei-sa-airport2-down",
    "dayKind": "weekday",
    "status": "同じ"
+  },
+  {
+   "name": "toei-asakusa-nihombashi-nishimagome",
+   "dayKind": "weekday",
+   "status": "新しい曜日種別（data に無い）"
+  },
+  {
+   "name": "keikyu-shinagawa-down",
+   "dayKind": "weekday",
+   "status": "新しい曜日種別（data に無い）"
   }
  ],
  "bus": [
