@@ -320,26 +320,13 @@ function renderOpts() {
 }
 
 // ---- 新橋 ----
-// 行き 新橋：「最速」か「青砥経由（青砥始発で座る）」か（夏目さん 2026-11-05）
-let sMode = store.get("sMode") === "aoto" ? "aoto" : "fast";
+// 子豚ダッシュ行き。前は「最速」と「青砥経由（青砥始発で座る）」を切り替えるボタンがあった（夏目さん 2026-11-05）。
+// 「青砥経由（青砥始発で座る）」のボタンは消した（夏目さん 2026-12-09 23:56：スイッチ「都営浅草線→青砥経由→亀有行きバス」で足りる）。
+// 青砥始発の電車だけを選ぶ計算（engine.js の aotoCandidates の startOnly・queue）は、画面からは使っていないが残してある
+store.del("sMode");   // 前に保存した「青砥経由」の選択は、もう使わないので消す
 function renderShimbashi() {
   const t = toMin($("sTime").value || "00:00");
-  $("sModeFast").setAttribute("aria-pressed", String(sMode === "fast"));
-  $("sModeAoto").setAttribute("aria-pressed", String(sMode === "aoto"));
-  $("sOpts").hidden = sMode !== "fast";
   const note = missingNote();
-  if (sMode === "aoto") {
-    // バスで青砥へ → 青砥始発（新橋まで1本）の電車に並ぶ。青砥発が5〜9時は15分前、9〜10時は10分前にバス停に着くバスを選ぶ
-    const rows = aotoCandidates(D[kind()], t, "shimbashi", 6, { startOnly: true, queue: true });
-    if (!rows.length) { $("sList").innerHTML = note + '<p class="empty">この時刻のあとの青砥始発（新橋まで1本）に間に合うバスが出えへん。</p>'; return; }
-    $("sList").innerHTML = note + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
-      ${headHtml(c.dep, "亀有駅", c.arr, "新橋")}
-      ${rideHtml(c)}
-      <p class="note" style="margin:0">バス ${c.bus.route}（${c.bus.boarding}）→ ${c.bus.stop}で降りて、<b>青砥始発</b>の電車に並ぶ${c.lead > c.bus.walk.minutes ? `（並ぶため、青砥発の${c.lead}分前にバス停に着く）` : `（歩き${c.bus.walk.minutes}分で計算）`}</p>
-      ${legsHtml(c)}
-    </article>`).join("");
-    return;
-  }
   if (TT.iki.open) renderGoldTT("iki");
   const top = note + medalBoxes("iki");
   if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("sList").innerHTML = top + NO_OPTS; return; }
@@ -378,7 +365,7 @@ function medalBoxes(dir) {
   const plat = list.find(c => c.medal === "platinum");
   const box = (c, m) => {
     const label = "次の" + MEDAL[m].name;
-    if (!c) return `<div class="medal-box ${MEDAL[m].cls}">${medalBadge(m)} <span class="cd-line">${label}は、今日はもうあらへん</span></div>`;
+    if (!c) return `<div class="medal-box ${MEDAL[m].cls}">${medalBadge(m)} <span class="cd-line"><span class="nb">${label}は、</span><span class="nb">今日はもうあらへん</span></span></div>`;
     const due = n.base + c.dep * 60000;
     const L = c.legs.filter(l => !l.walk);
     const gap = L[1].dep - L[0].arr;
@@ -390,7 +377,7 @@ function medalBoxes(dir) {
   };
   // 次のゴールデンがプラチナでもある（同じ電車）ときは、プラチナの1つだけ出す（夏目さん 2026-12-09 19:13：同時に出てる。どっちかでええ）。
   // 今日はもうどちらも無いときも1つにまとめる
-  if (!gold) return `<div class="medals"><div class="medal-box gold">${medalBadge("gold")} ${medalBadge("platinum")} <span class="cd-line">ゴールデン・プラチナパターンは、今日はもうあらへん</span></div></div>`;
+  if (!gold) return `<div class="medals"><div class="medal-box gold">${medalBadge("gold")} ${medalBadge("platinum")} <span class="cd-line"><span class="nb">ゴールデン・</span><span class="nb">プラチナパターンは、</span><span class="nb">今日はもうあらへん</span></span></div></div>`;
   if (gold === plat) return `<div class="medals">${box(plat, "platinum")}</div>`;
   return `<div class="medals">${box(gold, "gold")}${box(plat, "platinum")}</div>`;
 }
@@ -572,8 +559,6 @@ async function main() {
   $("kFromTokyo").onclick = () => { kFrom = "tokyo"; store.set("kFrom", kFrom); renderKaeri(); };
   for (const [id, v] of [["kModeSeated", "seated"], ["kModeFast", "fast"], ["kModeCheap", "cheap"]]) $(id).onclick = () => { kMode = v; store.set("kMode", v); renderKaeri(); };
   $("sNow").onclick = () => { $("sTime").value = toInput(nowMin()); renderShimbashi(); };
-  $("sModeFast").onclick = () => { sMode = "fast"; store.set("sMode", sMode); renderShimbashi(); };
-  $("sModeAoto").onclick = () => { sMode = "aoto"; store.set("sMode", sMode); renderShimbashi(); };
   $("aNow").onclick = () => { $("aTime").value = toInput(nowMin()); renderAoto(); };
   $("ikiTime").oninput = renderIki; $("kTime").oninput = renderKaeri; $("sTime").oninput = renderShimbashi; $("aTime").oninput = renderAoto;
   $("dest").onchange = () => { store.set("dest", $("dest").value); renderIki(); };

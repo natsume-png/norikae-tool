@@ -161,7 +161,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 @media (prefers-reduced-motion: reduce){.dededen-show.go img{animation:sayonara .3s reverse both}.dededen-show.go .dd-yure,.dededen-show.go::after{animation:none}
   .dededen-show.maki img{animation:sayonara .3s reverse both}.dededen-show.maki .dd-yure,.dededen-show.maki .dd-yure::before{animation:none}
   .tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active{transform:none}}
-.leg{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums;display:grid;grid-template-columns:3.2em 1fr;gap:4px 8px;align-items:baseline}
+/* 時刻の列は 3.55em（約46px）。丸い文字の「19:00」が約45.6pxあるので、前の 3.2em（約41.6px）では時刻が列からはみ出して、
+   うしろの文とのすき間が4pxしか無かった（夏目さんのパソコンの画面の写真 2026-12-09 23:56 で気づいた）。
+   列を広げたぶん、列のあいだを8pxから6pxにして、文の折り返しが前と変わらないようにしてある */
+.leg{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums;display:grid;grid-template-columns:3.55em 1fr;gap:4px 6px;align-items:baseline}
 .leg b{font-weight:800;color:#5b4a39}
 .leg .t{font-weight:800;font-size:15px;color:var(--ink)}
 .tm{font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
@@ -182,7 +185,7 @@ details li::marker{color:#9ccd77}
 .pay{color:var(--warn);font-weight:700}
 .warnbox{background:var(--warn-soft);color:var(--ink);border-radius:16px;padding:10px 12px;font-size:14px}
 /* 「綾瀬で乗り換えんと、そのまま乗った場合」の行。乗り換えの行と区別するため、注意書きと同じ色の箱に入れる */
-.stay{background:var(--warn-soft);color:var(--ink);border-radius:16px;padding:8px 12px;font-size:13px;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:3.2em 1fr;gap:4px 8px;align-items:baseline}
+.stay{background:var(--warn-soft);color:var(--ink);border-radius:16px;padding:8px 12px;font-size:13px;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:3.55em 1fr;gap:4px 6px;align-items:baseline}
 .stay .t{font-weight:800;font-size:15px}
 .status{font-size:13px;color:var(--sub);text-align:center}
 .update{background:var(--chiyoda-soft);border:1.5px solid var(--leaf-edge);border-radius:16px;padding:10px 12px;font-size:15px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}

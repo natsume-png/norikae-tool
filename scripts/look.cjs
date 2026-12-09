@@ -10,6 +10,8 @@
 //   node scripts/look.cjs compare <前の版のアドレス> [横幅=402]
 //       前の版と今の版で、部品の縦の位置とカードの高さをくらべる（「配置は変えない」を確かめる用）。
 //       前の版の出し方：git archive <コミット> | tar -x -C <空のフォルダ> のあと、node <そのフォルダ>/scripts/serve.mjs 8081
+//       差の数字は目安。丸い文字にする前の版（b0eeb45 まで）は、この作業場に入っている代わりの文字で出るので、
+//       iPhone の文字とは数字や記号の幅が違う（行の折り返しが1行ずれることがある）。
 //
 // 今の版のアドレスは、環境変数 BASE で変えられる（何も書かなければ http://localhost:8080/）。
 // 横幅 402 は夏目さんの iPhone の画面の横幅（夏目さんの画面の写真が横 1206 画素＝402 の3倍）。
@@ -76,7 +78,7 @@ async function overflow() {
   let bad = 0;
   const cases = [
     [AM, "iki", []], [HOLIDAY, "iki", []], [HOLIDAY, "homeShimbashi", []], [HOLIDAY, "kaeri", []],
-    [AM, "shimbashi", ["#sTTBtn"]], [AM, "shimbashi", ["#sModeAoto"]], [AM, "aoto", []],
+    [AM, "shimbashi", ["#sTTBtn"]], [AM, "aoto", []],
     [PM, "kaeri", []], [PM, "kaeri", ["#kFromTokyo", "#kModeFast"]], [PM, "kaeri", ["#kFromTokyo"]],
     ["2026-12-09T19:12:20+09:00", "homeShimbashi", ["#hsTTBtn", '#pHomeShimbashi [data-opt="min2"][data-val="1"]', '#pHomeShimbashi [data-opt="bus"][data-val="1"]', '#pHomeShimbashi [data-opt="metro"][data-val="1"]', '#pHomeShimbashi [data-opt="nishi"][data-val="1"]']],
     [PM, "home", []], [PM, "home", ["SELECT:#hFrom=narita2"]],
