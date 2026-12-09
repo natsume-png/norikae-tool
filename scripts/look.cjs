@@ -20,6 +20,8 @@ const BASE = process.env.BASE || "http://localhost:8080/";
 const AM = "2026-12-10T07:58:30+09:00";      // 平日の朝（行きのタブ用）
 const PM = "2026-12-09T18:05:10+09:00";      // 平日の夕方（帰りのタブ用）
 const HOLIDAY = "2026-12-12T10:20:30+09:00"; // 土曜（題の行の「土休日ダイヤ」が長い日）
+// ブラウザを日本語の設定で動かす（時刻の入れ物が「06:05 PM」ではなく、iPhone と同じ「18:05」の形で写るように）
+const JA = { args: ["--lang=ja-JP"], env: { ...process.env, LANG: "ja_JP.UTF-8", LANGUAGE: "ja" } };
 
 // 画面を1つ開く。時計は iso の時刻で止める（残り時間の秒が動いて写真がぶれないように）
 async function open(browser, { base = BASE, width = 402, height = 874, iso, tab = "iki", clicks = [], scheme = "light", scale = 1 }) {
@@ -57,7 +59,7 @@ const SCREENS = [
 
 async function shots(out, width, scheme) {
   fs.mkdirSync(out, { recursive: true });
-  const b = await chromium.launch({ args: ["--lang=ja-JP"] });
+  const b = await chromium.launch(JA);
   for (const [name, iso, tab, clicks] of SCREENS) {
     const { ctx, page, errors } = await open(b, { width, iso, tab, clicks, scheme, scale: 2 });
     for (const e of errors) console.log("エラー", name, e);
@@ -70,7 +72,7 @@ async function shots(out, width, scheme) {
 }
 
 async function overflow() {
-  const b = await chromium.launch({ args: ["--lang=ja-JP"] });
+  const b = await chromium.launch(JA);
   let bad = 0;
   const cases = [
     [AM, "iki", []], [HOLIDAY, "iki", []], [HOLIDAY, "homeShimbashi", []], [HOLIDAY, "kaeri", []],
@@ -108,7 +110,7 @@ async function overflow() {
 }
 
 async function compare(oldBase, width) {
-  const b = await chromium.launch({ args: ["--lang=ja-JP"] });
+  const b = await chromium.launch(JA);
   const measure = async (base, iso, tab, clicks) => {
     const { ctx, page } = await open(b, { base, width, iso, tab, clicks });
     const r = await page.evaluate(() => {
