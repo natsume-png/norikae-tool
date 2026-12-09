@@ -5,10 +5,10 @@
 {
 "name": "駅探 東銀座駅 都営浅草線 押上方面",
 "url": "https://ekitan.com/timetable/railway/line-station/222-10/d2",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -22,7 +22,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-611-403T",
+"tx": "1230100-612-403T",
 "prefix": "",
 "trainNo": "403T"
 },
@@ -32,7 +32,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-612-501T",
+"tx": "1230100-613-501T",
 "prefix": "",
 "trainNo": "501T"
 },
@@ -42,7 +42,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-613-511T",
+"tx": "1230100-614-511T",
 "prefix": "",
 "trainNo": "511T"
 },
@@ -52,7 +52,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-615-543T",
+"tx": "1230100-616-543T",
 "prefix": "",
 "trainNo": "543T"
 },
@@ -62,7 +62,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-617-505K",
+"tx": "1230100-618-505K",
 "prefix": "",
 "trainNo": "505K"
 },
@@ -72,7 +72,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-619-517T",
+"tx": "1230100-620-517T",
 "prefix": "",
 "trainNo": "517T"
 },
@@ -82,7 +82,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-621-523H",
+"tx": "1230100-622-523H",
 "prefix": "",
 "trainNo": "523H"
 },
@@ -92,7 +92,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-622-509Tb",
+"tx": "1230100-623-509Tb",
 "prefix": "",
 "trainNo": "509Tb"
 },
@@ -102,7 +102,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-623-521T",
+"tx": "1230100-624-521T",
 "prefix": "",
 "trainNo": "521T"
 },
@@ -112,7 +112,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-625-501K",
+"tx": "1230100-626-501K",
 "prefix": "",
 "trainNo": "501K"
 },
@@ -122,7 +122,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-627-525H",
+"tx": "1230100-628-525H",
 "prefix": "",
 "trainNo": "525H"
 },
@@ -132,7 +132,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-628-623T",
+"tx": "1230100-629-623T",
 "prefix": "",
 "trainNo": "623T"
 },
@@ -142,7 +142,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-629-611K",
+"tx": "1230100-630-611K",
 "prefix": "",
 "trainNo": "611K"
 },
@@ -152,7 +152,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-630-605T",
+"tx": "1230100-631-605T",
 "prefix": "",
 "trainNo": "605T"
 },
@@ -162,7 +162,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-632-553H",
+"tx": "1230100-633-553H",
 "prefix": "",
 "trainNo": "553H"
 },
@@ -172,7 +172,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-633-627N",
+"tx": "1230100-634-627N",
 "prefix": "",
 "trainNo": "627N"
 },
@@ -182,7 +182,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-634-555H",
+"tx": "1230100-635-555H",
 "prefix": "",
 "trainNo": "555H"
 },
@@ -192,7 +192,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-635-613Tb",
+"tx": "1230100-636-613Tb",
 "prefix": "",
 "trainNo": "613Tb"
 },
@@ -202,7 +202,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-636-607K",
+"tx": "1230100-637-607K",
 "prefix": "",
 "trainNo": "607K"
 },
@@ -212,7 +212,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-637-679K",
+"tx": "1230100-638-679K",
 "prefix": "",
 "trainNo": "679K"
 },
@@ -222,7 +222,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-639-557H",
+"tx": "1230100-640-557H",
 "prefix": "",
 "trainNo": "557H"
 },
@@ -232,27 +232,27 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-640-641H",
+"tx": "1230100-641-637H",
 "prefix": "",
-"trainNo": "641H"
+"trainNo": "637H"
 },
 {
-"time": "7:26",
+"time": "7:25",
 "type": "普通",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-641-711Ta",
+"tx": "1230100-642-727Ta",
 "prefix": "",
-"trainNo": "711Ta"
+"trainNo": "727Ta"
 },
 {
-"time": "7:29",
+"time": "7:28",
 "type": "普通",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-643-659H",
+"tx": "1230100-644-659H",
 "prefix": "",
 "trainNo": "659H"
 },
@@ -262,7 +262,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-645-621N",
+"tx": "1230100-646-621N",
 "prefix": "",
 "trainNo": "621N"
 },
@@ -272,9 +272,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-646-661H",
+"tx": "1230100-647-561H",
 "prefix": "",
-"trainNo": "661H"
+"trainNo": "561H"
 },
 {
 "time": "7:39",
@@ -282,7 +282,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-647-719T",
+"tx": "1230100-648-719T",
 "prefix": "",
 "trainNo": "719T"
 },
@@ -292,7 +292,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-649-715T",
+"tx": "1230100-650-715T",
 "prefix": "",
 "trainNo": "715T"
 },
@@ -302,7 +302,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-650-709K",
+"tx": "1230100-651-709K",
 "prefix": "",
 "trainNo": "709K"
 },
@@ -312,7 +312,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-652-663H",
+"tx": "1230100-653-663H",
 "prefix": "",
 "trainNo": "663H"
 },
@@ -322,7 +322,7 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-653-773K",
+"tx": "1230100-654-773K",
 "prefix": "",
 "trainNo": "773K"
 },
@@ -332,7 +332,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-654-729N",
+"tx": "1230100-655-729N",
 "prefix": "",
 "trainNo": "729N"
 },
@@ -342,7 +342,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-655-665H",
+"tx": "1230100-656-665H",
 "prefix": "",
 "trainNo": "665H"
 },
@@ -352,7 +352,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-656-725T",
+"tx": "1230100-657-725T",
 "prefix": "",
 "trainNo": "725T"
 },
@@ -362,7 +362,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-657-725N",
+"tx": "1230100-658-725N",
 "prefix": "",
 "trainNo": "725N"
 },
@@ -372,7 +372,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-658-781K",
+"tx": "1230100-659-781K",
 "prefix": "",
 "trainNo": "781K"
 },
@@ -382,7 +382,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-659-667H",
+"tx": "1230100-660-667H",
 "prefix": "",
 "trainNo": "667H"
 },
@@ -392,9 +392,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-660-727Tb",
+"tx": "1230100-661-723N",
 "prefix": "",
-"trainNo": "727Tb"
+"trainNo": "723N"
 },
 {
 "time": "8:16",
@@ -402,7 +402,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-661-775K",
+"tx": "1230100-662-775K",
 "prefix": "",
 "trainNo": "775K"
 },
@@ -412,7 +412,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-662-729Tb",
+"tx": "1230100-663-729Tb",
 "prefix": "",
 "trainNo": "729Tb"
 },
@@ -422,7 +422,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-663-669H",
+"tx": "1230100-664-669H",
 "prefix": "",
 "trainNo": "669H"
 },
@@ -432,7 +432,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-664-731Tb",
+"tx": "1230100-665-731Tb",
 "prefix": "",
 "trainNo": "731Tb"
 },
@@ -442,7 +442,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-665-777K",
+"tx": "1230100-666-777K",
 "prefix": "",
 "trainNo": "777K"
 },
@@ -452,7 +452,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-666-831N",
+"tx": "1230100-667-831N",
 "prefix": "",
 "trainNo": "831N"
 },
@@ -462,7 +462,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-667-671H",
+"tx": "1230100-668-671H",
 "prefix": "",
 "trainNo": "671H"
 },
@@ -472,7 +472,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-668-833T",
+"tx": "1230100-669-833T",
 "prefix": "",
 "trainNo": "833T"
 },
@@ -482,9 +482,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-669-723N",
+"tx": "1230100-670-711Tb",
 "prefix": "",
-"trainNo": "723N"
+"trainNo": "711Tb"
 },
 {
 "time": "8:40",
@@ -492,7 +492,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-670-845T",
+"tx": "1230100-671-845T",
 "prefix": "",
 "trainNo": "845T"
 },
@@ -502,7 +502,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-671-673H",
+"tx": "1230100-672-673H",
 "prefix": "",
 "trainNo": "673H"
 },
@@ -512,7 +512,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-672-853K",
+"tx": "1230100-673-853K",
 "prefix": "",
 "trainNo": "853K"
 },
@@ -522,9 +522,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-673-809T",
+"tx": "1230100-674-821H",
 "prefix": "",
-"trainNo": "809T"
+"trainNo": "821H"
 },
 {
 "time": "8:51",
@@ -532,7 +532,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-674-813T",
+"tx": "1230100-675-813T",
 "prefix": "",
 "trainNo": "813T"
 },
@@ -542,7 +542,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-675-775H",
+"tx": "1230100-676-775H",
 "prefix": "",
 "trainNo": "775H"
 },
@@ -552,7 +552,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-676-855K",
+"tx": "1230100-677-855K",
 "prefix": "",
 "trainNo": "855K"
 },
@@ -562,7 +562,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-677-851K",
+"tx": "1230100-678-851K",
 "prefix": "",
 "trainNo": "851K"
 },
@@ -572,7 +572,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-679-777H",
+"tx": "1230100-680-777H",
 "prefix": "",
 "trainNo": "777H"
 },
@@ -582,9 +582,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-680-857K",
+"tx": "1230100-681-803T",
 "prefix": "",
-"trainNo": "857K"
+"trainNo": "803T"
 },
 {
 "time": "9:09",
@@ -592,7 +592,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-681-803K",
+"tx": "1230100-682-803K",
 "prefix": "",
 "trainNo": "803K"
 },
@@ -602,7 +602,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-682-801T",
+"tx": "1230100-683-801T",
 "prefix": "",
 "trainNo": "801T"
 },
@@ -612,9 +612,9 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-683-859K",
+"tx": "1230100-684-857K",
 "prefix": "",
-"trainNo": "859K"
+"trainNo": "857K"
 },
 {
 "time": "9:16",
@@ -622,7 +622,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-684-779H",
+"tx": "1230100-685-779H",
 "prefix": "",
 "trainNo": "779H"
 },
@@ -632,7 +632,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-685-835N",
+"tx": "1230100-686-835N",
 "prefix": "",
 "trainNo": "835N"
 },
@@ -642,7 +642,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-686-847T",
+"tx": "1230100-687-847T",
 "prefix": "",
 "trainNo": "847T"
 },
@@ -652,7 +652,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-688-781H",
+"tx": "1230100-689-781H",
 "prefix": "",
 "trainNo": "781H"
 },
@@ -662,7 +662,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-689-843T",
+"tx": "1230100-690-843T",
 "prefix": "",
 "trainNo": "843T"
 },
@@ -672,9 +672,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-690-963K",
+"tx": "1230100-691-961K",
 "prefix": "",
-"trainNo": "963K"
+"trainNo": "961K"
 },
 {
 "time": "9:36",
@@ -682,7 +682,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-691-783H",
+"tx": "1230100-692-783H",
 "prefix": "",
 "trainNo": "783H"
 },
@@ -692,7 +692,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-693-841T",
+"tx": "1230100-694-841T",
 "prefix": "",
 "trainNo": "841T"
 },
@@ -702,7 +702,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-694-933N",
+"tx": "1230100-695-933N",
 "prefix": "",
 "trainNo": "933N"
 },
@@ -712,7 +712,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-696-885H",
+"tx": "1230100-697-885H",
 "prefix": "",
 "trainNo": "885H"
 },
@@ -722,7 +722,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-697-917T",
+"tx": "1230100-698-917T",
 "prefix": "",
 "trainNo": "917T"
 },
@@ -732,7 +732,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-698-887H",
+"tx": "1230100-699-887H",
 "prefix": "",
 "trainNo": "887H"
 },
@@ -742,7 +742,7 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-699-965K",
+"tx": "1230100-700-965K",
 "prefix": "",
 "trainNo": "965K"
 },
@@ -752,7 +752,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-700-937N",
+"tx": "1230100-701-937N",
 "prefix": "",
 "trainNo": "937N"
 },
@@ -762,7 +762,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-702-829H",
+"tx": "1230100-703-829H",
 "prefix": "",
 "trainNo": "829H"
 },
@@ -772,7 +772,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-704-949T",
+"tx": "1230100-705-949T",
 "prefix": "",
 "trainNo": "949T"
 },
@@ -782,7 +782,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-706-987K",
+"tx": "1230100-707-987K",
 "prefix": "",
 "trainNo": "987K"
 },
@@ -792,7 +792,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-707-939N",
+"tx": "1230100-708-939N",
 "prefix": "",
 "trainNo": "939N"
 },
@@ -802,7 +802,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-708-1069K",
+"tx": "1230100-709-1069K",
 "prefix": "",
 "trainNo": "1069K"
 },
@@ -812,7 +812,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-709-983K",
+"tx": "1230100-710-983K",
 "prefix": "",
 "trainNo": "983K"
 },
@@ -822,7 +822,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-710-1079K",
+"tx": "1230100-711-1079K",
 "prefix": "",
 "trainNo": "1079K"
 },
@@ -832,7 +832,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-711-1027N",
+"tx": "1230100-712-1027N",
 "prefix": "",
 "trainNo": "1027N"
 },
@@ -842,7 +842,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-713-953H",
+"tx": "1230100-714-953H",
 "prefix": "",
 "trainNo": "953H"
 },
@@ -852,7 +852,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-715-1071K",
+"tx": "1230100-716-1071K",
 "prefix": "",
 "trainNo": "1071K"
 },
@@ -862,7 +862,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-716-1021N",
+"tx": "1230100-717-1021N",
 "prefix": "",
 "trainNo": "1021N"
 },
@@ -872,17 +872,17 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-718-923H",
+"tx": "1230100-719-923H",
 "prefix": "",
 "trainNo": "923H"
 },
 {
 "time": "11:12",
-"type": "快速",
+"type": "快特",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-719-1007K",
+"tx": "1230100-720-1007K",
 "prefix": "",
 "trainNo": "1007K"
 },
@@ -892,7 +892,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-720-1029N",
+"tx": "1230100-721-1029N",
 "prefix": "",
 "trainNo": "1029N"
 },
@@ -902,7 +902,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-721-1079H",
+"tx": "1230100-722-1079H",
 "prefix": "",
 "trainNo": "1079H"
 },
@@ -912,7 +912,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-723-1055H",
+"tx": "1230100-724-1055H",
 "prefix": "",
 "trainNo": "1055H"
 },
@@ -922,7 +922,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-725-1167K",
+"tx": "1230100-726-1167K",
 "prefix": "",
 "trainNo": "1167K"
 },
@@ -932,9 +932,9 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-726-1111T",
+"tx": "1230100-727-1127T",
 "prefix": "",
-"trainNo": "1111T"
+"trainNo": "1127T"
 },
 {
 "time": "11:43",
@@ -942,7 +942,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-727-1115T",
+"tx": "1230100-728-1115T",
 "prefix": "",
 "trainNo": "1115T"
 },
@@ -952,7 +952,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-729-1057H",
+"tx": "1230100-730-1057H",
 "prefix": "",
 "trainNo": "1057H"
 },
@@ -962,7 +962,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-730-1141T",
+"tx": "1230100-731-1141T",
 "prefix": "",
 "trainNo": "1141T"
 },
@@ -972,9 +972,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-731-1161K",
+"tx": "1230100-732-1159K",
 "prefix": "",
-"trainNo": "1161K"
+"trainNo": "1159K"
 },
 {
 "time": "12:02",
@@ -982,7 +982,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-732-1117T",
+"tx": "1230100-733-1117T",
 "prefix": "",
 "trainNo": "1117T"
 },
@@ -992,7 +992,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-734-1063H",
+"tx": "1230100-735-1063H",
 "prefix": "",
 "trainNo": "1063H"
 },
@@ -1002,9 +1002,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-736-1127Tb",
+"tx": "1230100-737-1123Nb",
 "prefix": "",
-"trainNo": "1127Tb"
+"trainNo": "1123Nb"
 },
 {
 "time": "12:22",
@@ -1012,7 +1012,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-737-1181K",
+"tx": "1230100-738-1181K",
 "prefix": "",
 "trainNo": "1181K"
 },
@@ -1022,9 +1022,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-739-1065H",
+"tx": "1230100-740-1165H",
 "prefix": "",
-"trainNo": "1065H"
+"trainNo": "1165H"
 },
 {
 "time": "12:32",
@@ -1032,9 +1032,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-740-1223N",
+"tx": "1230100-741-1211T",
 "prefix": "",
-"trainNo": "1223N"
+"trainNo": "1211T"
 },
 {
 "time": "12:36",
@@ -1042,7 +1042,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-741-1225T",
+"tx": "1230100-742-1225T",
 "prefix": "",
 "trainNo": "1225T"
 },
@@ -1052,7 +1052,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-742-1233T",
+"tx": "1230100-743-1233T",
 "prefix": "",
 "trainNo": "1233T"
 },
@@ -1062,7 +1062,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-744-1177H",
+"tx": "1230100-745-1177H",
 "prefix": "",
 "trainNo": "1177H"
 },
@@ -1072,7 +1072,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-746-1231T",
+"tx": "1230100-747-1231T",
 "prefix": "",
 "trainNo": "1231T"
 },
@@ -1082,7 +1082,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-747-1233N",
+"tx": "1230100-748-1233N",
 "prefix": "",
 "trainNo": "1233N"
 },
@@ -1092,7 +1092,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-748-1255K",
+"tx": "1230100-749-1255K",
 "prefix": "",
 "trainNo": "1255K"
 },
@@ -1102,7 +1102,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-750-1101T",
+"tx": "1230100-751-1101T",
 "prefix": "",
 "trainNo": "1101T"
 },
@@ -1112,7 +1112,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-751-1291K",
+"tx": "1230100-752-1291K",
 "prefix": "",
 "trainNo": "1291K"
 },
@@ -1122,7 +1122,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-752-1237N",
+"tx": "1230100-753-1237N",
 "prefix": "",
 "trainNo": "1237N"
 },
@@ -1132,9 +1132,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-753-1259K",
+"tx": "1230100-754-1257K",
 "prefix": "",
-"trainNo": "1259K"
+"trainNo": "1257K"
 },
 {
 "time": "13:27",
@@ -1142,9 +1142,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-755-1141H",
+"tx": "1230100-756-1137H",
 "prefix": "",
-"trainNo": "1141H"
+"trainNo": "1137H"
 },
 {
 "time": "13:36",
@@ -1152,9 +1152,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-757-1309T",
+"tx": "1230100-758-1321H",
 "prefix": "",
-"trainNo": "1309T"
+"trainNo": "1321H"
 },
 {
 "time": "13:42",
@@ -1162,7 +1162,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-758-1351K",
+"tx": "1230100-759-1351K",
 "prefix": "",
 "trainNo": "1351K"
 },
@@ -1172,7 +1172,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-760-1225H",
+"tx": "1230100-761-1225H",
 "prefix": "",
 "trainNo": "1225H"
 },
@@ -1182,7 +1182,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-761-1365K",
+"tx": "1230100-762-1365K",
 "prefix": "",
 "trainNo": "1365K"
 },
@@ -1192,7 +1192,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-762-1385K",
+"tx": "1230100-763-1385K",
 "prefix": "",
 "trainNo": "1385K"
 },
@@ -1202,9 +1202,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-763-1363K",
+"tx": "1230100-764-1361K",
 "prefix": "",
-"trainNo": "1363K"
+"trainNo": "1361K"
 },
 {
 "time": "14:06",
@@ -1212,7 +1212,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-765-1281H",
+"tx": "1230100-766-1281H",
 "prefix": "",
 "trainNo": "1281H"
 },
@@ -1222,9 +1222,9 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-767-1311Tb",
+"tx": "1230100-768-1327Tb",
 "prefix": "",
-"trainNo": "1311Tb"
+"trainNo": "1327Tb"
 },
 {
 "time": "14:18",
@@ -1232,7 +1232,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-768-1321N",
+"tx": "1230100-769-1321N",
 "prefix": "",
 "trainNo": "1321N"
 },
@@ -1242,7 +1242,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-769-1377K",
+"tx": "1230100-770-1377K",
 "prefix": "",
 "trainNo": "1377K"
 },
@@ -1252,7 +1252,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-771-1285H",
+"tx": "1230100-772-1285H",
 "prefix": "",
 "trainNo": "1285H"
 },
@@ -1262,7 +1262,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-772-1487K",
+"tx": "1230100-773-1487K",
 "prefix": "",
 "trainNo": "1487K"
 },
@@ -1272,7 +1272,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-773-1429N",
+"tx": "1230100-774-1429N",
 "prefix": "",
 "trainNo": "1429N"
 },
@@ -1282,7 +1282,7 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-774-1475H",
+"tx": "1230100-775-1475H",
 "prefix": "",
 "trainNo": "1475H"
 },
@@ -1292,7 +1292,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-776-1387H",
+"tx": "1230100-777-1387H",
 "prefix": "",
 "trainNo": "1387H"
 },
@@ -1302,7 +1302,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-778-1427N",
+"tx": "1230100-779-1427N",
 "prefix": "",
 "trainNo": "1427N"
 },
@@ -1312,7 +1312,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-779-1469K",
+"tx": "1230100-780-1469K",
 "prefix": "",
 "trainNo": "1469K"
 },
@@ -1322,7 +1322,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-781-1373H",
+"tx": "1230100-782-1373H",
 "prefix": "",
 "trainNo": "1373H"
 },
@@ -1332,7 +1332,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-782-1453K",
+"tx": "1230100-783-1453K",
 "prefix": "",
 "trainNo": "1453K"
 },
@@ -1342,7 +1342,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-783-1439Nb",
+"tx": "1230100-784-1439Nb",
 "prefix": "",
 "trainNo": "1439Nb"
 },
@@ -1352,7 +1352,7 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-784-1491K",
+"tx": "1230100-785-1491K",
 "prefix": "",
 "trainNo": "1491K"
 },
@@ -1362,7 +1362,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-786-1353H",
+"tx": "1230100-787-1353H",
 "prefix": "",
 "trainNo": "1353H"
 },
@@ -1372,7 +1372,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-788-1531T",
+"tx": "1230100-789-1531T",
 "prefix": "",
 "trainNo": "1531T"
 },
@@ -1382,9 +1382,9 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-789-1527T",
+"tx": "1230100-790-1503T",
 "prefix": "",
-"trainNo": "1527T"
+"trainNo": "1503T"
 },
 {
 "time": "15:41",
@@ -1392,7 +1392,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-790-1571K",
+"tx": "1230100-791-1571K",
 "prefix": "",
 "trainNo": "1571K"
 },
@@ -1402,7 +1402,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-792-1423H",
+"tx": "1230100-793-1423H",
 "prefix": "",
 "trainNo": "1423H"
 },
@@ -1412,7 +1412,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-793-1575K",
+"tx": "1230100-794-1575K",
 "prefix": "",
 "trainNo": "1575K"
 },
@@ -1422,7 +1422,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-794-1525T",
+"tx": "1230100-795-1525T",
 "prefix": "",
 "trainNo": "1525T"
 },
@@ -1432,7 +1432,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-795-1565K",
+"tx": "1230100-796-1565K",
 "prefix": "",
 "trainNo": "1565K"
 },
@@ -1442,7 +1442,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-797-1457H",
+"tx": "1230100-798-1457H",
 "prefix": "",
 "trainNo": "1457H"
 },
@@ -1452,9 +1452,9 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-798-1561Kb",
+"tx": "1230100-799-1559Kb",
 "prefix": "",
-"trainNo": "1561Kb"
+"trainNo": "1559Kb"
 },
 {
 "time": "16:13",
@@ -1462,7 +1462,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-799-1579H",
+"tx": "1230100-800-1579H",
 "prefix": "",
 "trainNo": "1579H"
 },
@@ -1472,7 +1472,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-801-1529T",
+"tx": "1230100-802-1529T",
 "prefix": "",
 "trainNo": "1529T"
 },
@@ -1482,9 +1482,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-802-1463H",
+"tx": "1230100-803-1563H",
 "prefix": "",
-"trainNo": "1463H"
+"trainNo": "1563H"
 },
 {
 "time": "16:30",
@@ -1492,7 +1492,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-804-1515T",
+"tx": "1230100-805-1515T",
 "prefix": "",
 "trainNo": "1515T"
 },
@@ -1502,9 +1502,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-805-1653T",
+"tx": "1230100-806-1663K",
 "prefix": "",
-"trainNo": "1653T"
+"trainNo": "1663K"
 },
 {
 "time": "16:40",
@@ -1512,7 +1512,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-806-1637N",
+"tx": "1230100-807-1637N",
 "prefix": "",
 "trainNo": "1637N"
 },
@@ -1522,17 +1522,17 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-807-1565H",
+"tx": "1230100-808-1559H",
 "prefix": "",
-"trainNo": "1565H"
+"trainNo": "1559H"
 },
 {
 "time": "16:50",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
-"tx": "1230100-809-1617T",
+"tx": "1230100-810-1617T",
 "prefix": "",
 "trainNo": "1617T"
 },
@@ -1542,9 +1542,9 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-810-1655T",
+"tx": "1230100-811-1653T",
 "prefix": "",
-"trainNo": "1655T"
+"trainNo": "1653T"
 },
 {
 "time": "16:58",
@@ -1552,9 +1552,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-812-1559H",
+"tx": "1230100-813-1565H",
 "prefix": "",
-"trainNo": "1559H"
+"trainNo": "1565H"
 },
 {
 "time": "17:02",
@@ -1562,7 +1562,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-813-1603K",
+"tx": "1230100-814-1603K",
 "prefix": "",
 "trainNo": "1603K"
 },
@@ -1570,11 +1570,11 @@
 "time": "17:05",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
-"tx": "1230100-814-1657K",
+"tx": "1230100-815-1633N",
 "prefix": "",
-"trainNo": "1657K"
+"trainNo": "1633N"
 },
 {
 "time": "17:08",
@@ -1582,7 +1582,7 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "1230100-815-1577H",
+"tx": "1230100-816-1577H",
 "prefix": "",
 "trainNo": "1577H"
 },
@@ -1590,9 +1590,9 @@
 "time": "17:10",
 "type": "普通",
 "typeNote": "",
-"dest": "印西牧の原",
+"dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-816-1633T",
+"tx": "1230100-817-1633T",
 "prefix": "",
 "trainNo": "1633T"
 },
@@ -1602,9 +1602,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-818-1611T",
+"tx": "1230100-819-1627T",
 "prefix": "",
-"trainNo": "1611T"
+"trainNo": "1627T"
 },
 {
 "time": "17:18",
@@ -1612,7 +1612,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-819-1561H",
+"tx": "1230100-820-1561H",
 "prefix": "",
 "trainNo": "1561H"
 },
@@ -1622,7 +1622,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-820-1687Kb",
+"tx": "1230100-821-1687Kb",
 "prefix": "",
 "trainNo": "1687Kb"
 },
@@ -1632,7 +1632,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-822-1681K",
+"tx": "1230100-823-1681K",
 "prefix": "",
 "trainNo": "1681K"
 },
@@ -1642,7 +1642,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-824-1501T",
+"tx": "1230100-825-1501T",
 "prefix": "",
 "trainNo": "1501T"
 },
@@ -1652,9 +1652,9 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-826-1603T",
+"tx": "1230100-827-1607T",
 "prefix": "",
-"trainNo": "1603T"
+"trainNo": "1607T"
 },
 {
 "time": "17:40",
@@ -1662,9 +1662,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-827-1759T",
+"tx": "1230100-828-1757T",
 "prefix": "",
-"trainNo": "1759T"
+"trainNo": "1757T"
 },
 {
 "time": "17:43",
@@ -1672,7 +1672,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-829-1667H",
+"tx": "1230100-830-1667H",
 "prefix": "",
 "trainNo": "1667H"
 },
@@ -1682,7 +1682,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-830-1785K",
+"tx": "1230100-831-1785K",
 "prefix": "",
 "trainNo": "1785K"
 },
@@ -1692,19 +1692,19 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-831-1731N",
+"tx": "1230100-832-1735N",
 "prefix": "",
-"trainNo": "1731N"
+"trainNo": "1735N"
 },
 {
 "time": "17:52",
 "type": "普通",
 "typeNote": "",
-"dest": "青砥",
+"dest": "京成高砂",
 "start": false,
-"tx": "1230100-832-1641H",
+"tx": "1230100-833-1637H",
 "prefix": "",
-"trainNo": "1641H"
+"trainNo": "1637H"
 },
 {
 "time": "17:55",
@@ -1712,9 +1712,9 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-833-1761T",
+"tx": "1230100-834-1759T",
 "prefix": "",
-"trainNo": "1761T"
+"trainNo": "1759T"
 },
 {
 "time": "17:59",
@@ -1722,9 +1722,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-835-1735H",
+"tx": "1230100-836-1787H",
 "prefix": "",
-"trainNo": "1735H"
+"trainNo": "1787H"
 },
 {
 "time": "18:04",
@@ -1732,7 +1732,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-836-1625H",
+"tx": "1230100-837-1625H",
 "prefix": "",
 "trainNo": "1625H"
 },
@@ -1742,7 +1742,7 @@
 "typeNote": "",
 "dest": "芝山千代田",
 "start": false,
-"tx": "1230100-837-1751K",
+"tx": "1230100-838-1751K",
 "prefix": "",
 "trainNo": "1751K"
 },
@@ -1752,7 +1752,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-839-1721N",
+"tx": "1230100-840-1721N",
 "prefix": "",
 "trainNo": "1721N"
 },
@@ -1762,7 +1762,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-841-1671H",
+"tx": "1230100-842-1671H",
 "prefix": "",
 "trainNo": "1671H"
 },
@@ -1772,7 +1772,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-842-1775K",
+"tx": "1230100-843-1775K",
 "prefix": "",
 "trainNo": "1775K"
 },
@@ -1782,9 +1782,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-843-1763T",
+"tx": "1230100-844-1761T",
 "prefix": "",
-"trainNo": "1763T"
+"trainNo": "1761T"
 },
 {
 "time": "18:24",
@@ -1792,7 +1792,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-844-1681H",
+"tx": "1230100-845-1681H",
 "prefix": "",
 "trainNo": "1681H"
 },
@@ -1802,7 +1802,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-845-1873K",
+"tx": "1230100-846-1873K",
 "prefix": "",
 "trainNo": "1873K"
 },
@@ -1812,7 +1812,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-847-1729N",
+"tx": "1230100-848-1729N",
 "prefix": "",
 "trainNo": "1729N"
 },
@@ -1822,9 +1822,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-848-1773H",
+"tx": "1230100-849-1769H",
 "prefix": "",
-"trainNo": "1773H"
+"trainNo": "1769H"
 },
 {
 "time": "18:36",
@@ -1832,7 +1832,7 @@
 "typeNote": "",
 "dest": "芝山千代田",
 "start": false,
-"tx": "1230100-849-1855K",
+"tx": "1230100-850-1855K",
 "prefix": "",
 "trainNo": "1855K"
 },
@@ -1842,7 +1842,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-851-1805H",
+"tx": "1230100-852-1805H",
 "prefix": "",
 "trainNo": "1805H"
 },
@@ -1852,7 +1852,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-853-1785H",
+"tx": "1230100-854-1785H",
 "prefix": "",
 "trainNo": "1785H"
 },
@@ -1862,7 +1862,7 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-854-1849T",
+"tx": "1230100-855-1849T",
 "prefix": "",
 "trainNo": "1849T"
 },
@@ -1872,7 +1872,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-855-1825N",
+"tx": "1230100-856-1825N",
 "prefix": "",
 "trainNo": "1825N"
 },
@@ -1882,7 +1882,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-856-1895K",
+"tx": "1230100-857-1895K",
 "prefix": "",
 "trainNo": "1895K"
 },
@@ -1892,9 +1892,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-858-1835N",
+"tx": "1230100-859-1823N",
 "prefix": "",
-"trainNo": "1835N"
+"trainNo": "1823N"
 },
 {
 "time": "19:04",
@@ -1902,9 +1902,9 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-859-1859K",
+"tx": "1230100-860-1857K",
 "prefix": "",
-"trainNo": "1859K"
+"trainNo": "1857K"
 },
 {
 "time": "19:08",
@@ -1912,7 +1912,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-860-1841T",
+"tx": "1230100-861-1841T",
 "prefix": "",
 "trainNo": "1841T"
 },
@@ -1922,9 +1922,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-861-1865T",
+"tx": "1230100-862-1863T",
 "prefix": "",
-"trainNo": "1865T"
+"trainNo": "1863T"
 },
 {
 "time": "19:16",
@@ -1932,7 +1932,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-862-1879Kb",
+"tx": "1230100-863-1879Kb",
 "prefix": "",
 "trainNo": "1879Kb"
 },
@@ -1942,7 +1942,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-864-1819T",
+"tx": "1230100-865-1819T",
 "prefix": "",
 "trainNo": "1819T"
 },
@@ -1952,7 +1952,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-866-1831T",
+"tx": "1230100-867-1831T",
 "prefix": "",
 "trainNo": "1831T"
 },
@@ -1962,7 +1962,7 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-867-1877K",
+"tx": "1230100-868-1877K",
 "prefix": "",
 "trainNo": "1877K"
 },
@@ -1970,9 +1970,9 @@
 "time": "19:31",
 "type": "普通",
 "typeNote": "",
-"dest": "印西牧の原",
+"dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-868-1927N",
+"tx": "1230100-869-1927N",
 "prefix": "",
 "trainNo": "1927N"
 },
@@ -1982,7 +1982,7 @@
 "typeNote": "",
 "dest": "芝山千代田",
 "start": false,
-"tx": "1230100-870-1983K",
+"tx": "1230100-871-1983K",
 "prefix": "",
 "trainNo": "1983K"
 },
@@ -1990,9 +1990,9 @@
 "time": "19:42",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
-"tx": "1230100-872-1853H",
+"tx": "1230100-873-1853H",
 "prefix": "",
 "trainNo": "1853H"
 },
@@ -2002,7 +2002,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-874-1993K",
+"tx": "1230100-875-1993K",
 "prefix": "",
 "trainNo": "1993K"
 },
@@ -2012,7 +2012,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-875-1901T",
+"tx": "1230100-876-1901T",
 "prefix": "",
 "trainNo": "1901T"
 },
@@ -2022,9 +2022,9 @@
 "typeNote": "",
 "dest": "京成佐倉",
 "start": false,
-"tx": "1230100-877-1927T",
+"tx": "1230100-878-1903T",
 "prefix": "",
-"trainNo": "1927T"
+"trainNo": "1903T"
 },
 {
 "time": "20:01",
@@ -2032,7 +2032,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-878-1833H",
+"tx": "1230100-879-1833H",
 "prefix": "",
 "trainNo": "1833H"
 },
@@ -2042,7 +2042,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-879-1965Kb",
+"tx": "1230100-880-1965Kb",
 "prefix": "",
 "trainNo": "1965Kb"
 },
@@ -2052,7 +2052,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-881-1979H",
+"tx": "1230100-882-1979H",
 "prefix": "",
 "trainNo": "1979H"
 },
@@ -2062,7 +2062,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-882-1937N",
+"tx": "1230100-883-1937N",
 "prefix": "",
 "trainNo": "1937N"
 },
@@ -2072,7 +2072,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-883-1813H",
+"tx": "1230100-884-1813H",
 "prefix": "",
 "trainNo": "1813H"
 },
@@ -2082,7 +2082,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-884-1925T",
+"tx": "1230100-885-1925T",
 "prefix": "",
 "trainNo": "1925T"
 },
@@ -2092,9 +2092,9 @@
 "typeNote": "",
 "dest": "芝山千代田",
 "start": false,
-"tx": "1230100-886-1961K",
+"tx": "1230100-887-1959K",
 "prefix": "",
-"trainNo": "1961K"
+"trainNo": "1959K"
 },
 {
 "time": "20:32",
@@ -2102,9 +2102,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-888-1987H",
+"tx": "1230100-889-1931H",
 "prefix": "",
-"trainNo": "1987H"
+"trainNo": "1931H"
 },
 {
 "time": "20:37",
@@ -2112,7 +2112,7 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-889-2067K",
+"tx": "1230100-890-2067K",
 "prefix": "",
 "trainNo": "2067K"
 },
@@ -2122,7 +2122,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-891-1955H",
+"tx": "1230100-892-1955H",
 "prefix": "",
 "trainNo": "1955H"
 },
@@ -2132,9 +2132,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-892-2053T",
+"tx": "1230100-893-2063K",
 "prefix": "",
-"trainNo": "2053T"
+"trainNo": "2063K"
 },
 {
 "time": "20:55",
@@ -2142,7 +2142,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-894-2053K",
+"tx": "1230100-895-2053K",
 "prefix": "",
 "trainNo": "2053K"
 },
@@ -2152,9 +2152,9 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-895-2091K",
+"tx": "1230100-896-2085K",
 "prefix": "",
-"trainNo": "2091K"
+"trainNo": "2085K"
 },
 {
 "time": "21:04",
@@ -2162,9 +2162,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-896-2033N",
+"tx": "1230100-897-2031N",
 "prefix": "",
-"trainNo": "2033N"
+"trainNo": "2031N"
 },
 {
 "time": "21:09",
@@ -2172,17 +2172,17 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-897-2055T",
+"tx": "1230100-898-2053T",
 "prefix": "",
-"trainNo": "2055T"
+"trainNo": "2053T"
 },
 {
-"time": "21:14",
+"time": "21:15",
 "type": "普通",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-899-2081K",
+"tx": "1230100-900-2081K",
 "prefix": "",
 "trainNo": "2081K"
 },
@@ -2192,9 +2192,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-901-2009T",
+"tx": "1230100-902-2061H",
 "prefix": "",
-"trainNo": "2009T"
+"trainNo": "2061H"
 },
 {
 "time": "21:29",
@@ -2202,9 +2202,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-903-2107K",
+"tx": "1230100-904-2137H",
 "prefix": "",
-"trainNo": "2107K"
+"trainNo": "2137H"
 },
 {
 "time": "21:33",
@@ -2212,7 +2212,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-905-2089K",
+"tx": "1230100-906-2089K",
 "prefix": "",
 "trainNo": "2089K"
 },
@@ -2222,19 +2222,19 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-907-2001K",
+"tx": "1230100-908-2007K",
 "prefix": "",
-"trainNo": "2001K"
+"trainNo": "2007K"
 },
 {
 "time": "21:47",
 "type": "普通",
 "typeNote": "",
-"dest": "京成高砂",
+"dest": "青砥",
 "start": false,
-"tx": "1230100-908-2157K",
+"tx": "1230100-909-2133T",
 "prefix": "",
-"trainNo": "2157K"
+"trainNo": "2133T"
 },
 {
 "time": "21:55",
@@ -2242,7 +2242,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-910-2121N",
+"tx": "1230100-911-2121N",
 "prefix": "",
 "trainNo": "2121N"
 },
@@ -2252,7 +2252,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-912-2027H",
+"tx": "1230100-913-2027H",
 "prefix": "",
 "trainNo": "2027H"
 },
@@ -2262,7 +2262,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "1230100-914-2163H",
+"tx": "1230100-915-2163H",
 "prefix": "",
 "trainNo": "2163H"
 },
@@ -2272,9 +2272,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-916-2123N",
+"tx": "1230100-917-2133N",
 "prefix": "",
-"trainNo": "2123N"
+"trainNo": "2133N"
 },
 {
 "time": "22:24",
@@ -2282,9 +2282,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "1230100-918-2163K",
+"tx": "1230100-919-2161K",
 "prefix": "",
-"trainNo": "2163K"
+"trainNo": "2161K"
 },
 {
 "time": "22:34",
@@ -2292,9 +2292,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-920-2237N",
+"tx": "1230100-921-2137N",
 "prefix": "",
-"trainNo": "2237N"
+"trainNo": "2137N"
 },
 {
 "time": "22:43",
@@ -2302,7 +2302,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-922-2171H",
+"tx": "1230100-923-2171H",
 "prefix": "",
 "trainNo": "2171H"
 },
@@ -2312,9 +2312,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-925-2277K",
+"tx": "1230100-926-2227N",
 "prefix": "",
-"trainNo": "2277K"
+"trainNo": "2227N"
 },
 {
 "time": "23:02",
@@ -2322,9 +2322,9 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-926-2259K",
+"tx": "1230100-927-2257K",
 "prefix": "",
-"trainNo": "2259K"
+"trainNo": "2257K"
 },
 {
 "time": "23:12",
@@ -2332,7 +2332,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-928-2241T",
+"tx": "1230100-929-2241T",
 "prefix": "",
 "trainNo": "2241T"
 },
@@ -2342,7 +2342,7 @@
 "typeNote": "",
 "dest": "京成成田",
 "start": false,
-"tx": "1230100-929-2269Kb",
+"tx": "1230100-930-2269Kb",
 "prefix": "",
 "trainNo": "2269Kb"
 },
@@ -2352,7 +2352,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-931-2219T",
+"tx": "1230100-932-2219T",
 "prefix": "",
 "trainNo": "2219T"
 },
@@ -2362,7 +2362,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "1230100-932-2309K",
+"tx": "1230100-933-2309K",
 "prefix": "",
 "trainNo": "2309K"
 },
@@ -2372,9 +2372,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "1230100-934-2331N",
+"tx": "1230100-935-2335N",
 "prefix": "",
-"trainNo": "2331N"
+"trainNo": "2335N"
 },
 {
 "time": "23:55",
@@ -2382,7 +2382,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-935-2325N",
+"tx": "1230100-936-2325N",
 "prefix": "",
 "trainNo": "2325N"
 },
@@ -2392,9 +2392,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "1230100-937-2265H",
+"tx": "1230100-938-2259H",
 "prefix": "",
-"trainNo": "2265H"
+"trainNo": "2259H"
 }
 ]
 }

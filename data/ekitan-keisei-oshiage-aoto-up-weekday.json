@@ -5,10 +5,10 @@
 {
 "name": "駅探 青砥駅 京成押上線 泉岳寺方面",
 "url": "https://ekitan.com/timetable/railway/line-station/258-5/d1",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -210,7 +210,7 @@
 "time": "6:51",
 "type": "普通",
 "typeNote": "",
-"dest": "羽田空港第１・第２ターミナル",
+"dest": "西馬込",
 "start": false,
 "tx": "960110-3377-622N",
 "prefix": "",
@@ -242,9 +242,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": false,
-"tx": "960110-3380-602T",
+"tx": "960110-3380-606T",
 "prefix": "",
-"trainNo": "602T"
+"trainNo": "606T"
 },
 {
 "time": "7:07",
@@ -382,9 +382,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3394-656K",
+"tx": "960110-3394-602T",
 "prefix": "",
-"trainNo": "656K"
+"trainNo": "602T"
 },
 {
 "time": "7:50",
@@ -422,9 +422,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3398-658K",
+"tx": "960110-3398-656K",
 "prefix": "",
-"trainNo": "658K"
+"trainNo": "656K"
 },
 {
 "time": "8:00",
@@ -462,9 +462,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3402-760K",
+"tx": "960110-3402-758K",
 "prefix": "",
-"trainNo": "760K"
+"trainNo": "758K"
 },
 {
 "time": "8:10",
@@ -492,9 +492,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3405-762K",
+"tx": "960110-3405-760K",
 "prefix": "",
-"trainNo": "762K"
+"trainNo": "760K"
 },
 {
 "time": "8:20",
@@ -532,9 +532,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3409-706T",
+"tx": "960110-3409-762K",
 "prefix": "",
-"trainNo": "706T"
+"trainNo": "762K"
 },
 {
 "time": "8:30",
@@ -732,9 +732,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": false,
-"tx": "960110-3429-840H",
+"tx": "960110-3429-836H",
 "prefix": "",
-"trainNo": "840H"
+"trainNo": "836H"
 },
 {
 "time": "9:42",
@@ -792,9 +792,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3435-926T",
+"tx": "960110-3435-922N",
 "prefix": "",
-"trainNo": "926T"
+"trainNo": "922N"
 },
 {
 "time": "10:08",
@@ -832,9 +832,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3439-1010T",
+"tx": "960110-3439-1026T",
 "prefix": "",
-"trainNo": "1010T"
+"trainNo": "1026T"
 },
 {
 "time": "10:22",
@@ -912,9 +912,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3447-1022N",
+"tx": "960110-3447-1010T",
 "prefix": "",
-"trainNo": "1022N"
+"trainNo": "1010T"
 },
 {
 "time": "11:03",
@@ -962,9 +962,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3452-1008T",
+"tx": "960110-3452-1020H",
 "prefix": "",
-"trainNo": "1008T"
+"trainNo": "1020H"
 },
 {
 "time": "11:27",
@@ -1012,9 +1012,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3457-1058K",
+"tx": "960110-3457-1056K",
 "prefix": "",
-"trainNo": "1058K"
+"trainNo": "1056K"
 },
 {
 "time": "11:50",
@@ -1092,9 +1092,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3465-1262K",
+"tx": "960110-3465-1260K",
 "prefix": "",
-"trainNo": "1262K"
+"trainNo": "1260K"
 },
 {
 "time": "12:32",
@@ -1282,9 +1282,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3484-1360K",
+"tx": "960110-3484-1358K",
 "prefix": "",
-"trainNo": "1360K"
+"trainNo": "1358K"
 },
 {
 "time": "14:09",
@@ -1302,9 +1302,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": true,
-"tx": "960110-3486-1440H",
+"tx": "960110-3486-1436H",
 "prefix": "",
-"trainNo": "1440H"
+"trainNo": "1436H"
 },
 {
 "time": "14:17",
@@ -1322,9 +1322,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3488-1326T",
+"tx": "960110-3488-1302T",
 "prefix": "",
-"trainNo": "1326T"
+"trainNo": "1302T"
 },
 {
 "time": "14:29",
@@ -1402,9 +1402,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3496-1456K",
+"tx": "960110-3496-1432N",
 "prefix": "",
-"trainNo": "1456K"
+"trainNo": "1432N"
 },
 {
 "time": "15:09",
@@ -1477,14 +1477,14 @@
 "trainNo": "1480K"
 },
 {
-"time": "15:41",
+"time": "15:40",
 "type": "普通",
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3504-1430N",
+"tx": "960110-3504-1434N",
 "prefix": "",
-"trainNo": "1430N"
+"trainNo": "1434N"
 },
 {
 "time": "15:48",
@@ -1547,7 +1547,7 @@
 "trainNo": "1500K"
 },
 {
-"time": "16:12",
+"time": "16:11",
 "type": "普通",
 "typeNote": "",
 "dest": "西馬込",
@@ -1557,7 +1557,7 @@
 "trainNo": "1672K"
 },
 {
-"time": "16:18",
+"time": "16:17",
 "type": "普通",
 "typeNote": "",
 "dest": "京急久里浜",
@@ -1702,9 +1702,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3526-1634N",
+"tx": "960110-3526-1622N",
 "prefix": "",
-"trainNo": "1634N"
+"trainNo": "1622N"
 },
 {
 "time": "17:20",
@@ -1712,9 +1712,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": true,
-"tx": "960110-3527-1764H",
+"tx": "960110-3527-1758H",
 "prefix": "",
-"trainNo": "1764H"
+"trainNo": "1758H"
 },
 {
 "time": "17:24",
@@ -1752,9 +1752,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": true,
-"tx": "960110-3531-1758H",
+"tx": "960110-3531-1764H",
 "prefix": "",
-"trainNo": "1758H"
+"trainNo": "1764H"
 },
 {
 "time": "17:38",
@@ -1792,19 +1792,19 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3535-1758K",
+"tx": "960110-3535-1756K",
 "prefix": "",
-"trainNo": "1758K"
+"trainNo": "1756K"
 },
 {
 "time": "17:51",
 "type": "普通",
 "typeNote": "",
-"dest": "京急久里浜",
+"dest": "三崎口",
 "start": false,
-"tx": "960110-3536-1708T",
+"tx": "960110-3536-1720H",
 "prefix": "",
-"trainNo": "1708T"
+"trainNo": "1720H"
 },
 {
 "time": "17:55",
@@ -1872,9 +1872,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3543-1726T",
+"tx": "960110-3543-1702T",
 "prefix": "",
-"trainNo": "1726T"
+"trainNo": "1702T"
 },
 {
 "time": "18:21",
@@ -1911,10 +1911,10 @@
 "type": "普通",
 "typeNote": "",
 "dest": "京急久里浜",
-"start": true,
-"tx": "960110-3547-1840H",
+"start": false,
+"tx": "960110-3547-1806K",
 "prefix": "",
-"trainNo": "1840H"
+"trainNo": "1806K"
 },
 {
 "time": "18:33",
@@ -1952,9 +1952,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3551-1860K",
+"tx": "960110-3551-1858K",
 "prefix": "",
-"trainNo": "1860K"
+"trainNo": "1858K"
 },
 {
 "time": "18:52",
@@ -1972,9 +1972,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3553-1832N",
+"tx": "960110-3553-1830N",
 "prefix": "",
-"trainNo": "1832N"
+"trainNo": "1830N"
 },
 {
 "time": "19:00",
@@ -2002,9 +2002,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3556-1922N",
+"tx": "960110-3556-1832N",
 "prefix": "",
-"trainNo": "1922N"
+"trainNo": "1832N"
 },
 {
 "time": "19:11",
@@ -2022,9 +2022,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3558-1832T",
+"tx": "960110-3558-1810T",
 "prefix": "",
-"trainNo": "1832T"
+"trainNo": "1810T"
 },
 {
 "time": "19:20",
@@ -2032,9 +2032,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3559-1906K",
+"tx": "960110-3559-1936H",
 "prefix": "",
-"trainNo": "1906K"
+"trainNo": "1936H"
 },
 {
 "time": "19:24",
@@ -2042,9 +2042,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3560-1856K",
+"tx": "960110-3560-1832T",
 "prefix": "",
-"trainNo": "1856K"
+"trainNo": "1832T"
 },
 {
 "time": "19:30",
@@ -2052,9 +2052,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3561-1852T",
+"tx": "960110-3561-1862K",
 "prefix": "",
-"trainNo": "1852T"
+"trainNo": "1862K"
 },
 {
 "time": "19:32",
@@ -2090,7 +2090,7 @@
 "time": "19:42",
 "type": "普通",
 "typeNote": "",
-"dest": "羽田空港第１・第２ターミナル",
+"dest": "西馬込",
 "start": false,
 "tx": "960110-3565-1984K",
 "prefix": "",
@@ -2100,7 +2100,7 @@
 "time": "19:47",
 "type": "快速",
 "typeNote": "",
-"dest": "西馬込",
+"dest": "羽田空港第１・第２ターミナル",
 "start": false,
 "tx": "960110-3566-1990K",
 "prefix": "",
@@ -2112,9 +2112,9 @@
 "typeNote": "",
 "dest": "京急久里浜",
 "start": false,
-"tx": "960110-3567-1972H",
+"tx": "960110-3567-1968H",
 "prefix": "",
-"trainNo": "1972H"
+"trainNo": "1968H"
 },
 {
 "time": "19:54",
@@ -2122,9 +2122,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3568-1854T",
+"tx": "960110-3568-1852T",
 "prefix": "",
-"trainNo": "1854T"
+"trainNo": "1852T"
 },
 {
 "time": "19:57",
@@ -2142,9 +2142,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3570-1930N",
+"tx": "960110-3570-1934N",
 "prefix": "",
-"trainNo": "1930N"
+"trainNo": "1934N"
 },
 {
 "time": "20:08",
@@ -2152,9 +2152,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3571-1810T",
+"tx": "960110-3571-1826T",
 "prefix": "",
-"trainNo": "1810T"
+"trainNo": "1826T"
 },
 {
 "time": "20:10",
@@ -2162,9 +2162,9 @@
 "typeNote": "",
 "dest": "京急久里浜",
 "start": false,
-"tx": "960110-3572-1934H",
+"tx": "960110-3572-1986H",
 "prefix": "",
-"trainNo": "1934H"
+"trainNo": "1986H"
 },
 {
 "time": "20:13",
@@ -2232,9 +2232,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3579-2062K",
+"tx": "960110-3579-2060K",
 "prefix": "",
-"trainNo": "2062K"
+"trainNo": "2060K"
 },
 {
 "time": "20:45",
@@ -2292,9 +2292,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": true,
-"tx": "960110-3585-2186H",
+"tx": "960110-3585-2130H",
 "prefix": "",
-"trainNo": "2186H"
+"trainNo": "2130H"
 },
 {
 "time": "21:17",
@@ -2302,9 +2302,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "960110-3586-2064T",
+"tx": "960110-3586-2062T",
 "prefix": "",
-"trainNo": "2064T"
+"trainNo": "2062T"
 },
 {
 "time": "21:23",
@@ -2342,9 +2342,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3590-2176K",
+"tx": "960110-3590-2026N",
 "prefix": "",
-"trainNo": "2176K"
+"trainNo": "2026N"
 },
 {
 "time": "21:40",
@@ -2352,9 +2352,9 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "960110-3591-2052H",
+"tx": "960110-3591-2176K",
 "prefix": "",
-"trainNo": "2052H"
+"trainNo": "2176K"
 },
 {
 "time": "21:42",
@@ -2372,9 +2372,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3593-2158K",
+"tx": "960110-3593-2156K",
 "prefix": "",
-"trainNo": "2158K"
+"trainNo": "2156K"
 },
 {
 "time": "21:53",
@@ -2392,9 +2392,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3595-2102T",
+"tx": "960110-3595-2106T",
 "prefix": "",
-"trainNo": "2102T"
+"trainNo": "2106T"
 },
 {
 "time": "22:04",
@@ -2422,9 +2422,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3598-2226T",
+"tx": "960110-3598-2202T",
 "prefix": "",
-"trainNo": "2226T"
+"trainNo": "2202T"
 },
 {
 "time": "22:25",
@@ -2432,19 +2432,19 @@
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "960110-3599-2134N",
+"tx": "960110-3599-2122N",
 "prefix": "",
-"trainNo": "2134N"
+"trainNo": "2122N"
 },
 {
 "time": "22:27",
 "type": "普通",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
-"start": false,
-"tx": "960110-3600-2252T",
+"start": true,
+"tx": "960110-3600-2232T",
 "prefix": "",
-"trainNo": "2252T"
+"trainNo": "2232T"
 },
 {
 "time": "22:37",
@@ -2482,9 +2482,9 @@
 "typeNote": "",
 "dest": "押上",
 "start": true,
-"tx": "960110-3604-2334N",
+"tx": "960110-3604-2322N",
 "prefix": "",
-"trainNo": "2334N"
+"trainNo": "2322N"
 },
 {
 "time": "23:05",
@@ -2492,9 +2492,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3605-2254T",
+"tx": "960110-3605-2252T",
 "prefix": "",
-"trainNo": "2254T"
+"trainNo": "2252T"
 },
 {
 "time": "23:15",
@@ -2502,9 +2502,9 @@
 "typeNote": "",
 "dest": "神奈川新町",
 "start": false,
-"tx": "960110-3606-2306K",
+"tx": "960110-3606-2336H",
 "prefix": "",
-"trainNo": "2306K"
+"trainNo": "2336H"
 },
 {
 "time": "23:24",
@@ -2512,9 +2512,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3607-2208T",
+"tx": "960110-3607-2260H",
 "prefix": "",
-"trainNo": "2208T"
+"trainNo": "2260H"
 },
 {
 "time": "23:36",
@@ -2522,9 +2522,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "960110-3608-2358T",
+"tx": "960110-3608-2356T",
 "prefix": "",
-"trainNo": "2358T"
+"trainNo": "2356T"
 },
 {
 "time": "23:44",
@@ -2532,9 +2532,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "960110-3609-2252H",
+"tx": "960110-3609-2352H",
 "prefix": "",
-"trainNo": "2252H"
+"trainNo": "2352H"
 },
 {
 "time": "23:56",
@@ -2542,9 +2542,9 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "960110-3610-2362T",
+"tx": "960110-3610-2360T",
 "prefix": "",
-"trainNo": "2362T"
+"trainNo": "2360T"
 },
 {
 "time": "0:13",

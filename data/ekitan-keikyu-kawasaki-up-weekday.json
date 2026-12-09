@@ -5,10 +5,10 @@
 {
 "name": "駅探 京急川崎駅 京急本線 泉岳寺方面",
 "url": "https://ekitan.com/timetable/railway/line-station/250-14/d1",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -22,7 +22,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": true,
-"tx": "820110-3078-401",
+"tx": "820110-3067-401",
 "prefix": "",
 "trainNo": "401"
 },
@@ -32,7 +32,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3077-403",
+"tx": "820110-3066-403",
 "prefix": "",
 "trainNo": "403"
 },
@@ -42,7 +42,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "820110-3089-543T",
+"tx": "820110-3078-543T",
 "prefix": "",
 "trainNo": "543T"
 },
@@ -52,7 +52,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3083-505",
+"tx": "820110-3072-505",
 "prefix": "",
 "trainNo": "505"
 },
@@ -62,7 +62,7 @@
 "typeNote": "成田スカイアクセス線経由",
 "dest": "成田空港",
 "start": false,
-"tx": "820110-3094-505K",
+"tx": "820110-3083-505K",
 "prefix": "",
 "trainNo": "505K"
 },
@@ -72,7 +72,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3082-401D",
+"tx": "820110-3071-401D",
 "prefix": "",
 "trainNo": "401D"
 },
@@ -82,7 +82,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3076-407",
+"tx": "820110-3065-407",
 "prefix": "",
 "trainNo": "407"
 },
@@ -92,7 +92,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3075-419A",
+"tx": "820110-3064-419A",
 "prefix": "",
 "trainNo": "419A"
 },
@@ -102,7 +102,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": true,
-"tx": "820110-3112-509",
+"tx": "820110-3101-509",
 "prefix": "",
 "trainNo": "509"
 },
@@ -112,7 +112,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3088-551H",
+"tx": "820110-3076-551H",
 "prefix": "",
 "trainNo": "551H"
 },
@@ -122,7 +122,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3086-511",
+"tx": "820110-3075-511",
 "prefix": "",
 "trainNo": "511"
 },
@@ -132,17 +132,17 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3120-517D",
+"tx": "820110-3109-517D",
 "prefix": "",
 "trainNo": "517D"
 },
 {
-"time": "6:04",
+"time": "6:03",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3084-525H",
+"tx": "820110-3073-525H",
 "prefix": "",
 "trainNo": "525H"
 },
@@ -152,7 +152,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3079-413",
+"tx": "820110-3068-413",
 "prefix": "",
 "trainNo": "413"
 },
@@ -162,7 +162,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3103-587D",
+"tx": "820110-3092-587D",
 "prefix": "",
 "trainNo": "587D"
 },
@@ -172,7 +172,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3100-531H",
+"tx": "820110-3089-531H",
 "prefix": "",
 "trainNo": "531H"
 },
@@ -182,7 +182,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3122-515",
+"tx": "820110-3112-515",
 "prefix": "",
 "trainNo": "515"
 },
@@ -192,9 +192,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3111-541D",
+"tx": "820110-3103-537D",
 "prefix": "",
-"trainNo": "541D"
+"trainNo": "537D"
 },
 {
 "time": "6:27",
@@ -202,7 +202,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3098-553H",
+"tx": "820110-3087-553H",
 "prefix": "",
 "trainNo": "553H"
 },
@@ -212,7 +212,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3113-577C",
+"tx": "820110-3100-577C",
 "prefix": "",
 "trainNo": "577C"
 },
@@ -222,17 +222,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3081-419",
+"tx": "820110-3070-419",
 "prefix": "",
 "trainNo": "419"
 },
 {
-"time": "6:38",
+"time": "6:37",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3108-555H",
+"tx": "820110-3098-555H",
 "prefix": "",
 "trainNo": "555H"
 },
@@ -242,7 +242,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3091-521",
+"tx": "820110-3080-521",
 "prefix": "",
 "trainNo": "521"
 },
@@ -252,7 +252,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3115-557H",
+"tx": "820110-3104-557H",
 "prefix": "",
 "trainNo": "557H"
 },
@@ -262,7 +262,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3093-523",
+"tx": "820110-3082-523",
 "prefix": "",
 "trainNo": "523"
 },
@@ -272,7 +272,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3127-641T",
+"tx": "820110-3116-641T",
 "prefix": "",
 "trainNo": "641T"
 },
@@ -282,7 +282,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3130-659H",
+"tx": "820110-3119-659H",
 "prefix": "",
 "trainNo": "659H"
 },
@@ -292,57 +292,57 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3101-525",
+"tx": "820110-3090-525",
 "prefix": "",
 "trainNo": "525"
 },
 {
-"time": "7:06",
+"time": "7:05",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3124-661H",
+"tx": "820110-3113-561H",
 "prefix": "",
-"trainNo": "661H"
+"trainNo": "561H"
 },
 {
-"time": "7:07",
+"time": "7:06",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3160-627",
+"tx": "820110-3149-627",
 "prefix": "",
 "trainNo": "627"
 },
 {
-"time": "7:13",
+"time": "7:12",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3147-663H",
+"tx": "820110-3136-663H",
 "prefix": "",
 "trainNo": "663H"
 },
 {
-"time": "7:15",
+"time": "7:13",
 "type": "普通",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3106-571",
+"tx": "820110-3095-571",
 "prefix": "",
 "trainNo": "571"
 },
 {
-"time": "7:20",
+"time": "7:19",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3143-601B",
+"tx": "820110-3132-601B",
 "prefix": "",
 "trainNo": "601B"
 },
@@ -352,7 +352,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3114-529",
+"tx": "820110-3102-529",
 "prefix": "",
 "trainNo": "529"
 },
@@ -362,7 +362,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3138-665H",
+"tx": "820110-3126-665H",
 "prefix": "",
 "trainNo": "665H"
 },
@@ -372,37 +372,37 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3123-573",
+"tx": "820110-3129-673",
 "prefix": "",
-"trainNo": "573"
+"trainNo": "673"
 },
 {
-"time": "7:32",
+"time": "7:31",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3154-603B",
+"tx": "820110-3142-603B",
 "prefix": "",
 "trainNo": "603B"
 },
 {
-"time": "7:33",
+"time": "7:32",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3129-631",
+"tx": "820110-3111-531",
 "prefix": "",
-"trainNo": "631"
+"trainNo": "531"
 },
 {
-"time": "7:38",
+"time": "7:37",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3156-667H",
+"tx": "820110-3145-667H",
 "prefix": "",
 "trainNo": "667H"
 },
@@ -412,17 +412,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3146-605C",
+"tx": "820110-3134-605C",
 "prefix": "",
 "trainNo": "605C"
 },
 {
-"time": "7:44",
+"time": "7:43",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3136-633",
+"tx": "820110-3133-633",
 "prefix": "",
 "trainNo": "633"
 },
@@ -432,7 +432,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3167-669H",
+"tx": "820110-3155-669H",
 "prefix": "",
 "trainNo": "669H"
 },
@@ -442,27 +442,27 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3171-607C",
+"tx": "820110-3162-607C",
 "prefix": "",
 "trainNo": "607C"
 },
 {
-"time": "7:54",
+"time": "7:53",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3158-635",
+"tx": "820110-3147-635",
 "prefix": "",
 "trainNo": "635"
 },
 {
-"time": "7:58",
+"time": "7:57",
 "type": "特急",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3185-771C",
+"tx": "820110-3173-771C",
 "prefix": "",
 "trainNo": "771C"
 },
@@ -472,7 +472,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3163-671H",
+"tx": "820110-3152-671H",
 "prefix": "",
 "trainNo": "671H"
 },
@@ -482,17 +482,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3182-709C",
+"tx": "820110-3170-709C",
 "prefix": "",
 "trainNo": "709C"
 },
 {
-"time": "8:06",
+"time": "8:05",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3169-601",
+"tx": "820110-3157-601",
 "prefix": "",
 "trainNo": "601"
 },
@@ -502,7 +502,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3194-773C",
+"tx": "820110-3182-773C",
 "prefix": "",
 "trainNo": "773C"
 },
@@ -512,7 +512,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3175-673H",
+"tx": "820110-3163-673H",
 "prefix": "",
 "trainNo": "673H"
 },
@@ -522,7 +522,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3189-711C",
+"tx": "820110-3177-711C",
 "prefix": "",
 "trainNo": "711C"
 },
@@ -532,7 +532,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3177-737",
+"tx": "820110-3165-737",
 "prefix": "",
 "trainNo": "737"
 },
@@ -542,7 +542,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3186-775C",
+"tx": "820110-3176-775C",
 "prefix": "",
 "trainNo": "775C"
 },
@@ -552,7 +552,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3183-775H",
+"tx": "820110-3171-775H",
 "prefix": "",
 "trainNo": "775H"
 },
@@ -562,7 +562,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3200-713C",
+"tx": "820110-3188-713C",
 "prefix": "",
 "trainNo": "713C"
 },
@@ -572,7 +572,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3159-639",
+"tx": "820110-3148-639",
 "prefix": "",
 "trainNo": "639"
 },
@@ -582,7 +582,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3191-777H",
+"tx": "820110-3180-777H",
 "prefix": "",
 "trainNo": "777H"
 },
@@ -592,27 +592,27 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3166-677",
+"tx": "820110-3154-677",
 "prefix": "",
 "trainNo": "677"
 },
 {
-"time": "8:38",
+"time": "8:37",
 "type": "特急",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3208-715C",
+"tx": "820110-3196-715C",
 "prefix": "",
 "trainNo": "715C"
 },
 {
-"time": "8:39",
+"time": "8:38",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3172-641",
+"tx": "820110-3159-641",
 "prefix": "",
 "trainNo": "641"
 },
@@ -622,7 +622,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3202-779H",
+"tx": "820110-3190-779H",
 "prefix": "",
 "trainNo": "779H"
 },
@@ -632,7 +632,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3181-779",
+"tx": "820110-3169-779",
 "prefix": "",
 "trainNo": "779"
 },
@@ -642,7 +642,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3218-717B",
+"tx": "820110-3206-717B",
 "prefix": "",
 "trainNo": "717B"
 },
@@ -652,17 +652,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3201-705",
+"tx": "820110-3189-705",
 "prefix": "",
 "trainNo": "705"
 },
 {
-"time": "8:53",
+"time": "8:52",
 "type": "特急",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3228-877C",
+"tx": "820110-3215-877C",
 "prefix": "",
 "trainNo": "877C"
 },
@@ -672,17 +672,17 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3211-781H",
+"tx": "820110-3199-781H",
 "prefix": "",
 "trainNo": "781H"
 },
 {
-"time": "8:59",
+"time": "8:58",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3227-819B",
+"tx": "820110-3214-819B",
 "prefix": "",
 "trainNo": "819B"
 },
@@ -692,7 +692,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3193-743",
+"tx": "820110-3179-743",
 "prefix": "",
 "trainNo": "743"
 },
@@ -702,17 +702,17 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3220-783H",
+"tx": "820110-3208-783H",
 "prefix": "",
 "trainNo": "783H"
 },
 {
-"time": "9:05",
+"time": "9:04",
 "type": "普通",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3199-703",
+"tx": "820110-3187-703",
 "prefix": "",
 "trainNo": "703"
 },
@@ -722,7 +722,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3245-841T",
+"tx": "820110-3232-841T",
 "prefix": "",
 "trainNo": "841T"
 },
@@ -732,9 +732,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3219-707",
+"tx": "820110-3207-765",
 "prefix": "",
-"trainNo": "707"
+"trainNo": "765"
 },
 {
 "time": "9:16",
@@ -742,27 +742,27 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3240-885H",
+"tx": "820110-3227-885H",
 "prefix": "",
 "trainNo": "885H"
 },
 {
-"time": "9:22",
+"time": "9:21",
 "type": "特急",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3249-821C",
+"tx": "820110-3217-823C",
 "prefix": "",
-"trainNo": "821C"
+"trainNo": "823C"
 },
 {
-"time": "9:23",
+"time": "9:22",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3216-745",
+"tx": "820110-3204-745",
 "prefix": "",
 "trainNo": "745"
 },
@@ -772,7 +772,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3224-875",
+"tx": "820110-3211-875",
 "prefix": "",
 "trainNo": "875"
 },
@@ -782,17 +782,17 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3243-887H",
+"tx": "820110-3230-887H",
 "prefix": "",
 "trainNo": "887H"
 },
 {
-"time": "9:34",
+"time": "9:33",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3239-811",
+"tx": "820110-3226-811",
 "prefix": "",
 "trainNo": "811"
 },
@@ -802,7 +802,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "820110-3253-829SH",
+"tx": "820110-3238-829SH",
 "prefix": "",
 "trainNo": "829SH"
 },
@@ -812,9 +812,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3233-865",
+"tx": "820110-3220-807",
 "prefix": "",
-"trainNo": "865"
+"trainNo": "807"
 },
 {
 "time": "9:48",
@@ -822,7 +822,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3265-801D",
+"tx": "820110-3251-801D",
 "prefix": "",
 "trainNo": "801D"
 },
@@ -832,7 +832,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3260-851H",
+"tx": "820110-3245-851H",
 "prefix": "",
 "trainNo": "851H"
 },
@@ -842,9 +842,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3258-817",
+"tx": "820110-3225-847",
 "prefix": "",
-"trainNo": "817"
+"trainNo": "847"
 },
 {
 "time": "9:58",
@@ -852,9 +852,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3272-921D",
+"tx": "820110-3257-973D",
 "prefix": "",
-"trainNo": "921D"
+"trainNo": "973D"
 },
 {
 "time": "10:01",
@@ -862,17 +862,17 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3277-925H",
+"tx": "820110-3262-925H",
 "prefix": "",
 "trainNo": "925H"
 },
 {
-"time": "10:05",
+"time": "10:04",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3250-809",
+"tx": "820110-3236-809",
 "prefix": "",
 "trainNo": "809"
 },
@@ -882,19 +882,19 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3279-903D",
+"tx": "820110-3264-903D",
 "prefix": "",
 "trainNo": "903D"
 },
 {
-"time": "10:12",
+"time": "10:11",
 "type": "快特",
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3284-901A",
+"tx": "820110-3269-905A",
 "prefix": "",
-"trainNo": "901A"
+"trainNo": "905A"
 },
 {
 "time": "10:15",
@@ -902,7 +902,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3257-867",
+"tx": "820110-3241-867",
 "prefix": "",
 "trainNo": "867"
 },
@@ -912,9 +912,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3286-923D",
+"tx": "820110-3271-909T",
 "prefix": "",
-"trainNo": "923D"
+"trainNo": "909T"
 },
 {
 "time": "10:21",
@@ -922,7 +922,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3292-953SH",
+"tx": "820110-3277-953SH",
 "prefix": "",
 "trainNo": "953SH"
 },
@@ -932,7 +932,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3263-813",
+"tx": "820110-3249-813",
 "prefix": "",
 "trainNo": "813"
 },
@@ -942,7 +942,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3296-905D",
+"tx": "820110-3281-905D",
 "prefix": "",
 "trainNo": "905D"
 },
@@ -952,7 +952,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3300-903A",
+"tx": "820110-3285-903A",
 "prefix": "",
 "trainNo": "903A"
 },
@@ -962,9 +962,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3270-949R28",
+"tx": "820110-3255-917",
 "prefix": "",
-"trainNo": "949R28"
+"trainNo": "917"
 },
 {
 "time": "10:40",
@@ -972,7 +972,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3289-923H",
+"tx": "820110-3274-923H",
 "prefix": "",
 "trainNo": "923H"
 },
@@ -982,7 +982,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3276-971",
+"tx": "820110-3261-971",
 "prefix": "",
 "trainNo": "971"
 },
@@ -992,7 +992,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3309-1007D",
+"tx": "820110-3294-1007D",
 "prefix": "",
 "trainNo": "1007D"
 },
@@ -1002,9 +1002,9 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3312-1005A",
+"tx": "820110-3295-1015A",
 "prefix": "",
-"trainNo": "1005A"
+"trainNo": "1015A"
 },
 {
 "time": "10:54",
@@ -1012,9 +1012,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3330-1047",
+"tx": "820110-3315-1049",
 "prefix": "",
-"trainNo": "1047"
+"trainNo": "1049"
 },
 {
 "time": "11:00",
@@ -1022,7 +1022,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3307-1055H",
+"tx": "820110-3292-1055H",
 "prefix": "",
 "trainNo": "1055H"
 },
@@ -1032,7 +1032,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3283-951",
+"tx": "820110-3268-951",
 "prefix": "",
 "trainNo": "951"
 },
@@ -1042,7 +1042,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3322-1009D",
+"tx": "820110-3307-1009D",
 "prefix": "",
 "trainNo": "1009D"
 },
@@ -1052,7 +1052,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3323-1007A",
+"tx": "820110-3308-1007A",
 "prefix": "",
 "trainNo": "1007A"
 },
@@ -1062,7 +1062,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3291-921",
+"tx": "820110-3276-921",
 "prefix": "",
 "trainNo": "921"
 },
@@ -1072,7 +1072,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3315-1057H",
+"tx": "820110-3300-1057H",
 "prefix": "",
 "trainNo": "1057H"
 },
@@ -1082,7 +1082,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3299-953",
+"tx": "820110-3284-953",
 "prefix": "",
 "trainNo": "953"
 },
@@ -1092,7 +1092,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3337-1011D",
+"tx": "820110-3321-1011D",
 "prefix": "",
 "trainNo": "1011D"
 },
@@ -1102,7 +1102,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3338-1009A",
+"tx": "820110-3322-1009A",
 "prefix": "",
 "trainNo": "1009A"
 },
@@ -1112,7 +1112,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3317-1077",
+"tx": "820110-3302-1077",
 "prefix": "",
 "trainNo": "1077"
 },
@@ -1122,7 +1122,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3331-1063H",
+"tx": "820110-3316-1063H",
 "prefix": "",
 "trainNo": "1063H"
 },
@@ -1132,7 +1132,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3306-1055",
+"tx": "820110-3291-1055",
 "prefix": "",
 "trainNo": "1055"
 },
@@ -1142,7 +1142,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3350-1113D",
+"tx": "820110-3333-1113D",
 "prefix": "",
 "trainNo": "1113D"
 },
@@ -1152,7 +1152,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3351-1111A",
+"tx": "820110-3334-1111A",
 "prefix": "",
 "trainNo": "1111A"
 },
@@ -1162,7 +1162,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3313-1025",
+"tx": "820110-3298-1025",
 "prefix": "",
 "trainNo": "1025"
 },
@@ -1172,9 +1172,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3345-1065H",
+"tx": "820110-3328-1165H",
 "prefix": "",
-"trainNo": "1065H"
+"trainNo": "1165H"
 },
 {
 "time": "12:04",
@@ -1182,7 +1182,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3321-1027",
+"tx": "820110-3306-1027",
 "prefix": "",
 "trainNo": "1027"
 },
@@ -1192,7 +1192,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3360-1101D",
+"tx": "820110-3343-1101D",
 "prefix": "",
 "trainNo": "1101D"
 },
@@ -1202,7 +1202,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3361-1113A",
+"tx": "820110-3344-1113A",
 "prefix": "",
 "trainNo": "1113A"
 },
@@ -1212,7 +1212,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3328-1029",
+"tx": "820110-3313-1029",
 "prefix": "",
 "trainNo": "1029"
 },
@@ -1222,7 +1222,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3367-1177H",
+"tx": "820110-3350-1177H",
 "prefix": "",
 "trainNo": "1177H"
 },
@@ -1232,7 +1232,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3335-1031",
+"tx": "820110-3319-1031",
 "prefix": "",
 "trainNo": "1031"
 },
@@ -1242,7 +1242,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3374-1103D",
+"tx": "820110-3357-1103D",
 "prefix": "",
 "trainNo": "1103D"
 },
@@ -1252,7 +1252,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3375-1101A",
+"tx": "820110-3358-1101A",
 "prefix": "",
 "trainNo": "1101A"
 },
@@ -1262,9 +1262,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3342-1033R21",
+"tx": "820110-3325-1033R23",
 "prefix": "",
-"trainNo": "1033R21"
+"trainNo": "1033R23"
 },
 {
 "time": "12:39",
@@ -1272,7 +1272,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3364-1101T",
+"tx": "820110-3347-1101T",
 "prefix": "",
 "trainNo": "1101T"
 },
@@ -1282,7 +1282,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3347-1135",
+"tx": "820110-3330-1135",
 "prefix": "",
 "trainNo": "1135"
 },
@@ -1292,7 +1292,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3385-1205D",
+"tx": "820110-3368-1205D",
 "prefix": "",
 "trainNo": "1205D"
 },
@@ -1302,7 +1302,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3386-1203A",
+"tx": "820110-3369-1203A",
 "prefix": "",
 "trainNo": "1203A"
 },
@@ -1312,7 +1312,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3355-1101",
+"tx": "820110-3338-1101",
 "prefix": "",
 "trainNo": "1101"
 },
@@ -1322,9 +1322,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3378-1141H",
+"tx": "820110-3361-1137H",
 "prefix": "",
-"trainNo": "1141H"
+"trainNo": "1137H"
 },
 {
 "time": "13:04",
@@ -1332,7 +1332,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3359-1157",
+"tx": "820110-3342-1157",
 "prefix": "",
 "trainNo": "1157"
 },
@@ -1342,7 +1342,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3397-1207D",
+"tx": "820110-3379-1207D",
 "prefix": "",
 "trainNo": "1207D"
 },
@@ -1352,7 +1352,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3398-1205A",
+"tx": "820110-3373-1205A",
 "prefix": "",
 "trainNo": "1205A"
 },
@@ -1362,7 +1362,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3366-1137",
+"tx": "820110-3349-1137",
 "prefix": "",
 "trainNo": "1137"
 },
@@ -1372,7 +1372,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3390-1225H",
+"tx": "820110-3385-1225H",
 "prefix": "",
 "trainNo": "1225H"
 },
@@ -1382,7 +1382,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3371-1139",
+"tx": "820110-3354-1139",
 "prefix": "",
 "trainNo": "1139"
 },
@@ -1392,7 +1392,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3408-1209D",
+"tx": "820110-3391-1209D",
 "prefix": "",
 "trainNo": "1209D"
 },
@@ -1402,7 +1402,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3409-1207A",
+"tx": "820110-3392-1207A",
 "prefix": "",
 "trainNo": "1207A"
 },
@@ -1412,7 +1412,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3380-1141",
+"tx": "820110-3363-1141",
 "prefix": "",
 "trainNo": "1141"
 },
@@ -1422,7 +1422,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3401-1281H",
+"tx": "820110-3382-1281H",
 "prefix": "",
 "trainNo": "1281H"
 },
@@ -1432,7 +1432,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3384-1205",
+"tx": "820110-3367-1205",
 "prefix": "",
 "trainNo": "1205"
 },
@@ -1442,7 +1442,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3420-1311D",
+"tx": "820110-3403-1311D",
 "prefix": "",
 "trainNo": "1311D"
 },
@@ -1452,7 +1452,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3421-1309A",
+"tx": "820110-3404-1309A",
 "prefix": "",
 "trainNo": "1309A"
 },
@@ -1462,7 +1462,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3389-1243",
+"tx": "820110-3372-1243",
 "prefix": "",
 "trainNo": "1243"
 },
@@ -1472,7 +1472,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3412-1285H",
+"tx": "820110-3395-1285H",
 "prefix": "",
 "trainNo": "1285H"
 },
@@ -1482,9 +1482,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3394-1207",
+"tx": "820110-3376-1265",
 "prefix": "",
-"trainNo": "1207"
+"trainNo": "1265"
 },
 {
 "time": "14:09",
@@ -1492,9 +1492,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3432-1303T",
+"tx": "820110-3414-1307T",
 "prefix": "",
-"trainNo": "1303T"
+"trainNo": "1307T"
 },
 {
 "time": "14:12",
@@ -1502,7 +1502,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3433-1311A",
+"tx": "820110-3415-1311A",
 "prefix": "",
 "trainNo": "1311A"
 },
@@ -1512,7 +1512,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3403-1211",
+"tx": "820110-3384-1211",
 "prefix": "",
 "trainNo": "1211"
 },
@@ -1522,7 +1522,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3424-1387H",
+"tx": "820110-3407-1387H",
 "prefix": "",
 "trainNo": "1387H"
 },
@@ -1532,9 +1532,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3407-1265",
+"tx": "820110-3390-1207",
 "prefix": "",
-"trainNo": "1265"
+"trainNo": "1207"
 },
 {
 "time": "14:29",
@@ -1542,7 +1542,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3445-1301D",
+"tx": "820110-3426-1301D",
 "prefix": "",
 "trainNo": "1301D"
 },
@@ -1552,7 +1552,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3446-1313A",
+"tx": "820110-3427-1313A",
 "prefix": "",
 "trainNo": "1313A"
 },
@@ -1562,9 +1562,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3414-1217",
+"tx": "820110-3397-1247",
 "prefix": "",
-"trainNo": "1217"
+"trainNo": "1247"
 },
 {
 "time": "14:39",
@@ -1572,7 +1572,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3436-1373H",
+"tx": "820110-3418-1373H",
 "prefix": "",
 "trainNo": "1373H"
 },
@@ -1582,7 +1582,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3417-1309",
+"tx": "820110-3400-1309",
 "prefix": "",
 "trainNo": "1309"
 },
@@ -1592,7 +1592,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3457-1403D",
+"tx": "820110-3437-1403D",
 "prefix": "",
 "trainNo": "1403D"
 },
@@ -1602,7 +1602,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3458-1401A",
+"tx": "820110-3438-1401A",
 "prefix": "",
 "trainNo": "1401A"
 },
@@ -1612,9 +1612,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3427-1367R35",
+"tx": "820110-3409-1367R33",
 "prefix": "",
-"trainNo": "1367R35"
+"trainNo": "1367R33"
 },
 {
 "time": "14:59",
@@ -1622,7 +1622,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3449-1353H",
+"tx": "820110-3431-1353H",
 "prefix": "",
 "trainNo": "1353H"
 },
@@ -1632,7 +1632,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3431-1323",
+"tx": "820110-3413-1323",
 "prefix": "",
 "trainNo": "1323"
 },
@@ -1642,7 +1642,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3471-1405D",
+"tx": "820110-3449-1405D",
 "prefix": "",
 "trainNo": "1405D"
 },
@@ -1652,7 +1652,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3470-1403A",
+"tx": "820110-3448-1403A",
 "prefix": "",
 "trainNo": "1403A"
 },
@@ -1662,7 +1662,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3438-1313",
+"tx": "820110-3420-1313",
 "prefix": "",
 "trainNo": "1313"
 },
@@ -1672,7 +1672,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3461-1423H",
+"tx": "820110-3441-1423H",
 "prefix": "",
 "trainNo": "1423H"
 },
@@ -1682,9 +1682,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3442-1349R29",
+"tx": "820110-3423-1317",
 "prefix": "",
-"trainNo": "1349R29"
+"trainNo": "1317"
 },
 {
 "time": "15:29",
@@ -1692,19 +1692,19 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3481-1407D",
+"tx": "820110-3460-1407D",
 "prefix": "",
 "trainNo": "1407D"
 },
 {
-"time": "15:31",
+"time": "15:32",
 "type": "快特",
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3484-1405A",
+"tx": "820110-3461-1415A",
 "prefix": "",
-"trainNo": "1405A"
+"trainNo": "1415A"
 },
 {
 "time": "15:33",
@@ -1712,7 +1712,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3451-1371",
+"tx": "820110-3430-1371",
 "prefix": "",
 "trainNo": "1371"
 },
@@ -1722,17 +1722,17 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3513-1525DX",
+"tx": "820110-3488-1525DX",
 "prefix": "",
 "trainNo": "1525DX"
 },
 {
-"time": "15:41",
+"time": "15:40",
 "type": "快特",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3482-1457SH",
+"tx": "820110-3457-1457SH",
 "prefix": "",
 "trainNo": "1457SH"
 },
@@ -1742,9 +1742,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3456-1447R27",
+"tx": "820110-3436-1449R28",
 "prefix": "",
-"trainNo": "1447R27"
+"trainNo": "1449R28"
 },
 {
 "time": "15:47",
@@ -1752,7 +1752,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3490-1427D",
+"tx": "820110-3465-1427D",
 "prefix": "",
 "trainNo": "1427D"
 },
@@ -1762,7 +1762,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3496-1507A",
+"tx": "820110-3472-1507A",
 "prefix": "",
 "trainNo": "1507A"
 },
@@ -1772,17 +1772,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3463-1451R31",
+"tx": "820110-3442-1451R30",
 "prefix": "",
-"trainNo": "1451R31"
+"trainNo": "1451R30"
 },
 {
-"time": "15:58",
+"time": "15:57",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3495-1509D",
+"tx": "820110-3473-1509D",
 "prefix": "",
 "trainNo": "1509D"
 },
@@ -1792,27 +1792,27 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3487-1463SH",
+"tx": "820110-3467-1563SH",
 "prefix": "",
-"trainNo": "1463SH"
+"trainNo": "1563SH"
 },
 {
-"time": "16:02",
+"time": "16:01",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3467-1421R12",
+"tx": "820110-3445-1421R14",
 "prefix": "",
-"trainNo": "1421R12"
+"trainNo": "1421R14"
 },
 {
-"time": "16:08",
+"time": "16:07",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3501-1529D",
+"tx": "820110-3478-1529D",
 "prefix": "",
 "trainNo": "1529D"
 },
@@ -1822,27 +1822,27 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3499-1509A",
+"tx": "820110-3476-1505A",
 "prefix": "",
-"trainNo": "1509A"
+"trainNo": "1505A"
 },
 {
-"time": "16:12",
+"time": "16:11",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3474-1453",
+"tx": "820110-3452-1453",
 "prefix": "",
 "trainNo": "1453"
 },
 {
-"time": "16:17",
+"time": "16:16",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3510-1511D",
+"tx": "820110-3483-1511D",
 "prefix": "",
 "trainNo": "1511D"
 },
@@ -1852,9 +1852,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3503-1565H",
+"tx": "820110-3489-1559H",
 "prefix": "",
-"trainNo": "1565H"
+"trainNo": "1559H"
 },
 {
 "time": "16:20",
@@ -1862,9 +1862,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3480-1477R39",
+"tx": "820110-3459-1477R37",
 "prefix": "",
-"trainNo": "1477R39"
+"trainNo": "1477R37"
 },
 {
 "time": "16:30",
@@ -1872,57 +1872,57 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3511-1559H",
+"tx": "820110-3486-1565H",
 "prefix": "",
-"trainNo": "1559H"
+"trainNo": "1565H"
 },
 {
-"time": "16:32",
+"time": "16:31",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3489-1455",
+"tx": "820110-3464-1455",
 "prefix": "",
 "trainNo": "1455"
 },
 {
-"time": "16:39",
+"time": "16:37",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3525-1503T",
+"tx": "820110-3501-1507T",
 "prefix": "",
-"trainNo": "1503T"
+"trainNo": "1507T"
 },
 {
-"time": "16:41",
+"time": "16:40",
 "type": "特急",
 "typeNote": "",
 "dest": "押上",
 "start": false,
-"tx": "820110-3518-1577H",
+"tx": "820110-3494-1577H",
 "prefix": "",
 "trainNo": "1577H"
 },
 {
-"time": "16:42",
+"time": "16:41",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3494-1525",
+"tx": "820110-3471-1525",
 "prefix": "",
 "trainNo": "1525"
 },
 {
-"time": "16:48",
+"time": "16:47",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3530-1531D",
+"tx": "820110-3506-1531D",
 "prefix": "",
 "trainNo": "1531D"
 },
@@ -1932,7 +1932,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3523-1561H",
+"tx": "820110-3499-1561H",
 "prefix": "",
 "trainNo": "1561H"
 },
@@ -1942,27 +1942,27 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3500-1527",
+"tx": "820110-3477-1527",
 "prefix": "",
 "trainNo": "1527"
 },
 {
-"time": "16:59",
+"time": "16:57",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3541-1601D",
+"tx": "820110-3516-1601D",
 "prefix": "",
 "trainNo": "1601D"
 },
 {
-"time": "17:02",
+"time": "17:00",
 "type": "特急",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3535-1501T",
+"tx": "820110-3511-1501T",
 "prefix": "",
 "trainNo": "1501T"
 },
@@ -1972,77 +1972,77 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3507-1529",
+"tx": "820110-3482-1529",
 "prefix": "",
 "trainNo": "1529"
 },
 {
-"time": "17:09",
+"time": "17:08",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3548-1621D",
+"tx": "820110-3523-1621D",
 "prefix": "",
 "trainNo": "1621D"
 },
 {
-"time": "17:12",
+"time": "17:10",
 "type": "特急",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3553-1601C",
+"tx": "820110-3527-1601C",
 "prefix": "",
 "trainNo": "1601C"
 },
 {
-"time": "17:14",
+"time": "17:13",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3542-1667H",
+"tx": "820110-3517-1667H",
 "prefix": "",
 "trainNo": "1667H"
 },
 {
-"time": "17:15",
+"time": "17:14",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3515-1531R20",
+"tx": "820110-3491-1531R22",
 "prefix": "",
-"trainNo": "1531R20"
+"trainNo": "1531R22"
 },
 {
-"time": "17:20",
+"time": "17:19",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3556-1603D",
+"tx": "820110-3531-1603D",
 "prefix": "",
 "trainNo": "1603D"
 },
 {
-"time": "17:25",
+"time": "17:23",
 "type": "特急",
 "typeNote": "",
-"dest": "青砥",
+"dest": "京成高砂",
 "start": false,
-"tx": "820110-3549-1641H",
+"tx": "820110-3524-1637H",
 "prefix": "",
-"trainNo": "1641H"
+"trainNo": "1637H"
 },
 {
-"time": "17:26",
+"time": "17:24",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3522-1533",
+"tx": "820110-3498-1533",
 "prefix": "",
 "trainNo": "1533"
 },
@@ -2052,147 +2052,147 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3563-1623D",
+"tx": "820110-3538-1623D",
 "prefix": "",
 "trainNo": "1623D"
 },
 {
-"time": "17:32",
+"time": "17:31",
 "type": "特急",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3565-1603C",
+"tx": "820110-3541-1603C",
 "prefix": "",
 "trainNo": "1603C"
 },
 {
-"time": "17:33",
+"time": "17:32",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3533-1501",
+"tx": "820110-3509-1501",
 "prefix": "",
 "trainNo": "1501"
 },
 {
-"time": "17:36",
+"time": "17:35",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3558-1625H",
+"tx": "820110-3532-1625H",
 "prefix": "",
 "trainNo": "1625H"
 },
 {
-"time": "17:40",
+"time": "17:39",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3570-1605D",
+"tx": "820110-3545-1605D",
 "prefix": "",
 "trainNo": "1605D"
 },
 {
-"time": "17:44",
+"time": "17:43",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3566-1671H",
+"tx": "820110-3539-1671H",
 "prefix": "",
 "trainNo": "1671H"
 },
 {
-"time": "17:45",
+"time": "17:44",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3539-1657R33",
+"tx": "820110-3514-1657R32",
 "prefix": "",
-"trainNo": "1657R33"
+"trainNo": "1657R32"
 },
 {
-"time": "17:50",
+"time": "17:49",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3577-1607D",
+"tx": "820110-3550-1607D",
 "prefix": "",
 "trainNo": "1607D"
 },
 {
-"time": "17:52",
+"time": "17:51",
 "type": "特急",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3583-1705C",
+"tx": "820110-3553-1605C",
 "prefix": "",
-"trainNo": "1705C"
+"trainNo": "1605C"
 },
 {
-"time": "17:53",
+"time": "17:52",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3545-1637",
+"tx": "820110-3520-1637",
 "prefix": "",
 "trainNo": "1637"
 },
 {
-"time": "17:56",
+"time": "17:55",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3573-1681H",
+"tx": "820110-3547-1681H",
 "prefix": "",
 "trainNo": "1681H"
 },
 {
-"time": "18:01",
+"time": "18:00",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3587-1725D",
+"tx": "820110-3560-1725D",
 "prefix": "",
 "trainNo": "1725D"
 },
 {
-"time": "18:05",
+"time": "18:04",
 "type": "快特",
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3580-1773SH",
+"tx": "820110-3554-1769SH",
 "prefix": "",
-"trainNo": "1773SH"
+"trainNo": "1769SH"
 },
 {
-"time": "18:06",
+"time": "18:05",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3552-1639",
+"tx": "820110-3528-1639",
 "prefix": "",
 "trainNo": "1639"
 },
 {
-"time": "18:10",
+"time": "18:09",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3594-1727D",
+"tx": "820110-3567-1727D",
 "prefix": "",
 "trainNo": "1727D"
 },
@@ -2202,7 +2202,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3597-1707C",
+"tx": "820110-3570-1707C",
 "prefix": "",
 "trainNo": "1707C"
 },
@@ -2212,7 +2212,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3560-1641",
+"tx": "820110-3535-1641",
 "prefix": "",
 "trainNo": "1641"
 },
@@ -2222,37 +2222,37 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3588-1785H",
+"tx": "820110-3561-1785H",
 "prefix": "",
 "trainNo": "1785H"
 },
 {
-"time": "18:19",
+"time": "18:18",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3568-1605",
+"tx": "820110-3542-1605",
 "prefix": "",
 "trainNo": "1605"
 },
 {
-"time": "18:22",
+"time": "18:23",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3602-1709D",
+"tx": "820110-3575-1709D",
 "prefix": "",
 "trainNo": "1709D"
 },
 {
-"time": "18:27",
+"time": "18:26",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3595-1717A",
+"tx": "820110-3568-1717A",
 "prefix": "",
 "trainNo": "1717A"
 },
@@ -2262,7 +2262,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3575-1643",
+"tx": "820110-3549-1643",
 "prefix": "",
 "trainNo": "1643"
 },
@@ -2272,7 +2272,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3607-1753D",
+"tx": "820110-3580-1753D",
 "prefix": "",
 "trainNo": "1753D"
 },
@@ -2282,57 +2282,47 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3601-1751H",
+"tx": "820110-3582-1709T",
 "prefix": "",
-"trainNo": "1751H"
+"trainNo": "1709T"
 },
 {
-"time": "18:38",
+"time": "18:39",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3582-1707",
+"tx": "820110-3557-1765",
 "prefix": "",
-"trainNo": "1707"
+"trainNo": "1765"
 },
 {
-"time": "18:40",
+"time": "18:42",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3614-1729D",
+"tx": "820110-3588-1729D",
 "prefix": "",
 "trainNo": "1729D"
 },
 {
-"time": "18:47",
+"time": "18:46",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3608-1719A",
+"tx": "820110-3581-1719A",
 "prefix": "",
 "trainNo": "1719A"
 },
 {
-"time": "18:48",
-"type": "急行",
-"typeNote": "",
-"dest": "羽田空港第１・第２ターミナル",
-"start": false,
-"tx": "820110-3620-1811D",
-"prefix": "",
-"trainNo": "1811D"
-},
-{
-"time": "18:50",
+"time": "18:49",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3590-1711",
+"tx": "820110-3564-1711",
 "prefix": "",
 "trainNo": "1711"
 },
@@ -2342,37 +2332,37 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3625-1813D",
+"tx": "820110-3599-1811D",
 "prefix": "",
-"trainNo": "1813D"
+"trainNo": "1811D"
 },
 {
-"time": "18:57",
+"time": "18:56",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3623-1831T",
+"tx": "820110-3596-1831T",
 "prefix": "",
 "trainNo": "1831T"
 },
 {
-"time": "19:00",
+"time": "18:59",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3596-1717",
+"tx": "820110-3569-1747",
 "prefix": "",
-"trainNo": "1717"
+"trainNo": "1747"
 },
 {
-"time": "19:04",
+"time": "19:03",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3632-1851D",
+"tx": "820110-3606-1851D",
 "prefix": "",
 "trainNo": "1851D"
 },
@@ -2382,17 +2372,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3621-1811A",
+"tx": "820110-3594-1811A",
 "prefix": "",
 "trainNo": "1811A"
 },
 {
-"time": "19:10",
+"time": "19:09",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3603-1709",
+"tx": "820110-3576-1709",
 "prefix": "",
 "trainNo": "1709"
 },
@@ -2402,17 +2392,17 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3640-1831D",
+"tx": "820110-3613-1813D",
 "prefix": "",
-"trainNo": "1831D"
+"trainNo": "1813D"
 },
 {
 "time": "19:16",
 "type": "快特",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
-"tx": "820110-3629-1853SH",
+"tx": "820110-3602-1853SH",
 "prefix": "",
 "trainNo": "1853SH"
 },
@@ -2422,7 +2412,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3609-1767",
+"tx": "820110-3583-1767",
 "prefix": "",
 "trainNo": "1767"
 },
@@ -2432,9 +2422,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3648-1801D",
+"tx": "820110-3619-1831D",
 "prefix": "",
-"trainNo": "1801D"
+"trainNo": "1831D"
 },
 {
 "time": "19:26",
@@ -2442,19 +2432,19 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3645-1815A",
+"tx": "820110-3617-1815A",
 "prefix": "",
 "trainNo": "1815A"
 },
 {
-"time": "19:29",
+"time": "19:28",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3616-1723R13",
+"tx": "820110-3590-1723R15",
 "prefix": "",
-"trainNo": "1723R13"
+"trainNo": "1723R15"
 },
 {
 "time": "19:33",
@@ -2462,17 +2452,17 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3652-1821D",
+"tx": "820110-3625-1801D",
 "prefix": "",
-"trainNo": "1821D"
+"trainNo": "1801D"
 },
 {
-"time": "19:36",
+"time": "19:35",
 "type": "快特",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3638-1833SH",
+"tx": "820110-3611-1833SH",
 "prefix": "",
 "trainNo": "1833SH"
 },
@@ -2482,7 +2472,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3622-1813",
+"tx": "820110-3595-1813",
 "prefix": "",
 "trainNo": "1813"
 },
@@ -2492,17 +2482,17 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3658-1903D",
+"tx": "820110-3631-1921D",
 "prefix": "",
-"trainNo": "1903D"
+"trainNo": "1921D"
 },
 {
-"time": "19:46",
+"time": "19:45",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3649-1813A",
+"tx": "820110-3622-1813A",
 "prefix": "",
 "trainNo": "1813A"
 },
@@ -2512,9 +2502,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3631-1849",
+"tx": "820110-3604-1817",
 "prefix": "",
-"trainNo": "1849"
+"trainNo": "1817"
 },
 {
 "time": "19:53",
@@ -2522,19 +2512,19 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "820110-3654-1813H",
+"tx": "820110-3626-1813H",
 "prefix": "",
 "trainNo": "1813H"
 },
 {
-"time": "19:58",
+"time": "19:57",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3637-1871R36",
+"tx": "820110-3609-1871R34",
 "prefix": "",
-"trainNo": "1871R36"
+"trainNo": "1871R34"
 },
 {
 "time": "20:03",
@@ -2542,29 +2532,29 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3660-1921A",
+"tx": "820110-3634-1921A",
 "prefix": "",
 "trainNo": "1921A"
 },
 {
-"time": "20:06",
+"time": "20:05",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3672-1957T",
+"tx": "820110-3644-1923D",
 "prefix": "",
-"trainNo": "1957T"
+"trainNo": "1923D"
 },
 {
-"time": "20:09",
+"time": "20:07",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3644-1847",
+"tx": "820110-3616-1849",
 "prefix": "",
-"trainNo": "1847"
+"trainNo": "1849"
 },
 {
 "time": "20:12",
@@ -2572,49 +2562,49 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3678-1907D",
+"tx": "820110-3650-1955T",
 "prefix": "",
-"trainNo": "1907D"
+"trainNo": "1955T"
 },
 {
-"time": "20:15",
+"time": "20:14",
 "type": "特急",
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3666-1955H",
+"tx": "820110-3638-1955H",
 "prefix": "",
 "trainNo": "1955H"
 },
 {
-"time": "20:19",
+"time": "20:18",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3651-1819",
+"tx": "820110-3623-1819",
 "prefix": "",
 "trainNo": "1819"
 },
 {
-"time": "20:25",
+"time": "20:24",
 "type": "快特",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3673-1903A",
+"tx": "820110-3645-1903A",
 "prefix": "",
 "trainNo": "1903A"
 },
 {
-"time": "20:26",
+"time": "20:25",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3684-1925D",
+"tx": "820110-3656-1907D",
 "prefix": "",
-"trainNo": "1925D"
+"trainNo": "1907D"
 },
 {
 "time": "20:28",
@@ -2622,37 +2612,37 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3665-1935",
+"tx": "820110-3637-1935",
 "prefix": "",
 "trainNo": "1935"
 },
 {
-"time": "20:35",
+"time": "20:34",
 "type": "特急",
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3681-1963H",
+"tx": "820110-3653-1963H",
 "prefix": "",
 "trainNo": "1963H"
 },
 {
-"time": "20:36",
+"time": "20:35",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3691-1927D",
+"tx": "820110-3663-1925D",
 "prefix": "",
-"trainNo": "1927D"
+"trainNo": "1925D"
 },
 {
-"time": "20:40",
+"time": "20:39",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3657-1821",
+"tx": "820110-3629-1821",
 "prefix": "",
 "trainNo": "1821"
 },
@@ -2662,27 +2652,27 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3687-1905A",
+"tx": "820110-3659-1905A",
 "prefix": "",
 "trainNo": "1905A"
 },
 {
-"time": "20:48",
+"time": "20:47",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3697-2009D",
+"tx": "820110-3669-2027D",
 "prefix": "",
-"trainNo": "2009D"
+"trainNo": "2027D"
 },
 {
-"time": "20:50",
+"time": "20:49",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3663-1953",
+"tx": "820110-3635-1953",
 "prefix": "",
 "trainNo": "1953"
 },
@@ -2692,9 +2682,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "820110-3702-2009T",
+"tx": "820110-3674-2061H",
 "prefix": "",
-"trainNo": "2009T"
+"trainNo": "2061H"
 },
 {
 "time": "20:56",
@@ -2702,9 +2692,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3705-2053D",
+"tx": "820110-3677-2009D",
 "prefix": "",
-"trainNo": "2053D"
+"trainNo": "2009D"
 },
 {
 "time": "20:59",
@@ -2712,7 +2702,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3670-1977",
+"tx": "820110-3642-1977",
 "prefix": "",
 "trainNo": "1977"
 },
@@ -2722,27 +2712,27 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3698-2007A",
+"tx": "820110-3670-2007A",
 "prefix": "",
 "trainNo": "2007A"
 },
 {
-"time": "21:07",
+"time": "21:06",
 "type": "急行",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3711-2029D",
+"tx": "820110-3683-2053D",
 "prefix": "",
-"trainNo": "2029D"
+"trainNo": "2053D"
 },
 {
-"time": "21:09",
+"time": "21:08",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3676-1955",
+"tx": "820110-3648-1955",
 "prefix": "",
 "trainNo": "1955"
 },
@@ -2752,9 +2742,9 @@
 "typeNote": "成田スカイアクセス線経由",
 "dest": "成田空港",
 "start": false,
-"tx": "820110-3714-2001K",
+"tx": "820110-3686-2007K",
 "prefix": "",
-"trainNo": "2001K"
+"trainNo": "2007K"
 },
 {
 "time": "21:17",
@@ -2762,9 +2752,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3717-2011D",
+"tx": "820110-3689-2029D",
 "prefix": "",
-"trainNo": "2011D"
+"trainNo": "2029D"
 },
 {
 "time": "21:19",
@@ -2772,9 +2762,19 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3682-1925",
+"tx": "820110-3654-1925",
 "prefix": "",
 "trainNo": "1925"
+},
+{
+"time": "21:23",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820110-3698-2011D",
+"prefix": "",
+"trainNo": "2011D"
 },
 {
 "time": "21:25",
@@ -2782,29 +2782,29 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3712-2009A",
+"tx": "820110-3684-2009A",
 "prefix": "",
 "trainNo": "2009A"
 },
 {
-"time": "21:28",
-"type": "急行",
-"typeNote": "",
-"dest": "羽田空港第１・第２ターミナル",
-"start": false,
-"tx": "820110-3726-2013D",
-"prefix": "",
-"trainNo": "2013D"
-},
-{
-"time": "21:30",
+"time": "21:29",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3688-1927",
+"tx": "820110-3660-1927",
 "prefix": "",
 "trainNo": "1927"
+},
+{
+"time": "21:32",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820110-3701-2051D",
+"prefix": "",
+"trainNo": "2051D"
 },
 {
 "time": "21:35",
@@ -2812,37 +2812,27 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "820110-3719-2027H",
+"tx": "820110-3691-2027H",
 "prefix": "",
 "trainNo": "2027H"
 },
 {
-"time": "21:37",
-"type": "急行",
-"typeNote": "",
-"dest": "羽田空港第１・第２ターミナル",
-"start": false,
-"tx": "820110-3729-2051D",
-"prefix": "",
-"trainNo": "2051D"
-},
-{
-"time": "21:39",
+"time": "21:38",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3695-1929",
+"tx": "820110-3667-1929",
 "prefix": "",
 "trainNo": "1929"
 },
 {
-"time": "21:45",
+"time": "21:44",
 "type": "特急",
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3736-2081H",
+"tx": "820110-3706-2081H",
 "prefix": "",
 "trainNo": "2081H"
 },
@@ -2852,7 +2842,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3701-2031",
+"tx": "820110-3673-2031",
 "prefix": "",
 "trainNo": "2031"
 },
@@ -2862,7 +2852,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3730-2019C",
+"tx": "820110-3702-2019C",
 "prefix": "",
 "trainNo": "2019C"
 },
@@ -2872,7 +2862,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3721-2057",
+"tx": "820110-3693-2057",
 "prefix": "",
 "trainNo": "2057"
 },
@@ -2882,17 +2872,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3749-2117C",
+"tx": "820110-3721-2117C",
 "prefix": "",
 "trainNo": "2117C"
 },
 {
-"time": "22:10",
+"time": "22:09",
 "type": "普通",
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3727-2039",
+"tx": "820110-3699-2039",
 "prefix": "",
 "trainNo": "2039"
 },
@@ -2902,7 +2892,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3746-2171H",
+"tx": "820110-3719-2171H",
 "prefix": "",
 "trainNo": "2171H"
 },
@@ -2912,7 +2902,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3733-2041",
+"tx": "820110-3705-2041",
 "prefix": "",
 "trainNo": "2041"
 },
@@ -2922,7 +2912,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3757-2129H",
+"tx": "820110-3726-2129H",
 "prefix": "",
 "trainNo": "2129H"
 },
@@ -2932,7 +2922,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3741-2105",
+"tx": "820110-3713-2105",
 "prefix": "",
 "trainNo": "2105"
 },
@@ -2942,9 +2932,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3772-2135H",
+"tx": "820110-3744-2187H",
 "prefix": "",
-"trainNo": "2135H"
+"trainNo": "2187H"
 },
 {
 "time": "22:42",
@@ -2952,7 +2942,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3748-2143",
+"tx": "820110-3718-2143",
 "prefix": "",
 "trainNo": "2143"
 },
@@ -2962,9 +2952,9 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3779-2273H",
+"tx": "820110-3751-2269H",
 "prefix": "",
-"trainNo": "2273H"
+"trainNo": "2269H"
 },
 {
 "time": "22:54",
@@ -2972,17 +2962,17 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3756-2107",
+"tx": "820110-3728-2165",
 "prefix": "",
-"trainNo": "2107"
+"trainNo": "2165"
 },
 {
-"time": "23:02",
+"time": "23:01",
 "type": "普通",
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3761-2115",
+"tx": "820110-3733-2115",
 "prefix": "",
 "trainNo": "2115"
 },
@@ -2992,9 +2982,9 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3778-2261H",
+"tx": "820110-3750-2251H",
 "prefix": "",
-"trainNo": "2261H"
+"trainNo": "2251H"
 },
 {
 "time": "23:15",
@@ -3002,9 +2992,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3771-2117",
+"tx": "820110-3743-2147",
 "prefix": "",
-"trainNo": "2117"
+"trainNo": "2147"
 },
 {
 "time": "23:28",
@@ -3012,7 +3002,7 @@
 "typeNote": "",
 "dest": "泉岳寺",
 "start": false,
-"tx": "820110-3789-2275H",
+"tx": "820110-3761-2275H",
 "prefix": "",
 "trainNo": "2275H"
 },
@@ -3022,7 +3012,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "820110-3776-2209",
+"tx": "820110-3748-2209",
 "prefix": "",
 "trainNo": "2209"
 },
@@ -3032,7 +3022,7 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3787-2223",
+"tx": "820110-3758-2223",
 "prefix": "",
 "trainNo": "2223"
 },
@@ -3042,9 +3032,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "820110-3797-2265H",
+"tx": "820110-3769-2259H",
 "prefix": "",
-"trainNo": "2265H"
+"trainNo": "2259H"
 },
 {
 "time": "23:56",
@@ -3052,9 +3042,9 @@
 "typeNote": "",
 "dest": "品川",
 "start": false,
-"tx": "820110-3802-2235R24",
+"tx": "820110-3762-2213R12",
 "prefix": "",
-"trainNo": "2235R24"
+"trainNo": "2213R12"
 }
 ]
 }

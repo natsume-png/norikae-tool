@@ -5,10 +5,10 @@
 {
 "name": "駅探 成田空港(空港第２ビル)駅 京成成田スカイアクセス線 成田空港方面",
 "url": "https://ekitan.com/timetable/railway/line-station/682-6/d2",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -17,12 +17,12 @@
 "direction": "成田空港方面",
 "trains": [
 {
-"time": "6:13",
+"time": "6:19",
 "type": "アクセス特急",
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-202-403T",
+"tx": "5730100-203-403T",
 "prefix": "",
 "trainNo": "403T"
 },
@@ -32,7 +32,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-206-505K",
+"tx": "5730100-207-505K",
 "prefix": "",
 "trainNo": "505K"
 },
@@ -42,7 +42,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-210-501K",
+"tx": "5730100-211-501K",
 "prefix": "",
 "trainNo": "501K"
 },
@@ -52,7 +52,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-212-611K",
+"tx": "5730100-213-611K",
 "prefix": "",
 "trainNo": "611K"
 },
@@ -62,7 +62,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-215-607K",
+"tx": "5730100-216-607K",
 "prefix": "",
 "trainNo": "607K"
 },
@@ -72,7 +72,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-219-719T",
+"tx": "5730100-220-719T",
 "prefix": "",
 "trainNo": "719T"
 },
@@ -82,7 +82,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-225-729Tb",
+"tx": "5730100-226-729Tb",
 "prefix": "",
 "trainNo": "729Tb"
 },
@@ -92,7 +92,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-230-803K",
+"tx": "5730100-231-803K",
 "prefix": "",
 "trainNo": "803K"
 },
@@ -102,7 +102,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-234-843T",
+"tx": "5730100-235-843T",
 "prefix": "",
 "trainNo": "843T"
 },
@@ -112,7 +112,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-237-901K",
+"tx": "5730100-238-901K",
 "prefix": "",
 "trainNo": "901K"
 },
@@ -122,7 +122,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-241-1011K",
+"tx": "5730100-242-1011K",
 "prefix": "",
 "trainNo": "1011K"
 },
@@ -132,7 +132,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-244-1119T",
+"tx": "5730100-245-1119T",
 "prefix": "",
 "trainNo": "1119T"
 },
@@ -142,7 +142,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-247-1129T",
+"tx": "5730100-248-1129T",
 "prefix": "",
 "trainNo": "1129T"
 },
@@ -152,7 +152,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-250-1203K",
+"tx": "5730100-251-1203K",
 "prefix": "",
 "trainNo": "1203K"
 },
@@ -162,7 +162,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-253-1301K",
+"tx": "5730100-254-1301K",
 "prefix": "",
 "trainNo": "1301K"
 },
@@ -172,7 +172,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-256-1343T",
+"tx": "5730100-257-1343T",
 "prefix": "",
 "trainNo": "1343T"
 },
@@ -182,7 +182,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-259-1449T",
+"tx": "5730100-260-1449T",
 "prefix": "",
 "trainNo": "1449T"
 },
@@ -192,7 +192,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-262-1519T",
+"tx": "5730100-263-1519T",
 "prefix": "",
 "trainNo": "1519T"
 },
@@ -202,7 +202,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-266-1529T",
+"tx": "5730100-268-1529T",
 "prefix": "",
 "trainNo": "1529T"
 },
@@ -212,7 +212,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-271-1603K",
+"tx": "5730100-273-1603K",
 "prefix": "",
 "trainNo": "1603K"
 },
@@ -222,19 +222,19 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-275-1759T",
+"tx": "5730100-277-1757T",
 "prefix": "",
-"trainNo": "1759T"
+"trainNo": "1757T"
 },
 {
-"time": "19:23",
+"time": "19:34",
 "type": "アクセス特急",
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-315-1811Kb",
+"tx": "5730100-282-1811K",
 "prefix": "",
-"trainNo": "1811Kb"
+"trainNo": "1811K"
 },
 {
 "time": "19:58",
@@ -242,7 +242,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-283-1809K",
+"tx": "5730100-285-1809K",
 "prefix": "",
 "trainNo": "1809K"
 },
@@ -252,7 +252,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-316-1941T",
+"tx": "5730100-317-1941T",
 "prefix": "",
 "trainNo": "1941T"
 },
@@ -262,7 +262,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-291-1903K",
+"tx": "5730100-293-1903K",
 "prefix": "",
 "trainNo": "1903K"
 },
@@ -272,7 +272,7 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-297-2005K",
+"tx": "5730100-299-2005K",
 "prefix": "",
 "trainNo": "2005K"
 },
@@ -282,9 +282,9 @@
 "typeNote": "",
 "dest": "成田空港",
 "start": false,
-"tx": "5730100-304-2001K",
+"tx": "5730100-306-2007K",
 "prefix": "",
-"trainNo": "2001K"
+"trainNo": "2007K"
 }
 ]
 }

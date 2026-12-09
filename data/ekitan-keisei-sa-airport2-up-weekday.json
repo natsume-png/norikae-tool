@@ -5,10 +5,10 @@
 {
 "name": "駅探 成田空港(空港第２ビル)駅 京成成田スカイアクセス線 京成高砂方面",
 "url": "https://ekitan.com/timetable/railway/line-station/682-6/d1",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -22,7 +22,7 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "5730110-321-508K",
+"tx": "5730110-322-508K",
 "prefix": "",
 "trainNo": "508K"
 },
@@ -32,9 +32,9 @@
 "typeNote": "",
 "dest": "三崎口",
 "start": false,
-"tx": "5730110-324-602T",
+"tx": "5730110-325-606T",
 "prefix": "",
-"trainNo": "602T"
+"trainNo": "606T"
 },
 {
 "time": "7:09",
@@ -42,7 +42,7 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "5730110-332-702K",
+"tx": "5730110-333-702K",
 "prefix": "",
 "trainNo": "702K"
 },
@@ -52,7 +52,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3739-7AE08",
+"tx": "5730110-3742-7AE08",
 "prefix": "",
 "trainNo": "7AE08"
 },
@@ -62,7 +62,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-339-700K",
+"tx": "5730110-340-700K",
 "prefix": "",
 "trainNo": "700K"
 },
@@ -72,7 +72,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3740-8AE12",
+"tx": "5730110-3743-8AE12",
 "prefix": "",
 "trainNo": "8AE12"
 },
@@ -82,7 +82,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-345-810K",
+"tx": "5730110-346-810K",
 "prefix": "",
 "trainNo": "810K"
 },
@@ -92,7 +92,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-348-806K",
+"tx": "5730110-349-806K",
 "prefix": "",
 "trainNo": "806K"
 },
@@ -102,7 +102,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3741-9AE10",
+"tx": "5730110-3744-9AE10",
 "prefix": "",
 "trainNo": "9AE10"
 },
@@ -112,7 +112,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-352-918T",
+"tx": "5730110-353-918T",
 "prefix": "",
 "trainNo": "918T"
 },
@@ -122,7 +122,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3742-9AE08",
+"tx": "5730110-3745-9AE08",
 "prefix": "",
 "trainNo": "9AE08"
 },
@@ -132,7 +132,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3743-9AE06",
+"tx": "5730110-3746-9AE06",
 "prefix": "",
 "trainNo": "9AE06"
 },
@@ -142,7 +142,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-356-1028T",
+"tx": "5730110-357-1028T",
 "prefix": "",
 "trainNo": "1028T"
 },
@@ -152,7 +152,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3744-10AE04",
+"tx": "5730110-3747-10AE04",
 "prefix": "",
 "trainNo": "10AE04"
 },
@@ -162,7 +162,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3745-10AE42",
+"tx": "5730110-3748-10AE42",
 "prefix": "",
 "trainNo": "10AE42"
 },
@@ -172,7 +172,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-359-1002K",
+"tx": "5730110-360-1002K",
 "prefix": "",
 "trainNo": "1002K"
 },
@@ -182,7 +182,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3746-10AE00",
+"tx": "5730110-3749-10AE00",
 "prefix": "",
 "trainNo": "10AE00"
 },
@@ -192,7 +192,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3747-11AE40",
+"tx": "5730110-3750-11AE40",
 "prefix": "",
 "trainNo": "11AE40"
 },
@@ -202,7 +202,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-363-1100K",
+"tx": "5730110-364-1100K",
 "prefix": "",
 "trainNo": "1100K"
 },
@@ -212,7 +212,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3748-11AE08",
+"tx": "5730110-3751-11AE08",
 "prefix": "",
 "trainNo": "11AE08"
 },
@@ -222,7 +222,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-366-1142T",
+"tx": "5730110-367-1142T",
 "prefix": "",
 "trainNo": "1142T"
 },
@@ -232,7 +232,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3749-11AE06",
+"tx": "5730110-3752-11AE06",
 "prefix": "",
 "trainNo": "11AE06"
 },
@@ -242,7 +242,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3750-12AE32",
+"tx": "5730110-3753-12AE32",
 "prefix": "",
 "trainNo": "12AE32"
 },
@@ -252,7 +252,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-369-1248T",
+"tx": "5730110-370-1248T",
 "prefix": "",
 "trainNo": "1248T"
 },
@@ -262,7 +262,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3751-12AE12",
+"tx": "5730110-3754-12AE12",
 "prefix": "",
 "trainNo": "12AE12"
 },
@@ -272,7 +272,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3752-12AE00",
+"tx": "5730110-3755-12AE00",
 "prefix": "",
 "trainNo": "12AE00"
 },
@@ -282,7 +282,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-372-1318T",
+"tx": "5730110-373-1318T",
 "prefix": "",
 "trainNo": "1318T"
 },
@@ -292,7 +292,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3753-13AE40",
+"tx": "5730110-3756-13AE40",
 "prefix": "",
 "trainNo": "13AE40"
 },
@@ -302,7 +302,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3754-13AE08",
+"tx": "5730110-3757-13AE08",
 "prefix": "",
 "trainNo": "13AE08"
 },
@@ -312,7 +312,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-375-1328T",
+"tx": "5730110-376-1328T",
 "prefix": "",
 "trainNo": "1328T"
 },
@@ -322,7 +322,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3755-13AE04",
+"tx": "5730110-3758-13AE04",
 "prefix": "",
 "trainNo": "13AE04"
 },
@@ -332,7 +332,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3756-14AE32",
+"tx": "5730110-3759-14AE32",
 "prefix": "",
 "trainNo": "14AE32"
 },
@@ -342,7 +342,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-378-1402K",
+"tx": "5730110-379-1402K",
 "prefix": "",
 "trainNo": "1402K"
 },
@@ -352,7 +352,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3757-14AE12",
+"tx": "5730110-3760-14AE12",
 "prefix": "",
 "trainNo": "14AE12"
 },
@@ -362,7 +362,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3758-14AE00",
+"tx": "5730110-3761-14AE00",
 "prefix": "",
 "trainNo": "14AE00"
 },
@@ -372,7 +372,7 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "5730110-381-1500K",
+"tx": "5730110-382-1500K",
 "prefix": "",
 "trainNo": "1500K"
 },
@@ -382,7 +382,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3759-15AE40",
+"tx": "5730110-3762-15AE40",
 "prefix": "",
 "trainNo": "15AE40"
 },
@@ -392,7 +392,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3760-15AE06",
+"tx": "5730110-3763-15AE06",
 "prefix": "",
 "trainNo": "15AE06"
 },
@@ -402,7 +402,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3761-15AE04",
+"tx": "5730110-3764-15AE04",
 "prefix": "",
 "trainNo": "15AE04"
 },
@@ -412,7 +412,7 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "5730110-385-1648T",
+"tx": "5730110-386-1648T",
 "prefix": "",
 "trainNo": "1648T"
 },
@@ -422,7 +422,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3762-16AE32",
+"tx": "5730110-3765-16AE32",
 "prefix": "",
 "trainNo": "16AE32"
 },
@@ -432,7 +432,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3763-16AE12",
+"tx": "5730110-3766-16AE12",
 "prefix": "",
 "trainNo": "16AE12"
 },
@@ -442,7 +442,7 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-390-1618T",
+"tx": "5730110-391-1618T",
 "prefix": "",
 "trainNo": "1618T"
 },
@@ -452,7 +452,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3764-16AE00",
+"tx": "5730110-3767-16AE00",
 "prefix": "",
 "trainNo": "16AE00"
 },
@@ -462,7 +462,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3765-17AE38",
+"tx": "5730110-3768-17AE38",
 "prefix": "",
 "trainNo": "17AE38"
 },
@@ -472,9 +472,9 @@
 "typeNote": "",
 "dest": "羽田空港第１・第２ターミナル",
 "start": false,
-"tx": "5730110-395-1726T",
+"tx": "5730110-396-1702T",
 "prefix": "",
-"trainNo": "1726T"
+"trainNo": "1702T"
 },
 {
 "time": "17:43",
@@ -482,7 +482,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3766-17AE06",
+"tx": "5730110-3769-17AE06",
 "prefix": "",
 "trainNo": "17AE06"
 },
@@ -492,7 +492,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3767-17AE04",
+"tx": "5730110-3770-17AE04",
 "prefix": "",
 "trainNo": "17AE04"
 },
@@ -512,7 +512,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3768-18AE32",
+"tx": "5730110-3771-18AE32",
 "prefix": "",
 "trainNo": "18AE32"
 },
@@ -522,7 +522,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3769-18AE12",
+"tx": "5730110-3772-18AE12",
 "prefix": "",
 "trainNo": "18AE12"
 },
@@ -542,7 +542,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3770-19AE10",
+"tx": "5730110-3773-19AE10",
 "prefix": "",
 "trainNo": "19AE10"
 },
@@ -552,12 +552,12 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3771-19AE38",
+"tx": "5730110-3774-19AE38",
 "prefix": "",
 "trainNo": "19AE38"
 },
 {
-"time": "19:28",
+"time": "19:27",
 "type": "アクセス特急",
 "typeNote": "",
 "dest": "京成上野",
@@ -572,7 +572,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3772-19AE00",
+"tx": "5730110-3775-19AE00",
 "prefix": "",
 "trainNo": "19AE00"
 },
@@ -582,7 +582,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3773-20AE04",
+"tx": "5730110-3776-20AE04",
 "prefix": "",
 "trainNo": "20AE04"
 },
@@ -602,7 +602,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3774-20AE36",
+"tx": "5730110-3777-20AE36",
 "prefix": "",
 "trainNo": "20AE36"
 },
@@ -622,7 +622,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3775-20AE12",
+"tx": "5730110-3778-20AE12",
 "prefix": "",
 "trainNo": "20AE12"
 },
@@ -632,7 +632,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3776-21AE02",
+"tx": "5730110-3779-21AE02",
 "prefix": "",
 "trainNo": "21AE02"
 },
@@ -642,9 +642,9 @@
 "typeNote": "",
 "dest": "西馬込",
 "start": false,
-"tx": "5730110-421-2102T",
+"tx": "5730110-421-2106T",
 "prefix": "",
-"trainNo": "2102T"
+"trainNo": "2106T"
 },
 {
 "time": "21:24",
@@ -652,7 +652,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3777-21AE38",
+"tx": "5730110-3780-21AE38",
 "prefix": "",
 "trainNo": "21AE38"
 },
@@ -662,7 +662,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3778-21AE10",
+"tx": "5730110-3781-21AE10",
 "prefix": "",
 "trainNo": "21AE10"
 },
@@ -672,7 +672,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3779-22AE44",
+"tx": "5730110-3782-22AE44",
 "prefix": "",
 "trainNo": "22AE44"
 },
@@ -692,7 +692,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3780-22AE30",
+"tx": "5730110-3783-22AE30",
 "prefix": "",
 "trainNo": "22AE30"
 },
@@ -702,7 +702,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3781-22AE34",
+"tx": "5730110-3784-22AE34",
 "prefix": "",
 "trainNo": "22AE34"
 },
@@ -712,7 +712,7 @@
 "typeNote": "",
 "dest": "京成上野",
 "start": false,
-"tx": "5730110-3782-23AE42",
+"tx": "5730110-3785-23AE42",
 "prefix": "",
 "trainNo": "23AE42"
 },
@@ -722,9 +722,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "5730110-431-2300K",
+"tx": "5730110-432-2306K",
 "prefix": "",
-"trainNo": "2300K"
+"trainNo": "2306K"
 }
 ]
 }

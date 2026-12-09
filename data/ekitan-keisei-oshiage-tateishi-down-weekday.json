@@ -5,10 +5,10 @@
 {
 "name": "駅探 京成立石駅 京成押上線 青砥方面",
 "url": "https://ekitan.com/timetable/railway/line-station/258-4/d2",
-"version": "2026-11-05 表示分（平日ダイヤ）"
+"version": "2026-12-09 表示分（平日ダイヤ）"
 }
 ],
-"imported": "2026-11-04",
+"imported": "2026-12-09",
 "dayKind": "weekday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -222,9 +222,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3128-641H",
+"tx": "960100-3128-637H",
 "prefix": "",
-"trainNo": "641H"
+"trainNo": "637H"
 },
 {
 "time": "7:49",
@@ -232,9 +232,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3129-711Ta",
+"tx": "960100-3129-727Ta",
 "prefix": "",
-"trainNo": "711Ta"
+"trainNo": "727Ta"
 },
 {
 "time": "7:53",
@@ -262,9 +262,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3132-661H",
+"tx": "960100-3132-561H",
 "prefix": "",
-"trainNo": "661H"
+"trainNo": "561H"
 },
 {
 "time": "8:07",
@@ -362,9 +362,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-3144-727Tb",
+"tx": "960100-3144-723N",
 "prefix": "",
-"trainNo": "727Tb"
+"trainNo": "723N"
 },
 {
 "time": "8:40",
@@ -442,9 +442,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3153-723N",
+"tx": "960100-3153-711Tb",
 "prefix": "",
-"trainNo": "723N"
+"trainNo": "711Tb"
 },
 {
 "time": "9:04",
@@ -482,9 +482,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3157-809T",
+"tx": "960100-3157-821H",
 "prefix": "",
-"trainNo": "809T"
+"trainNo": "821H"
 },
 {
 "time": "9:17",
@@ -532,9 +532,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-3163-857K",
+"tx": "960100-3163-803T",
 "prefix": "",
-"trainNo": "857K"
+"trainNo": "803T"
 },
 {
 "time": "9:40",
@@ -572,9 +572,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3169-963K",
+"tx": "960100-3169-961K",
 "prefix": "",
-"trainNo": "963K"
+"trainNo": "961K"
 },
 {
 "time": "9:59",
@@ -792,9 +792,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3201-1161K",
+"tx": "960100-3201-1159K",
 "prefix": "",
-"trainNo": "1161K"
+"trainNo": "1159K"
 },
 {
 "time": "12:30",
@@ -812,9 +812,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3205-1127Tb",
+"tx": "960100-3205-1123Nb",
 "prefix": "",
-"trainNo": "1127Tb"
+"trainNo": "1123Nb"
 },
 {
 "time": "12:50",
@@ -822,9 +822,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3207-1065H",
+"tx": "960100-3207-1165H",
 "prefix": "",
-"trainNo": "1065H"
+"trainNo": "1165H"
 },
 {
 "time": "13:00",
@@ -882,9 +882,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3219-1141H",
+"tx": "960100-3219-1137H",
 "prefix": "",
-"trainNo": "1141H"
+"trainNo": "1137H"
 },
 {
 "time": "14:00",
@@ -892,9 +892,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3221-1309T",
+"tx": "960100-3221-1321H",
 "prefix": "",
-"trainNo": "1309T"
+"trainNo": "1321H"
 },
 {
 "time": "14:10",
@@ -1072,9 +1072,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3256-1463H",
+"tx": "960100-3256-1563H",
 "prefix": "",
-"trainNo": "1463H"
+"trainNo": "1563H"
 },
 {
 "time": "16:53",
@@ -1102,15 +1102,15 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3260-1565H",
+"tx": "960100-3260-1559H",
 "prefix": "",
-"trainNo": "1565H"
+"trainNo": "1559H"
 },
 {
 "time": "17:13",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
 "tx": "960100-3261-1617T",
 "prefix": "",
@@ -1122,25 +1122,25 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3263-1559H",
+"tx": "960100-3263-1565H",
 "prefix": "",
-"trainNo": "1559H"
+"trainNo": "1565H"
 },
 {
 "time": "17:30",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
-"tx": "960100-3265-1657K",
+"tx": "960100-3265-1633N",
 "prefix": "",
-"trainNo": "1657K"
+"trainNo": "1633N"
 },
 {
 "time": "17:39",
 "type": "普通",
 "typeNote": "",
-"dest": "印西牧の原",
+"dest": "印旛日本医大",
 "start": false,
 "tx": "960100-3267-1633T",
 "prefix": "",
@@ -1202,19 +1202,19 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3277-1731N",
+"tx": "960100-3277-1735N",
 "prefix": "",
-"trainNo": "1731N"
+"trainNo": "1735N"
 },
 {
 "time": "18:20",
 "type": "普通",
 "typeNote": "",
-"dest": "青砥",
+"dest": "京成高砂",
 "start": false,
-"tx": "960100-3279-1641H",
+"tx": "960100-3279-1637H",
 "prefix": "",
-"trainNo": "1641H"
+"trainNo": "1637H"
 },
 {
 "time": "18:24",
@@ -1222,9 +1222,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-3280-1735H",
+"tx": "960100-3280-1787H",
 "prefix": "",
-"trainNo": "1735H"
+"trainNo": "1787H"
 },
 {
 "time": "18:31",
@@ -1262,9 +1262,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-3286-1763T",
+"tx": "960100-3286-1761T",
 "prefix": "",
-"trainNo": "1763T"
+"trainNo": "1761T"
 },
 {
 "time": "18:51",
@@ -1292,9 +1292,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3291-1773H",
+"tx": "960100-3291-1769H",
 "prefix": "",
-"trainNo": "1773H"
+"trainNo": "1769H"
 },
 {
 "time": "19:04",
@@ -1332,9 +1332,9 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-3297-1835N",
+"tx": "960100-3297-1823N",
 "prefix": "",
-"trainNo": "1835N"
+"trainNo": "1823N"
 },
 {
 "time": "19:32",
@@ -1352,9 +1352,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3300-1865T",
+"tx": "960100-3300-1863T",
 "prefix": "",
-"trainNo": "1865T"
+"trainNo": "1863T"
 },
 {
 "time": "19:44",
@@ -1380,7 +1380,7 @@
 "time": "19:56",
 "type": "普通",
 "typeNote": "",
-"dest": "印西牧の原",
+"dest": "印旛日本医大",
 "start": false,
 "tx": "960100-3305-1927N",
 "prefix": "",
@@ -1390,7 +1390,7 @@
 "time": "20:06",
 "type": "普通",
 "typeNote": "",
-"dest": "印旛日本医大",
+"dest": "印西牧の原",
 "start": false,
 "tx": "960100-3307-1853H",
 "prefix": "",
@@ -1452,9 +1452,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3318-1987H",
+"tx": "960100-3318-1931H",
 "prefix": "",
-"trainNo": "1987H"
+"trainNo": "1931H"
 },
 {
 "time": "21:01",
@@ -1482,9 +1482,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3323-2053T",
+"tx": "960100-3323-2063K",
 "prefix": "",
-"trainNo": "2053T"
+"trainNo": "2063K"
 },
 {
 "time": "21:16",
@@ -1512,9 +1512,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3328-2033N",
+"tx": "960100-3328-2031N",
 "prefix": "",
-"trainNo": "2033N"
+"trainNo": "2031N"
 },
 {
 "time": "21:39",
@@ -1532,9 +1532,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3331-2009T",
+"tx": "960100-3331-2061H",
 "prefix": "",
-"trainNo": "2009T"
+"trainNo": "2061H"
 },
 {
 "time": "21:56",
@@ -1542,9 +1542,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3333-2107K",
+"tx": "960100-3333-2137H",
 "prefix": "",
-"trainNo": "2107K"
+"trainNo": "2137H"
 },
 {
 "time": "22:05",
@@ -1552,19 +1552,19 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3335-2153H",
+"tx": "960100-3335-2177K",
 "prefix": "",
-"trainNo": "2153H"
+"trainNo": "2177K"
 },
 {
 "time": "22:13",
 "type": "普通",
 "typeNote": "",
-"dest": "京成高砂",
+"dest": "青砥",
 "start": false,
-"tx": "960100-3337-2157K",
+"tx": "960100-3337-2133T",
 "prefix": "",
-"trainNo": "2157K"
+"trainNo": "2133T"
 },
 {
 "time": "22:20",
@@ -1602,9 +1602,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3342-2123N",
+"tx": "960100-3342-2133N",
 "prefix": "",
-"trainNo": "2123N"
+"trainNo": "2133N"
 },
 {
 "time": "22:49",
@@ -1612,9 +1612,9 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-3344-2235N",
+"tx": "960100-3344-2223N",
 "prefix": "",
-"trainNo": "2235N"
+"trainNo": "2223N"
 },
 {
 "time": "22:57",
@@ -1622,9 +1622,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3345-2237N",
+"tx": "960100-3345-2137N",
 "prefix": "",
-"trainNo": "2237N"
+"trainNo": "2137N"
 },
 {
 "time": "23:10",
@@ -1642,9 +1642,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3348-2277K",
+"tx": "960100-3348-2227N",
 "prefix": "",
-"trainNo": "2277K"
+"trainNo": "2227N"
 },
 {
 "time": "23:26",
@@ -1652,9 +1652,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3350-2335N",
+"tx": "960100-3350-2323N",
 "prefix": "",
-"trainNo": "2335N"
+"trainNo": "2323N"
 },
 {
 "time": "23:36",
@@ -1692,9 +1692,9 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-3355-2331N",
+"tx": "960100-3355-2335N",
 "prefix": "",
-"trainNo": "2331N"
+"trainNo": "2335N"
 },
 {
 "time": "0:19",
@@ -1712,9 +1712,9 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-3357-2265H",
+"tx": "960100-3357-2259H",
 "prefix": "",
-"trainNo": "2265H"
+"trainNo": "2259H"
 }
 ]
 }
