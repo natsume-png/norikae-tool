@@ -21,6 +21,12 @@ self.addEventListener("fetch", e => {
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
+    // 文字のフォントだけは、保存してあればそれをすぐ使う（毎回ネットに確かめると、開くたびに文字の形が一瞬変わって見えるため）。
+    // フォントが変わるのは新しい版を公開したときだけで、そのときは保存先ごと新しくなる
+    if (new URL(req.url).pathname.includes("/fonts/")) {
+      const hit = await c.match(req);
+      if (hit) return hit;
+    }
     try {
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), NET_TIMEOUT_MS);

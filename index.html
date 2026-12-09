@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>亀有の達人</title>
 <meta name="description" content="亀有発着の乗換案内（行き：綾瀬で始発に乗り換え／帰り：品川始発の常磐線）">
-<meta name="theme-color" content="#00936b">
+<meta name="theme-color" content="#faf4e1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -31,10 +31,10 @@
   <div class="tabs" role="tablist">
     <button id="tIki" class="go" role="tab" aria-selected="true" data-tab="iki">行き<small>亀有 → 綾瀬で始発</small></button>
     <button id="tShimbashi" class="go pic pic-iki" role="tab" aria-selected="false" data-tab="shimbashi"><img src="./icons/kobuta-iki.jpg" alt="" width="800" height="500" decoding="async"><span class="pic-label">子豚ダッシュ行き</span></button>
-    <button id="tAoto" class="go" role="tab" aria-selected="false" data-tab="aoto">行き<small>青砥経由：成田空港、新橋、川崎へ</small></button>
-    <button id="tKaeri" class="back" role="tab" aria-selected="false" data-tab="kaeri">帰り<small>品川・東京から亀有へ：座って帰る／最速／最安</small></button>
+    <button id="tAoto" class="go" role="tab" aria-selected="false" data-tab="aoto">行き<small><span class="nb">青砥経由：</span><span class="nb">成田空港、</span><span class="nb">新橋、</span><span class="nb">川崎へ</span></small></button>
+    <button id="tKaeri" class="back" role="tab" aria-selected="false" data-tab="kaeri">帰り<small><span class="nb">品川・東京から</span><span class="nb">亀有へ：</span><span class="nb">座って帰る／</span><span class="nb">最速／</span><span class="nb">最安</span></small></button>
     <button id="tHomeShimbashi" class="back pic pic-kaeri" role="tab" aria-selected="false" data-tab="homeShimbashi"><img src="./icons/kobuta-kaeri.jpg" alt="" width="800" height="500" decoding="async"><span class="pic-label">子豚ダッシュ帰り</span></button>
-    <button id="tHome" class="back" role="tab" aria-selected="false" data-tab="home">帰り<small>青砥経由：成田空港、新橋、川崎から亀有へ</small></button>
+    <button id="tHome" class="back" role="tab" aria-selected="false" data-tab="home">帰り<small><span class="nb">青砥経由：</span><span class="nb">成田空港、</span><span class="nb">新橋、</span><span class="nb">川崎から</span><span class="nb">亀有へ</span></small></button>
   </div>
 
   <section id="pIki">
@@ -73,13 +73,13 @@
       <span class="snd"><button class="wafu" type="button">和風</button><button class="dededen" type="button">デデデン</button></span>
     </div>
     <div class="opts" id="sOpts">
-      <div class="opt"><span>「JR線のみ（上野・北千住乗り換え）」を含めるか</span>
+      <div class="opt"><span><span class="nb">「JR線のみ</span><span class="nb">（上野・</span><span class="nb">北千住</span><span class="nb">乗り換え）」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="jr" data-val="0" aria-pressed="false">いいえ</button><button data-opt="jr" data-val="1" aria-pressed="true">はい</button></div></div>
-      <div class="opt"><span>「西日暮里乗り換え千代田線経由」を含めるか</span>
+      <div class="opt"><span><span class="nb">「西日暮里</span><span class="nb">乗り換え</span><span class="nb">千代田線</span><span class="nb">経由」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="nishi" data-val="0" aria-pressed="true">いいえ</button><button data-opt="nishi" data-val="1" aria-pressed="false">はい</button></div></div>
-      <div class="opt"><span>「都営浅草線→青砥経由→亀有行きバス」を含めるか</span>
+      <div class="opt"><span><span class="nb">「都営浅草線→</span><span class="nb">青砥経由→</span><span class="nb">亀有行きバス」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="bus" data-val="0" aria-pressed="true">いいえ</button><button data-opt="bus" data-val="1" aria-pressed="false">はい</button></div></div>
-      <div class="opt"><span>「東京メトロ（銀座線、浅草線、日比谷線）経由」を含めるか</span>
+      <div class="opt"><span><span class="nb">「東京メトロ</span><span class="nb">（銀座線、</span><span class="nb">浅草線、</span><span class="nb">日比谷線）</span><span class="nb">経由」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="metro" data-val="0" aria-pressed="true">いいえ</button><button data-opt="metro" data-val="1" aria-pressed="false">はい</button></div></div>
       <div class="opt"><span>乗り換え1回に限る？</span>
         <div class="seg" role="group"><button data-opt="one" data-val="0" aria-pressed="true">いいえ</button><button data-opt="one" data-val="1" aria-pressed="false">はい</button></div></div>
@@ -128,13 +128,13 @@
       <span class="snd"><button class="wafu" type="button">和風</button><button class="dededen" type="button">デデデン</button></span>
     </div>
     <div class="opts">
-      <div class="opt"><span>「JR線のみ（上野・北千住乗り換え）」を含めるか</span>
+      <div class="opt"><span><span class="nb">「JR線のみ</span><span class="nb">（上野・</span><span class="nb">北千住</span><span class="nb">乗り換え）」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="jr" data-val="0" aria-pressed="false">いいえ</button><button data-opt="jr" data-val="1" aria-pressed="true">はい</button></div></div>
-      <div class="opt"><span>「西日暮里乗り換え千代田線経由」を含めるか</span>
+      <div class="opt"><span><span class="nb">「西日暮里</span><span class="nb">乗り換え</span><span class="nb">千代田線</span><span class="nb">経由」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="nishi" data-val="0" aria-pressed="true">いいえ</button><button data-opt="nishi" data-val="1" aria-pressed="false">はい</button></div></div>
-      <div class="opt"><span>「都営浅草線→青砥経由→亀有行きバス」を含めるか</span>
+      <div class="opt"><span><span class="nb">「都営浅草線→</span><span class="nb">青砥経由→</span><span class="nb">亀有行きバス」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="bus" data-val="0" aria-pressed="true">いいえ</button><button data-opt="bus" data-val="1" aria-pressed="false">はい</button></div></div>
-      <div class="opt"><span>「東京メトロ（銀座線、浅草線、日比谷線）経由」を含めるか</span>
+      <div class="opt"><span><span class="nb">「東京メトロ</span><span class="nb">（銀座線、</span><span class="nb">浅草線、</span><span class="nb">日比谷線）</span><span class="nb">経由」</span><span class="nb">を含めるか</span></span>
         <div class="seg" role="group"><button data-opt="metro" data-val="0" aria-pressed="true">いいえ</button><button data-opt="metro" data-val="1" aria-pressed="false">はい</button></div></div>
       <div class="opt"><span>乗り換え1回に限る？</span>
         <div class="seg" role="group"><button data-opt="one" data-val="0" aria-pressed="true">いいえ</button><button data-opt="one" data-val="1" aria-pressed="false">はい</button></div></div>
@@ -186,6 +186,8 @@
       <li>乗り換えの分数の決まりは data/transfers.json（出典サイトの参考値も書いてある）。</li>
       <li>乗る電車ごとに、四角で囲んだ<b>番線</b>と行き先（山手線は方面）を出す。品川・東京・上野・北千住の番線はJR東日本の時刻表（列車ごとの番線）、新橋・日暮里・西日暮里・亀有・綾瀬・新松戸と北千住の千代田線はわだっつログで確かめた（data/platforms.json）。北千住の常磐線快速 上りは列車によって2番線と3番線が違う。分からんものは「番線未確認」。地下鉄・京成・京急・バスには出してへん。</li>
       <li>子豚ダッシュの<b>ゴールデンパターン</b>（金色）＝北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分のもの。<b>プラチナパターン</b>（プラチナ色）＝そのうち空いてる電車に乗れるもの（行き＝北千住から乗る常磐線が取手始発か成田始発、帰り＝新橋から乗る常磐線が成田行きか取手行き）。一覧の上の残り時間は、いまの時刻から数えた秒刻み（押すと乗り方が開く）。時刻の行の上のボタンで、ゴールデン・プラチナだけの1日の時刻表も見られる（乗る番線も行ごとに出す）。</li>
+      <li>画面の丸い文字は「M PLUS Rounded 1c」というフォント（文字の形のデータ）。だれでも無料で使ってよいという決まり（<a href="./fonts/OFL.txt">SIL Open Font License 1.1</a>）で配られている。このアプリで使う文字だけを入れてある。</li>
+      <li>画面の色は、スマホが暗い画面の設定（ダークモード）でも、同じ明るい色で出る。</li>
       <li>新しい版が出ると、ネットがつながっていれば次に開いたときに自動で切り替わる（切り替わるとき1回だけ画面が読み直される）。表示が古いままのときは、下の「最新版を取り直す」を押す。</li>
     </ul>
     <p class="note">データの出典と版：</p>

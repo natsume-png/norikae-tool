@@ -295,7 +295,8 @@ function sameHtml(c, medalOf = () => null) {
     const k = sameTail(c, a);
     return `<div class="same-item"><p class="same-why">${medalBadge(medalOf(a))}${sameWhy(c, a)}</p>${legsHtml(a, k ? { until: a.legs.length - k } : {})}</div>`;
   }).join("");
-  return `<div class="same"><p class="same-h">ほかにも、同じ ${fmt(c.arr)} に${goal}に着く乗り方がある。</p>${items}</div>`;
+  // 行の切れ目が言葉の途中に来ないよう、まとまりごとに囲む（.nb＝その中では折り返さない）
+  return `<div class="same"><p class="same-h"><span class="nb">ほかにも、</span><span class="nb">同じ ${fmt(c.arr)} に</span><span class="nb">${goal}に着く</span><span class="nb">乗り方がある。</span></p>${items}</div>`;
 }
 
 // ---- 子豚ダッシュ（新橋の行き・帰り）の選択肢 ----

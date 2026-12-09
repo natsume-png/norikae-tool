@@ -32,6 +32,7 @@ export function build(root, dist, { writeRootCopies = true } = {}) {
   for (const f of shell) cpSync(resolve(root, f), resolve(dist, f));
   cpSync(resolve(root, "icons"), resolve(dist, "icons"), { recursive: true });
   cpSync(resolve(root, "sounds"), resolve(dist, "sounds"), { recursive: true });   // デデデンボタンの曲
+  cpSync(resolve(root, "fonts"), resolve(dist, "fonts"), { recursive: true });     // 丸い文字（アプリで使う文字だけに絞ったフォント）とライセンス
   cpSync(resolve(root, "data"), resolve(dist, "data"), { recursive: true });
 
   // 読み込み先に版の印を付ける（index.html → app.js / styles.css、app.js → engine.js）
@@ -47,7 +48,8 @@ export function build(root, dist, { writeRootCopies = true } = {}) {
   const dataFiles = readdirSync(resolve(root, "data")).filter(f => f.endsWith(".json")).map(f => "./data/" + f);
   const iconFiles = readdirSync(resolve(root, "icons")).map(f => "./icons/" + f);
   const soundFiles = readdirSync(resolve(root, "sounds")).map(f => "./sounds/" + f);
-  const precache = ["./", ...shell.map(f => "./" + f), ...iconFiles, ...soundFiles, ...dataFiles, "./version.json"];
+  const fontFiles = readdirSync(resolve(root, "fonts")).filter(f => f.endsWith(".woff2")).map(f => "./fonts/" + f);
+  const precache = ["./", ...shell.map(f => "./" + f), ...iconFiles, ...soundFiles, ...fontFiles, ...dataFiles, "./version.json"];
 
   const sw = fill("sw.template.js", readFileSync(resolve(root, "sw.template.js"), "utf8"), [
     ["__VERSION__", version],
@@ -61,7 +63,21 @@ export function build(root, dist, { writeRootCopies = true } = {}) {
     writeFileSync(resolve(root, "sw.js"), sw);
     writeFileSync(resolve(root, "version.json"), versionJson);
   }
-  return { version, commit, built, precache };
+  return { version, commit, built, precache, missingChars: missingFontChars(root) };
+}
+
+// 画面の言葉と時刻表に出てくる文字のうち、丸い文字のフォント（fonts/chars.txt に入れた文字の一覧）に無いもの。
+// 無い文字があっても表示は崩れない（その文字だけ端末の文字で出る）が、見た目がそろわないので、
+// 見つけたら python3 scripts/make-fonts.py でフォントを作り直す。絵文字はもとのフォントに無いので数えない
+export function missingFontChars(root) {
+  const have = new Set(readFileSync(resolve(root, "fonts/chars.txt"), "utf8"));
+  const files = ["index.html", "app.js", "engine.js", ...readdirSync(resolve(root, "data")).filter(f => f.endsWith(".json")).map(f => "data/" + f)];
+  const miss = new Set();
+  for (const f of files) for (const c of readFileSync(resolve(root, f), "utf8")) {
+    const cp = c.codePointAt(0);
+    if (cp > 0x20 && !have.has(c) && !(cp >= 0x1f000 && cp <= 0x1faff) && cp !== 0xfe0f && cp !== 0x200d) miss.add(c);
+  }
+  return [...miss].sort();
 }
 
 const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -70,4 +86,5 @@ if (isMain) {
   const dist = resolve(process.argv[2] || resolve(root, "dist"));
   const r = build(root, dist);
   console.log("組み立てた:", dist, "版", r.version, "ファイル", r.precache.length, "個");
+  if (r.missingChars.length) console.warn("!! 丸い文字のフォントに無い文字がある（その文字だけ端末の文字で出る）:", r.missingChars.join(" "), "→ python3 scripts/make-fonts.py で作り直す");
 }

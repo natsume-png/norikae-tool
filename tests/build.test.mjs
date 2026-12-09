@@ -47,6 +47,9 @@ test("組み立て：sw.js は読み込みで落ちず、install / activate / fe
   assert.ok(PRECACHE.includes("./data/holidays.json") && PRECACHE.includes("./data/transfers.json") && PRECACHE.includes("./version.json"));
   assert.ok(PRECACHE.includes("./sounds/dededen.mp3"), "デデデンの曲が保存一覧に無い");
   assert.ok(PRECACHE.includes("./sounds/wafu.mp3"), "和風の曲が保存一覧に無い");
+  // 丸い文字のフォント（3つの太さ）。ライセンスの文書は dist に写すが、保存一覧には入れない
+  for (const w of ["Medium", "Bold", "ExtraBold"]) assert.ok(PRECACHE.includes(`./fonts/MPLUSRounded1c-${w}.woff2`), `フォント（${w}）が保存一覧に無い`);
+  assert.ok(existsSync(join(dist, "fonts/OFL.txt")), "フォントのライセンスの文書が dist に無い");
   for (const u of PRECACHE) {
     const f = u === "./" ? "./index.html" : u;
     assert.ok(existsSync(join(dist, f)), `${u} が dist に無い`);
@@ -97,6 +100,39 @@ test("組み立て：fetch はネット優先（no-cache）。ネットが落ち
   listeners.fetch({ request: { method: "POST", url: "https://example.test/x" }, respondWith: () => { touched = true; } });
   listeners.fetch({ request: { method: "GET", url: "https://other.test/x" }, respondWith: () => { touched = true; } });
   assert.equal(touched, false);
+});
+
+test("組み立て：文字のフォントは、保存してあればネットに確かめずにすぐ返す。保存が無ければネットから取って保存する", async () => {
+  const { listeners, sandbox } = runSw();
+  const store = new Map();
+  sandbox.caches = { open: async () => ({ put: async (req, res) => { store.set(req.url, res); }, match: async req => store.get(req.url) || undefined }) };
+  const respond = async (req, fetchImpl) => {
+    sandbox.fetch = fetchImpl;
+    let out;
+    listeners.fetch({ request: req, respondWith: p => { out = p; } });
+    return out;
+  };
+  const req = { method: "GET", url: "https://example.test/norikae-tool/fonts/MPLUSRounded1c-Bold.woff2" };
+  const font = { ok: true, body: "字", clone() { return this; } };
+  let calls = 0;
+  assert.equal(await respond(req, async () => { calls++; return font; }), font);   // 1回めはネットから
+  assert.equal(calls, 1);
+  assert.equal(await respond(req, async () => { calls++; throw new Error("ネットは使わないはず"); }), font);   // 2回めは保存から
+  assert.equal(calls, 1);
+});
+
+test("画面の言葉：丸い文字のフォントに、画面のファイル（index.html・app.js・engine.js）の文字が全部入っている", () => {
+  // 入っていない文字があっても表示は崩れない（その文字だけ端末の文字で出る）が、画面の言葉を書きかえたのに
+  // フォントを作り直し忘れた、を防ぐ。落ちたら python3 scripts/make-fonts.py を動かす。
+  // 時刻表（data/）の文字は、週1チェックで増えることがあるので、ここでは調べない（組み立てのときに知らせるだけ）
+  const have = new Set(readFileSync(join(root, "fonts/chars.txt"), "utf8"));
+  const miss = new Set();
+  for (const f of ["index.html", "app.js", "engine.js"]) for (const c of readFileSync(join(root, f), "utf8")) {
+    const cp = c.codePointAt(0);
+    if (cp > 0x20 && !have.has(c) && !(cp >= 0x1f000 && cp <= 0x1faff)) miss.add(c);
+  }
+  assert.deepEqual([...miss], [], "フォントに無い文字がある。python3 scripts/make-fonts.py で作り直す");
+  assert.ok(Array.isArray(r.missingChars));
 });
 
 test("組み立て：index.html と app.js の読み込み先に版の印（?v=）が付く", () => {

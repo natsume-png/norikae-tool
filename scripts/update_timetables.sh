@@ -13,6 +13,11 @@ python3 scripts/fetch_jr_shinagawa.py
 # 列車ごとに番線が変わる駅（北千住の常磐線快速 上り）の各列車の番線。うまくいかなくても、ほかの取り込みは続ける
 python3 scripts/fetch_jr_platforms.py || echo "!! 番線の取り込み（fetch_jr_platforms.py）がうまくいかへんかった。前の data/jr-platforms-*.json のまま"
 python3 scripts/fetch_ekitan.py
+# 時刻表に新しい文字（新しい行き先の漢字など）が増えていたら、画面の丸い文字のフォントを作り直す。
+# うまくいかなくても続ける（その文字だけ端末の文字で出るだけで、表示は崩れない）。作り直したら fonts/ も commit に入れる
+if ! node -e 'import("./scripts/build-site.mjs").then(m => process.exit(m.missingFontChars(".").length ? 1 : 0))'; then
+  python3 scripts/make-fonts.py || echo "!! フォントの作り直し（make-fonts.py）がうまくいかへんかった。前の fonts/ のまま（足りない文字だけ端末の文字で出る）"
+fi
 
 echo "== 2/3 答え合わせテスト =="
 if ! npm test --silent 2>&1 | tail -15; then
@@ -21,6 +26,6 @@ if ! npm test --silent 2>&1 | tail -15; then
 fi
 
 echo "== 3/3 変わったファイル =="
-git status --short data/ | sed 's/^/  /'
+git status --short data/ fonts/ | sed 's/^/  /'
 python3 scripts/check_updates.py --diff-only || true
 echo "テストは全部通った。commit → push すれば、公開の自動処理が走る。"
