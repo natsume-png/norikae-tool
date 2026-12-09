@@ -1,5 +1,5 @@
 // 亀有の達人 ― 画面側（データの読み込み、入力、表示）。計算は engine.js に任せる。
-import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount, attachPlatforms, kobutaMedal, kobutaGolden, kobutaGroups, kameariGroups, comfortLevel } from "./engine.js";
+import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount, attachPlatforms, kobutaMedal, kobutaGolden, kobutaGroups, kameariGroups, comfortLevel, AOTO_KAWASAKI_LEAD } from "./engine.js";
 
 const $ = id => document.getElementById(id);
 const store = {
@@ -471,17 +471,22 @@ setInterval(() => {
 function renderAoto() {
   const t = toMin($("aTime").value || "00:00");
   const dest = $("aDest").value;
-  const rows = aotoCandidates(D[kind()], t, dest, 6);
+  // 行き先が川崎（京急川崎）のときは、青砥始発で京急川崎まで1本で行く電車だけ。亀有駅を出るバスは、
+  // 青砥のバス停に着いてから電車が出るまで10分以上あるもの（夏目さん 2026-12-10）。電車1本につきカード1枚
+  const seat = dest === "kawasaki";
+  const rows = aotoCandidates(D[kind()], t, dest, 6, seat ? { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true } : {});
   const note = missingNote();
-  if (!rows.length) { $("aList").innerHTML = note + '<p class="empty">この時刻のあとの行き方が出えへん。</p>'; return; }
+  if (!rows.length) { $("aList").innerHTML = note + `<p class="empty">${seat ? "この時刻のあとに、青砥始発で京急川崎まで1本で行く電車に間に合うバスが出えへん。" : "この時刻のあとの行き方が出えへん。"}</p>`; return; }
+  // 青砥始発の電車がしばらく無いとき（選んだ時刻から1時間以上あと）は、カードの上に書いて出す
+  const far = seat && rows[0].train.dep - t >= 60 ? `<div class="warnbox">このあと ${fmt(rows[0].train.dep)} まで、青砥始発で京急川崎まで1本で行く電車が無い。青砥始発でない電車は、この画面では出してへん。</div>` : "";
   const goal = { narita: "成田空港第2・3ターミナル", narita1: "成田空港第1ターミナル", shimbashi: "新橋", kawasaki: "京急川崎" }[dest];   // 川崎＝京急川崎（JR川崎への歩きは出さない）
-  $("aList").innerHTML = note + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
+  $("aList").innerHTML = note + far + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
       ${headHtml(c.dep, "亀有駅", c.arr, goal, c.estimated ? "（目安）" : "")}
       ${rideHtml(c)}
-      <p class="note" style="margin:0">バス ${c.bus.route}（${c.bus.boarding}）→ ${c.bus.stop}で降りて京成線</p>
+      <p class="note" style="margin:0">バス ${c.bus.route}（${c.bus.boarding}）→ ${c.bus.stop}で降りて${seat ? `、<b>青砥始発</b>の電車に乗る（バス停に着いてから電車が出るまで${c.lead}分以上あるバス）` : "京成線"}</p>
       ${legsHtml(c)}
       <p class="note">${c.safeBus ? `余裕を見るなら <b>${c.dep - c.safeBus.dep}分前の ${fmt(c.safeBus.dep)}発</b>のバス（${c.safeBus.route}、青砥 ${fmt(c.safeBus.aoto)}着）。` : ""}</p>
-      ${c.wait >= 25 ? `<div class="warnbox">この時間帯は直通が少ない。${dest === "kawasaki" ? "品川や京急蒲田で京急線に乗り換える手もある（この画面では計算してへん）。" : "青砥で別の電車に乗り換える手もある（この画面では直通だけ計算）。"}</div>` : ""}
+      ${c.wait >= 25 ? `<div class="warnbox">${seat ? "この時間帯は、青砥始発で京急川崎まで1本で行く電車が少ない。青砥始発でない電車や、品川や京急蒲田で京急線に乗り換える行き方は、この画面では計算してへん。" : "この時間帯は直通が少ない。青砥で別の電車に乗り換える手もある（この画面では直通だけ計算）。"}</div>` : ""}
     </article>`).join("");
 }
 

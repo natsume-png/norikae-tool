@@ -493,7 +493,17 @@ export function aotoLead(trainDep, walkMin) {
   const q = AOTO_QUEUE.find(q => trainDep >= q.from && trainDep < q.to);
   return q ? Math.max(q.minutes, walkMin) : walkMin;
 }
-// opts: { startOnly: 青砥始発の電車だけ（新橋まで1本。座るため）, queue: 上の「並ぶ時間」を見てバスを選ぶ }
+// 行き 青砥経由の川崎：バス停に着いてから青砥始発の電車が出るまでにほしい分
+// （夏目さん 2026-12-10：「バス停に着いてから、青砥始発の電車が出るまで、10分ぐらい時間がほしい」→ 10分以上として計算する）
+export const AOTO_KAWASAKI_LEAD = 10;
+// opts:
+//   startOnly: 青砥始発の電車だけ（新橋・京急川崎まで1本。座るため）
+//   queue:     上の「並ぶ時間」（AOTO_QUEUE。時間帯で変わる）を見てバスを選ぶ
+//   lead:      バス停に着いてから電車が出るまでにほしい分（時間帯によらず同じ）。queue より先に見る
+//              （夏目さん 2026-12-10：行き 青砥経由の川崎は、青砥始発で京急川崎まで1本の電車だけ。バス停に着いてから10分ぐらいほしい）
+//   perTrain:  電車1本につき候補1つ（その電車に間に合うバスのうち、いちばん遅く亀有駅を出るもの）。
+//              青砥始発だけにすると電車が少なく、同じ電車に乗る候補（バスだけ違う）が何枚も並ぶため。
+//              同じバスで前の電車に乗れるなら、あとの電車の候補は出さない
 export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
   const tr = data.transfers;
   const trips = busesToAoto(data);
@@ -505,7 +515,7 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
     line = x => "京成押上線→都営浅草線直通 " + x.type + "（" + x.dest + "行き）" + (x.typeNote ? "・" + x.typeNote : "");
   } else if (dest === "kawasaki") {
     // 川崎＝京急川崎（夏目さん 2026-11-05）。JR川崎への歩きは出さない。青砥から1本で行ける電車だけ（京急川崎の時刻表に同じ列車番号があるもの）
-    list = ekRide(data.keiseiAotoUp, kawasaki); to = "京急川崎";
+    list = ekRide(data.keiseiAotoUp, kawasaki, x => !opts.startOnly || x.start); to = "京急川崎";
     line = x => "京成押上線→都営浅草線→京急線直通 " + x.type + "（" + x.dest + "行き）";
   } else {
     // 成田空港第2・3ターミナル（空港第2ビル駅）の着は、その駅の発時刻で代用。第1ターミナル（成田空港駅）は終点で着時刻が無いので
@@ -517,16 +527,13 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
     to = T1 ? "成田空港第1ターミナル" : "成田空港第2・3ターミナル";
     line = x => "京成" + (x.sa ? "成田スカイアクセス線経由 " : "本線経由 ") + x.type + "（成田空港行き）" + (T1 ? "・第1ターミナル着は第2・3ターミナル発＋3分の目安" : "");
   }
-  const out = [];
-  let i = -1;
-  for (const b of trips) {
-    i++;
-    if (b.dep < depMin) continue;
-    if (opts.until !== undefined && b.dep >= opts.until) break;   // until＝この時刻より前に出るバスを全部（しぼらずに返す）
+  // バス停に着いてから電車が出るまでに要る分。lead（決まった分）→ queue（時間帯ごとの並ぶ分）→ 歩きの分、の順に見る
+  const waits = opts.lead !== undefined || !!opts.queue;
+  const need = (x, b) => opts.lead !== undefined ? Math.max(opts.lead, b.walk.minutes) : opts.queue ? aotoLead(x.dep, b.walk.minutes) : b.walk.minutes;
+  // 候補を1つ作る：バス b（trips の i 番め）で青砥へ行き、lst の中で最初に乗れる電車に乗る
+  const make = (b, i, lst) => {
     // 余裕を見るなら1本前：それより前に出て、青砥にも先に着くバス
     const prev = trips.slice(0, i).reverse().find(p => p.dep < b.dep && p.arr <= b.arr) || null;
-    // 並ぶ時間を見るときは、「バス停に着いてから並ぶ分だけ後に出る電車」だけを候補にする
-    const lst = opts.queue ? list.filter(x => x.dep >= b.arr + aotoLead(x.dep, b.walk.minutes)) : list;
     const specs = [
       { x: b, line: "京成バス " + b.route + "（" + b.busDest + "行き）" + b.boarding, from: "亀有駅", to: b.stop },
       { walk: b.walk.minutes, line: "歩き（" + b.walk.minutes + "分" + (b.walk.confirmed ? "" : "・未確認") + "）", from: b.stop, to: "青砥駅ホーム" },
@@ -534,10 +541,42 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
       ...tail,
     ];
     const c = finish(depMin, specs, { via: "バスで青砥 → 京成線", kind: "bus", bus: b, safeBus: prev ? { dep: prev.dep, aoto: prev.arr, route: prev.route } : null, estimated: dest === "narita1" });
-    if (!c) continue;
+    if (!c) return null;
     c.train = c.legs[2].x;
     c.wait = c.legs[2].dep - c.legs[1].arr;
-    c.lead = opts.queue ? aotoLead(c.train.dep, b.walk.minutes) : b.walk.minutes;   // バス停に着いてから電車が出るまでに要る分（並ぶ分を含む）
+    c.lead = need(c.train, b);   // バス停に着いてから電車が出るまでに要る分（並ぶ分を含む）
+    return c;
+  };
+  if (opts.perTrain) {
+    // 電車を早く着く順に見て、その電車に間に合うバスのうち、いちばん遅く亀有駅を出るものを選ぶ（出る時刻が同じなら、先に青砥に着くバス）。
+    // 前の電車と同じバス（か、もっと早いバス）になる電車は出さない：そのバスなら前の電車に乗れて、先に着くため。
+    // こうすると、カードは「あとから出るほど、あとに着く」並びになる
+    const res = [];
+    let lastBusDep = -1;
+    for (const x of [...list].sort((p, q) => p.arr - q.arr || p.dep - q.dep)) {
+      let bi = -1;
+      trips.forEach((b, i) => {
+        if (b.dep < depMin || b.arr + need(x, b) > x.dep) return;
+        if (bi < 0 || b.dep > trips[bi].dep || (b.dep === trips[bi].dep && b.arr < trips[bi].arr)) bi = i;
+      });
+      if (bi < 0 || trips[bi].dep <= lastBusDep) continue;
+      const c = make(trips[bi], bi, list.filter(y => y.dep >= x.dep));
+      if (!c || c.train.trainNo !== x.trainNo) continue;
+      res.push(c);
+      lastBusDep = trips[bi].dep;
+      if (res.length >= limit) break;
+    }
+    return res;
+  }
+  const out = [];
+  let i = -1;
+  for (const b of trips) {
+    i++;
+    if (b.dep < depMin) continue;
+    if (opts.until !== undefined && b.dep >= opts.until) break;   // until＝この時刻より前に出るバスを全部（しぼらずに返す）
+    // 並ぶ時間を見るときは、「バス停に着いてから並ぶ分だけ後に出る電車」だけを候補にする
+    const c = make(b, i, waits ? list.filter(x => x.dep >= b.arr + need(x, b)) : list);
+    if (!c) continue;
     out.push(c);
     if (opts.until === undefined && out.length >= limit * 2) break;   // 多めに作ってから、着く順に並べて limit 個にする
   }

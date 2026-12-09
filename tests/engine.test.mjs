@@ -611,6 +611,60 @@ test("行き 新橋 青砥経由：青砥始発（新橋まで1本）だけ。�
   assert.ok(all.some(c => !startNos.has(c.train.trainNo)), "通常の青砥経由に青砥始発以外が無い");
 });
 
+import { AOTO_KAWASAKI_LEAD, busesToAoto } from "../engine.js";
+test("行き 青砥経由 川崎：青砥始発で京急川崎まで1本の電車だけ。バス停に着いてから10分以上。電車1本につき1枚で、いちばん遅く出るバス（夏目さん 2026-12-10）", () => {
+  assert.equal(AOTO_KAWASAKI_LEAD, 10);
+  const O = { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true };
+  for (const k of ["weekday", "holiday"]) {
+    const data = fullData(k);
+    const startNos = new Set(data.keiseiAotoUp.trains.filter(t => t.start).map(t => t.trainNo));
+    const kawasakiArr = new Map(data.keikyuKawasaki.trains.map(t => [t.trainNo, toMin(t.time)]));
+    // 青砥始発で京急川崎まで1本で行く電車（テストの中で時刻表から数え直す）
+    const seatTrains = data.keiseiAotoUp.trains.filter(t => t.start && kawasakiArr.has(t.trainNo)).map(t => ({ no: t.trainNo, dep: toMin(t.time), arr: kawasakiArr.get(t.trainNo) }));
+    assert.ok(seatTrains.length >= 20, `${k}: 青砥始発で京急川崎まで1本の電車が ${seatTrains.length} 本しか無い`);
+    const trips = busesToAoto(data);
+    let cards = 0;
+    for (const t of ["5:00", "6:57", "7:30", "9:10", "12:14", "15:20", "18:00"]) {
+      const T = toMin(t);
+      const rows = aotoCandidates(data, T, "kawasaki", 6, O);
+      // 答え（テストの中で数え直す）：電車を京急川崎に早く着く順に見て、間に合ういちばん遅いバスを選ぶ。
+      // 前の電車と同じバス（か、もっと早いバス）になる電車は飛ばす。6本そろったら止める
+      const want = [];
+      let lastBusDep = -1;
+      for (const x of [...seatTrains].sort((p, q) => p.arr - q.arr || p.dep - q.dep)) {
+        const fits = trips.filter(b => b.dep >= T && b.arr + Math.max(AOTO_KAWASAKI_LEAD, b.walk.minutes) <= x.dep);
+        if (!fits.length) continue;
+        const busDep = Math.max(...fits.map(b => b.dep));
+        if (busDep <= lastBusDep) continue;
+        want.push([x.no, busDep]); lastBusDep = busDep;
+        if (want.length >= 6) break;
+      }
+      assert.deepEqual(rows.map(c => [c.train.trainNo, c.bus.dep]), want, `${k} ${t}: 出る電車かバスがちがう`);
+      for (let i = 1; i < rows.length; i++) assert.ok(rows[i].dep > rows[i - 1].dep && rows[i].arr > rows[i - 1].arr, `${k} ${t}: あとから出るほど、あとに着く並びやない`);
+      assert.ok(rows.length >= 1, `${k} ${t}: 候補なし`);
+      for (const c of rows) {
+        cards++;
+        assert.ok(startNos.has(c.train.trainNo), `${k} ${t}: 青砥始発やない ${c.train.trainNo}`);
+        assert.equal(c.legs[c.legs.length - 1].to, "京急川崎");
+        assert.equal(c.arr, kawasakiArr.get(c.train.trainNo), `${k} ${t}: 京急川崎の着く時刻`);
+        assert.ok(c.bus.dep >= T && c.dep === c.bus.dep, `${k} ${t}: 選んだ時刻より前のバス`);
+        assert.equal(c.lead, AOTO_KAWASAKI_LEAD);
+        assert.ok(c.train.dep - c.bus.arr >= AOTO_KAWASAKI_LEAD, `${k} ${t}: バス停着 ${fmt(c.bus.arr)} → 青砥発 ${fmt(c.train.dep)} は10分より短い`);
+        // その電車に間に合うバスのうち、いちばん遅く亀有駅を出るバス
+        const later = trips.find(b => b.dep > c.bus.dep && b.arr + Math.max(AOTO_KAWASAKI_LEAD, b.walk.minutes) <= c.train.dep);
+        assert.ok(!later, `${k} ${t}: ${fmt(c.train.dep)}発の電車には、もっと遅い ${later && fmt(later.dep)}発のバスでも間に合う`);
+        assert.ok(transferCount(c) <= 1, `${k} ${t}: 乗り換え ${transferCount(c)} 回`);
+      }
+    }
+    assert.ok(cards >= 20, `${k}: カードが少ない ${cards}`);
+    // 何も付けない呼び方（前からの計算）では、青砥始発でない電車も出る。バス停から電車までは歩きの分だけ
+    const plain = [];
+    for (const t of ["7:30", "12:14", "18:00"]) plain.push(...aotoCandidates(data, toMin(t), "kawasaki", 6));
+    assert.ok(plain.some(c => !startNos.has(c.train.trainNo)), `${k}: 前からの計算に青砥始発でない電車が無い`);
+    assert.ok(plain.some(c => c.train.dep - c.bus.arr < AOTO_KAWASAKI_LEAD), `${k}: 前からの計算に10分より短い乗り継ぎが無い`);
+  }
+});
+
 // ---- 子豚ダッシュ（亀有⇄新橋。夏目さん 2026-11-14）----
 import { kobutaCandidates, routeGroup, KOBUTA_PAY_MIN } from "../engine.js";
 test("子豚ダッシュ：JRだけ／西日暮里のスイッチが効き、両方「はい」なら西日暮里はJRだけより10分以上早いときだけ出る（行き・帰り、平日・土休日）", () => {
