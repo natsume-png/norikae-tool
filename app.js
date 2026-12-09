@@ -1,5 +1,5 @@
 // 亀有の達人 ― 画面側（データの読み込み、入力、表示）。計算は engine.js に任せる。
-import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount, attachPlatforms, kobutaMedal, kobutaGolden } from "./engine.js";
+import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount, attachPlatforms, kobutaMedal, kobutaGolden, kobutaGroups, kameariGroups, comfortLevel } from "./engine.js";
 
 const $ = id => document.getElementById(id);
 const store = {
@@ -145,13 +145,14 @@ function renderKaeri() {
   $("kTimeLabel").textContent = classic ? "品川に着く時刻" : stName + "を出る時刻";
   if (!classic) {
     const origin = kMode === "seated" ? "tokyo" : kFrom + (kMode === "fast" ? "Fast" : "Cheap");
-    const rows = kameariCandidates(D[kind()], origin, t, 6);
+    const rows = kameariGroups(D[kind()], origin, t, 6);
     if (!rows.length) { $("kList").innerHTML = '<p class="empty">この時刻のあとの行き方が出えへん。</p>'; return; }
     $("kList").innerHTML = rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
       ${headHtml(c.dep, c.legs[0].from, c.arr, "亀有")}
       ${rideHtml(c)}
       <p class="note" style="margin:0"><b>${c.via}</b></p>
       ${legsHtml(c)}
+      ${sameHtml(c)}
     </article>`).join("");
     return;
   }
@@ -222,7 +223,9 @@ function destText(l) {
   if (!l.dest || line.includes(l.dest + "行き")) return "";
   return " " + l.dest + "行き";
 }
-function legsHtml(c) {
+// o.until＝この番号の区間からは、カードの上の乗り方と同じ電車（着く時刻が同じ、ほかの乗り方を書くとき）。
+// そこまでを同じ書き方で書いて、最後に「H:MM 上と同じ ○○に接続」の1行で止める
+function legsHtml(c, o = {}) {
   const L = c.legs;
   const rows = [];
   const shortName = s => s.replace(/（(新橋|東京|品川)から）|南口\d番のりば/g, "").trim();
@@ -237,6 +240,11 @@ function legsHtml(c) {
   };
   for (let i = 0; i < L.length; i++) {
     const l = L[i];
+    if (o.until !== undefined && i >= o.until) {
+      const j = l.walk && L[i + 1] ? L[i + 1] : l;                    // 歩きから同じなら、その次の乗り物を書く
+      rows.push(`<span class="t">${fmt(j.dep)}</span><span>上と同じ ${plHtml(j)} <b>${shortLine(j)}${destText(j)}</b>に接続</span>`);
+      break;
+    }
     if (l.walk) {
       if (L[i + 1] && !L[i + 1].walk) continue;                      // 歩き→乗り物は、前の着の行にまとめてある
       rows.push(`<span class="t">${fmt(l.dep)}</span><span>${l.from} から歩き（${l.minutes}分の目安）</span><span class="t">${fmt(l.arr)}</span><span>${l.to} 着</span>`);
@@ -259,6 +267,35 @@ function legsHtml(c) {
     rows.push(`<span class="t">${fmt(l.arr)}</span><span>${l.to} 着${info}</span>`);
   }
   return `<div class="leg">${rows.join("")}</div>${c.estimated ? `<p class="note">一部の時刻は手前の駅からの目安</p>` : ""}`;
+}
+// ---- 着く時刻が同じ、ほかの乗り方（夏目さん 2026-12-09 19:15）----
+// 着く時刻が同じ行き方は1枚のカードにまとめる（engine.js の groupSameArrival）。カードの見出しにならなかった乗り方（c.same）を、
+// カードの下に小さく書く。見出しの乗り方と同じ電車に乗り継ぐところまでを書き、そこからは「上と同じ」。
+// それぞれの最初に、見出しの乗り方とくらべて何が良いか（遅く出られる／乗り換えが少ない／乗り換えに使える時間が長い）を1文で書く
+function sameTail(p, a) {   // うしろから数えて、見出しの乗り方（p）と同じ区間がいくつ続くか
+  let k = 0;
+  while (k < p.legs.length && k < a.legs.length - 1) {
+    const x = p.legs[p.legs.length - 1 - k], y = a.legs[a.legs.length - 1 - k];
+    if (x.from !== y.from || x.to !== y.to || x.dep !== y.dep || x.arr !== y.arr || !!x.walk !== !!y.walk) break;
+    k++;
+  }
+  return k;
+}
+function sameWhy(c, a) {
+  const at = `${fmt(a.dep)} に出`;
+  const ra = rideCount(a), rc = rideCount(c), ca = comfortLevel(a), cc = comfortLevel(c);
+  if (a.dep > c.dep) return `${at}ても、同じ ${fmt(c.arr)} に着く。` + (ra > rc ? "乗り換えは、上の乗り方より多い。" : "") + (ca < cc ? "乗り換えに使える時間は、上の乗り方より短い。" : "");
+  if (ra < rc) return `${at}ると、${ra === 0 ? "乗り換えなしで行ける" : "乗り換えが" + ra + "回ですむ"}。`;
+  return `${at}ると、上の乗り方より乗り換えに使える時間が長い。`;
+}
+function sameHtml(c, medalOf = () => null) {
+  if (!c.same || !c.same.length) return "";
+  const goal = c.legs[c.legs.length - 1].to.replace(/駅$/, "");
+  const items = c.same.map(a => {
+    const k = sameTail(c, a);
+    return `<div class="same-item"><p class="same-why">${medalBadge(medalOf(a))}${sameWhy(c, a)}</p>${legsHtml(a, k ? { until: a.legs.length - k } : {})}</div>`;
+  }).join("");
+  return `<div class="same"><p class="same-h">ほかにも、同じ ${fmt(c.arr)} に${goal}に着く乗り方がある。</p>${items}</div>`;
 }
 
 // ---- 子豚ダッシュ（新橋の行き・帰り）の選択肢 ----
@@ -305,7 +342,7 @@ function renderShimbashi() {
   if (TT.iki.open) renderGoldTT("iki");
   const top = note + medalBoxes("iki");
   if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("sList").innerHTML = top + NO_OPTS; return; }
-  const rows = kobutaCandidates(D[kind()], "iki", t, 6, OPTS);
+  const rows = kobutaGroups(D[kind()], "iki", t, 6, OPTS);
   if (!rows.length) { $("sList").innerHTML = top + kobutaEmpty(); return; }
   $("sList").innerHTML = top + rows.map((c, i) => kobutaCard(c, i, "iki")).join("");
 }
@@ -370,7 +407,7 @@ function goldTableHtml(dir) {
   const today = dayKind(new Date(), D.holidays) === k;
   const from = dir === "iki" ? "亀有" : "新橋", to = dir === "iki" ? "新橋" : "亀有";
   const head = `<p class="gtt-head"><b>${k === "hd" ? "土休日" : "平日"}ダイヤ</b>　${medalBadge("gold")} ${list.length}本（うち ${medalBadge("platinum")} ${plats}本）</p>
-    <p class="gtt-note">四角の中が乗る番線（${from}の番線は${from}を出る時刻の下）。${dir === "iki" ? "北千住から乗る常磐線は品川行き。" : ""}</p>`;
+    <p class="gtt-note">四角で囲んだ数字は、電車に乗る番線。${from}で乗る番線は、${from}を出る時刻の下に書いてある。${dir === "iki" ? "北千住から乗る常磐線は、どれも品川行き。" : ""}</p>`;
   if (!list.length) return head + '<p class="empty">このダイヤでは、ゴールデンパターンがあらへん。</p>';
   // 乗る番線の四角。列車によって違うのにまだ取り込めてへん番線（plNote あり）と、分からん番線は点線
   let unsure = false;
@@ -400,7 +437,7 @@ function goldTableHtml(dir) {
     return `<tr class="${m}${gone ? " gone" : ""}${next ? " next" : ""}"><td class="mk">${mark}${next ? '<span class="next-tag">次</span>' : ""}</td>
       <td class="t"><span class="tt">${fmt(c.dep)}</span><span class="gtt-pl">${chip(a)}</span></td><td class="mid">${mid}</td><td class="t"><span class="tt">${fmt(c.arr)}</span></td></tr>`;
   }).join("");
-  const foot = unsure ? `<p class="gtt-note">点線の番線は、列車によって違うのに、その電車の番線をまだ取り込めてへんもの（「2か3番線」＝2番線か3番線）。</p>` : "";
+  const foot = unsure ? `<p class="gtt-note">点線で囲んだ番線は、まだ調べがついてへん番線。「2か3番線」は、2番線か3番線のどちらかという意味。</p>` : "";
   return `${head}<table><thead><tr><th></th><th>${from}発</th><th>北千住で乗り換え</th><th>${to}着</th></tr></thead><tbody>${rows}</tbody></table>${foot}
     <button class="now gtt-close" type="button" data-tt="${dir}">時刻表を閉じる</button>`;
 }
@@ -427,6 +464,7 @@ function kobutaCard(c, i, dir) {
       ${rideHtml(c)}
       <p class="note" style="margin:0"><b>${c.via}</b><br>${fareNote(c)}</p>
       ${legsHtml(c)}
+      ${sameHtml(c, a => kobutaMedal(a, dir))}
     </article>`;
 }
 // 秒刻みの残り時間。0秒になったら、次のゴールデン・プラチナを出し直す
@@ -463,7 +501,7 @@ function renderAoto() {
 function renderHome() {
   const t = toMin($("hTime").value || "00:00");
   const from = $("hFrom").value;
-  const rows = kameariCandidates(D[kind()], from, t, 6);
+  const rows = kameariGroups(D[kind()], from, t, 6);
   const note = missingNote();
   if (!rows.length) { $("hList").innerHTML = note + '<p class="empty">この時刻のあとの行き方が出えへん。</p>'; return; }
   $("hList").innerHTML = note + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
@@ -471,6 +509,7 @@ function renderHome() {
       ${rideHtml(c)}
       <p class="note" style="margin:0"><b>${c.via}</b>${c.extra ? "・" + (c.kind === "bus" ? "バス経由で最速" : "JR経由で最速") : ""}</p>
       ${legsHtml(c)}
+      ${sameHtml(c)}
     </article>`).join("");
 }
 
@@ -481,7 +520,7 @@ function renderHomeShimbashi() {
   if (TT.back.open) renderGoldTT("back");
   const top = note + medalBoxes("back");
   if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("hsList").innerHTML = top + NO_OPTS; return; }
-  const rows = kobutaCandidates(D[kind()], "back", t, 6, OPTS);
+  const rows = kobutaGroups(D[kind()], "back", t, 6, OPTS);
   if (!rows.length) { $("hsList").innerHTML = top + kobutaEmpty(); return; }
   $("hsList").innerHTML = top + rows.map((c, i) => kobutaCard(c, i, "back")).join("");
 }

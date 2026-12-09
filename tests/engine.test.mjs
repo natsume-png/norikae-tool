@@ -724,7 +724,8 @@ test("北千住の常磐線快速 上りの番線は列車ごと（JRの列車�
     assert.equal(d.platforms.fixed["642u"]["北千住"].pl, "2か3");
     return;
   }
-  for (const [time, pl] of [["8:01", "2"], ["8:05", "3"], ["12:00", "2"]]) assert.equal(ks.get(time).platform["北千住番線"], pl, "北千住 " + time);
+  // 8:12発は成田始発（成田線から直通する列車。JRの列車ページで3番線。2026-12-09 の取り込み直しで入った）
+  for (const [time, pl] of [["8:01", "2"], ["8:05", "3"], ["12:00", "2"], ["8:12", "3"]]) assert.equal(ks.get(time).platform["北千住番線"], pl, "北千住 " + time);
 });
 test("宇都宮線・高崎線（上野東京ライン）も候補に入る：子豚ダッシュ帰り・東京品川からの帰り（上野で常磐線）、子豚ダッシュ行き（上野で乗り換え）", () => {
   assert.equal(utlLineName("小金井"), "宇都宮線"); assert.equal(utlLineName("籠原"), "高崎線"); assert.equal(utlLineName("上野"), "上野東京ライン");
@@ -777,4 +778,111 @@ test("ゴールデンパターン（北千住の乗り換えだけ・2〜5分）
   assert.deepEqual([fmt(back.dep), fmt(back.legs[1].dep), fmt(back.arr), back.medal, back.legs[0].dest], ["18:13", "18:43", "18:50", "platinum", "成田"]);
   // 3つ以上乗る道や、北千住以外で乗り換える道はゴールデンにならない
   for (const c of kobutaCandidates(d, "back", toMin("18:00"), 20, { jr: true })) if (c.legs.length !== 2) assert.equal(kobutaMedal(c, "back"), null);
+});
+
+// ---- 着く時刻が同じ行き方を1枚のカードにまとめる（夏目さん 2026-12-09 19:15）----
+import { kobutaGroups, kameariGroups, groupSameArrival, comfortLevel } from "../engine.js";
+test("まとめ方の決まり：選ぶ理由が無い行き方を除く、着く時刻が同じものは1つに、見出しはゴールデン・プラチナか、いちばん遅く出るもの", () => {
+  // 作り物の候補。rides＝乗り換えの回数、gaps＝各乗り換えに使える時間（分）
+  const mk = (name, dep, arr, gaps, group = "jr") => ({ name, dep, arr, group,
+    legs: [{ from: "A", to: "B", dep, arr: dep + 5 }, ...gaps.map((gap, i) => ({ from: "B" + i, to: "C" + i, dep: dep + 10 + i, arr: arr, gap, tmin: 2 }))] });
+  const A = mk("A", 10, 50, [1]);          // いちばん遅く出る。乗り換え1回（1分）
+  const B = mk("B", 5, 50, [7, 7]);        // 早く出る。乗り換え2回だが、どちらも7分使える
+  const C = mk("C", 7, 50, [2, 7]);        // A より早く出て、乗り換えも多く、使える時間も短いところがある → 出す理由が無い
+  const D = mk("D", 3, 60, [9]);           // A より早く出て、遅く着く → 出す理由が無い
+  const P = mk("P", 9, 50, [9], "pay");    // 運賃がかかる道。定期券で乗れる A より早く出て、着く時刻は同じ
+  const names = g => g.map(c => c.name + (c.same.length ? "[" + c.same.map(a => a.name).join(",") + "]" : ""));
+  const o = { classOf: c => c.group, prune: true };
+  assert.deepEqual(names(groupSameArrival([A, B, C, D], 6, o)), ["A[B]"]);
+  // 除かないとき（亀有へ帰る・帰り 品川・東京から）は、遅く着く D も別のカードとして残る
+  assert.deepEqual(names(groupSameArrival([A, B, C, D], 6, { classOf: c => c.group })), ["A[B]", "D"]);
+  // ゴールデン・プラチナは、遅く出るものがほかにあっても見出しになる。遅く出るものは「ほかの乗り方」に回る
+  assert.deepEqual(names(groupSameArrival([A, B, C, D], 6, { ...o, medalOf: c => (c.name === "B" ? "gold" : null) })), ["B[A]"]);
+  // 運賃がかかる道は、区分が違うので別のカード。定期券で乗れる道より良いところが無ければ出さない（over）
+  assert.deepEqual(names(groupSameArrival([A, B, P], 6, o)), ["A[B]", "P"]);
+  assert.deepEqual(names(groupSameArrival([A, B, P], 6, { ...o, over: (y, x) => y === "jr" && x !== "jr" })), ["A[B]"]);
+  // ゆっくり乗り換えられるか：どの乗り換えにも4分以上
+  assert.equal(comfortLevel(A), 0); assert.equal(comfortLevel(B), 1); assert.equal(comfortLevel(C), 0);
+});
+test("子豚ダッシュ：着く時刻が同じ行き方は1枚にまとめる（答え合わせ：夏目さんの画面 2026-12-09 19:12、平日・JR 2612版）", () => {
+  const d = allData("weekday");
+  // 「乗り換えは2分以上＝はい」。前は 19:25・19:22・19:17・19:13・19:12発（どれも亀有 20:02着）のカードが5枚並んでいた
+  const g = kobutaGroups(d, "back", toMin("19:12"), 6, { jr: true, min2: true });
+  assert.deepEqual(g.map(c => fmt(c.dep) + "→" + fmt(c.arr)), ["19:14→19:50", "19:25→20:02", "19:32→20:07", "19:40→20:13", "19:49→20:25", "19:59→20:36"]);
+  assert.deepEqual(g.map(c => kobutaMedal(c, "back")), ["platinum", null, null, "platinum", null, "gold"]);
+  // 20:02着のカード：見出しは 19:25発（高崎線。上野の乗り換え2分）。ほかの乗り方は 19:17発（山手線。上野の乗り換え7分）だけ。
+  // 19:22発（上野の乗り換え2分）は 19:25発より良いところが無く、19:13・19:12発は 19:14発（19:50着）のほうが遅く出て早く着くので出さない
+  assert.deepEqual(g[1].same.map(c => fmt(c.dep) + " " + c.legs[0].line.replace(/（新橋から）/, "")), ["19:17 山手線 内回り"]);
+  assert.equal(g[1].same[0].legs[1].gap, 7);
+  // スイッチが初めのまま（乗り換え1分のダッシュあり）なら、20:02着の見出しは 19:32発の常磐線（北千住の乗り換え1分）
+  const g0 = kobutaGroups(d, "back", toMin("19:12"), 6, { jr: true });
+  assert.deepEqual([fmt(g0[1].dep), fmt(g0[1].arr), g0[1].same.map(c => fmt(c.dep)).join()], ["19:32", "20:02", "19:17"]);
+  // 行き 19:11：19:52着は、プラチナ（19:16発・成田始発・乗り換え5分）が見出し。あとから出る 19:22発（乗り換え1分）は「ほかの乗り方」
+  const gi = kobutaGroups(d, "iki", toMin("19:11"), 6, { jr: true });
+  assert.deepEqual([fmt(gi[0].dep), fmt(gi[0].arr), kobutaMedal(gi[0], "iki"), gi[0].same.map(c => fmt(c.dep)).join()], ["19:16", "19:52", "platinum", "19:22"]);
+});
+test("子豚ダッシュ：まとめた候補は決まりを守る（6つまで・早く着く順・着く時刻が重ならない・ゴールデンとプラチナが消えない・全部たどったときと同じ）", () => {
+  const sig = c => c.group + "|" + c.dep + "|" + c.arr;
+  const rank = (c, dir) => ({ platinum: 2, gold: 1 }[kobutaMedal(c, dir)] || 0);
+  const optsList = [{ jr: true }, { jr: true, min2: true }, { jr: true, nishi: true, one: true }, { jr: true, nishi: true, bus: true, metro: true }];
+  for (const k of ["weekday", "holiday"]) {
+    const d = allData(k);
+    for (const dir of ["iki", "back"]) for (const t of ["6:10", "7:30", "8:47", "12:14", "17:45", "19:12", "21:40", "23:40"]) for (const o of optsList) {
+      const where = `${k} ${dir} ${t} ${JSON.stringify(o)}`;
+      const g = kobutaGroups(d, dir, toMin(t), 6, o);
+      assert.ok(g.length <= 6, where);
+      const seen = new Set();
+      g.forEach((c, i) => {
+        assert.ok(c.dep >= toMin(t), where);
+        if (i) assert.ok(g[i - 1].arr < c.arr || (g[i - 1].arr === c.arr && g[i - 1].dep >= c.dep), `${where}: 早く着く順になってへん`);
+        assert.ok(!seen.has(c.arr + "|" + c.group), `${where}: 着く時刻が同じカードが2枚ある（${fmt(c.arr)}）`);
+        seen.add(c.arr + "|" + c.group);
+        assert.ok(c.same.length <= 3, where);
+        for (const a of c.same) {
+          assert.deepEqual([a.arr, a.group], [c.arr, c.group], where);
+          // ほかの乗り方は、見出しより「遅く出られる」「乗り換えが少ない」「乗り換えに使える時間が長い」のどれか
+          assert.ok(a.dep > c.dep || rideCount(a) < rideCount(c) || comfortLevel(a) > comfortLevel(c), `${where}: ${fmt(a.dep)}発に良いところが無い`);
+        }
+      });
+      // 200分先まで全部たどったときと同じ（朝早くなどで、200分では6つに足りないときは、頭の部分が同じ）
+      const full = kobutaGroups(d, dir, toMin(t), 6, { ...o, spanMin: 200 });
+      const str = x => x.map(c => sig(c) + "[" + c.same.map(sig).join(",") + "]").join(" ; ");
+      assert.ok(str(g) === str(full) || (full.length < 6 && str(g).startsWith(str(full))), `${where}\n 今: ${str(g)}\n 全: ${str(full)}`);
+      if (!g.length) { assert.equal(kobutaCandidates(d, dir, toMin(t), 6, o).length, 0, where); continue; }
+      // いちばん早く着く時刻は、まとめる前（kobutaCandidates）と同じ
+      assert.equal(g[0].arr, kobutaCandidates(d, dir, toMin(t), 6, o)[0].arr, where);
+      // ゴールデン・プラチナが出てへんのは、同じ時刻に着く、同じかそれ以上の印の乗り方（あとから出る）が見出しのときだけ
+      const shown = new Set(g.flatMap(c => [sig(c), ...c.same.map(sig)]));
+      const last = g.length === 6 ? g[5].arr : Infinity;
+      for (const c of kobutaGroups(d, dir, toMin(t), 6, { ...o, spanMin: 200, raw: true })) {
+        if (c.arr >= last || !rank(c, dir) || shown.has(sig(c))) continue;
+        assert.ok(g.some(h => h.arr === c.arr && h.group === c.group && rank(h, dir) >= rank(c, dir) && h.dep > c.dep), `${where}: ${fmt(c.dep)}→${fmt(c.arr)} のゴールデン・プラチナが出てへん`);
+      }
+    }
+  }
+});
+test("亀有へ帰る／帰り 品川・東京から：着く時刻が同じ行き方（JR経由どうし・バス経由どうし）は1枚にまとめる", () => {
+  for (const k of ["weekday", "holiday"]) {
+    const d = allData(k);
+    for (const origin of ["shimbashi", "kawasaki", "narita2", "tokyo", "tokyoFast", "shinagawaFast", "tokyoCheap", "shinagawaCheap"]) for (const t of ["7:30", "12:14", "18:00", "22:30"]) {
+      const where = `${k} ${origin} ${t}`;
+      const g = kameariGroups(d, origin, toMin(t), 6);
+      const old = kameariCandidates(d, origin, toMin(t), 6);
+      assert.ok(g.length <= 6, where);
+      assert.equal(g.length > 0, old.length > 0, where);
+      if (!g.length) continue;
+      assert.equal(g[0].arr, old[0].arr, `${where}: いちばん早く着く時刻が、まとめる前と違う`);
+      const seen = new Set();
+      for (const c of g) {
+        assert.ok(!seen.has(c.arr + "|" + c.kind), `${where}: 着く時刻が同じカードが2枚ある（${fmt(c.arr)}）`);
+        seen.add(c.arr + "|" + c.kind);
+        for (const a of c.same) {
+          assert.deepEqual([a.arr, a.kind], [c.arr, c.kind], where);
+          assert.ok(a.dep > c.dep || rideCount(a) < rideCount(c) || comfortLevel(a) > comfortLevel(c), `${where}: ${fmt(a.dep)}発に良いところが無い`);
+        }
+      }
+      // 川崎・成田は、JR経由とバス経由の両方を必ず1つは出す（まとめる前と同じ決まり）
+      if (["kawasaki", "narita2"].includes(origin)) for (const kind of ["jr", "bus"]) assert.equal(g.some(c => c.kind === kind), old.some(c => c.kind === kind), `${where}: ${kind}`);
+    }
+  }
 });

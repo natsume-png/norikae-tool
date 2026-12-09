@@ -206,3 +206,10 @@ details.medal-box{padding:10px 14px}
 .gtt .next-tag{display:block;margin-top:2px;font-size:11px;font-weight:900}
 .medal.sm{font-size:12px;padding:1px 7px}
 .gtt-close{width:100%;margin-top:6px}
+
+/* 着く時刻が同じ、ほかの乗り方（夏目さん 2026-12-09）。カードの下に、線で区切って小さく書く */
+.same{border-top:1px dashed var(--line);padding-top:10px;display:flex;flex-direction:column;gap:10px}
+.same-h{margin:0;font-size:14px;font-weight:800;color:var(--ink)}
+.same-item{display:flex;flex-direction:column;gap:5px;padding-left:10px;border-left:3px solid var(--line)}
+.same-why{margin:0;font-size:13px;font-weight:700;color:var(--ink);line-height:1.5}
+.same-why .medal{margin-right:6px}

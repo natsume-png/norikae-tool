@@ -121,8 +121,17 @@ export function trainOrigin(table, t) {
   return ((table && table.stations) || []).find(s => isTime(t.times[s]) || /^\d{3,4}\s/.test(t.times[s] || "")) || null;
 }
 // JR の表から「駅A発→駅B」の一覧（両方の時刻がある列車だけ）。keep で列車をしぼれる。pl＝駅Aの番線、origin＝始発駅
+// 同じ表・同じ駅の一覧は何度も使うので、表ごとに覚えておく（番線を付け直したら attachPlatforms が忘れさせる）。
+// 覚えた一覧は使い回すので、並べ替えや書き換えができないように凍らせてある（使う側は filter・map で新しい一覧を作る）
+const LEGS_CACHE = new WeakMap();
+const ROUTE_CACHE = new WeakMap();   // 「亀有へ帰る」の経路の作り方（kameariRoutes）を data ごとに覚えておく場所
 function jrLegs(table, a, b, extra = [], keep = null) {
-  return ((table && table.trains) || [])
+  if (!table || !table.trains) return [];
+  const key = keep && !keep.name ? null : a + "|" + b + "|" + extra.join(",") + "|" + (keep ? keep.name : "");
+  let cache = LEGS_CACHE.get(table);
+  if (!cache) LEGS_CACHE.set(table, cache = new Map());
+  if (key !== null && cache.has(key)) return cache.get(key);
+  const list = table.trains
     .filter(t => runsNormally(t.days) && isTime(t.times[a]) && (isTime(t.times[b]) || isTime(t.times[b + "着"])) && (!keep || keep(t)))
     .map(t => {
       const o = { dep: toMin(t.times[a]), arr: toMin(t.times[b] || t.times[b + "着"]), type: t.type, dest: t.dest, no: t.no, origin: trainOrigin(table, t), ...platAt(table, t, a) };
@@ -130,6 +139,9 @@ function jrLegs(table, a, b, extra = [], keep = null) {
       return o;
     })
     .sort((x, y) => x.dep - y.dep);
+  Object.freeze(list);
+  if (key !== null) cache.set(key, list);
+  return list;
 }
 // 番線の決まり（data/platforms.json の fixed）を各表に付け、同じ列車の番線を別の表から写す。読み込んだあと1回だけ呼ぶ
 export function attachPlatforms(data) {
@@ -170,6 +182,9 @@ export function attachPlatforms(data) {
     }
   };
   byTime(data.jrRapidUp, data.platKitasenjuUp);
+  // 番線を付けたので、前に覚えた「駅A発→駅B」の一覧（番線なし）は忘れる
+  for (const v of Object.values(data)) if (v && typeof v === "object") LEGS_CACHE.delete(v);
+  ROUTE_CACHE.delete(data); MIN2_CACHE.delete(data);
   data.__platforms = true;
   return data;
 }
@@ -360,6 +375,10 @@ function kameariUp(data) {
 
 // opts: { bus: 都営浅草線→青砥経由→バスを含めるか, metro: 東京メトロ（銀座線・浅草線・日比谷線）経由を含めるか, noJr / noNishi: 子豚ダッシュ用（JRだけの道／西日暮里の道を出さない） }。どちらも初期値は含めない（夏目さん）
 export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
+  return pickTop(shimbashiAll(data, depMin, Math.max(4, limit + 2), opts).out, limit);
+}
+// 亀有を出る電車 trains 本ぶんの候補を全部（しぼらずに）返す。nextDep＝その次の亀有発（これより前に出る候補は全部そろっている）
+function shimbashiAll(data, depMin, trains, opts = {}) {
   const tr = data.transfers;
   const T = id => transferMin(tr, id);
   const out = [];
@@ -371,7 +390,9 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
     .sort((a, b) => a.dep - b.dep);
   const ksUpMap = byTrainNo(data.kitasenjuUp);
   const ayaseMin = transferMin(tr, "ayase-jr-to-start");
-  const jr = kameariUp(data).filter(t => t.ka >= depMin).slice(0, Math.max(4, limit + 2));
+  const jrAll = kameariUp(data).filter(t => t.ka >= depMin);
+  const jr = jrAll.slice(0, trains);
+  const nextDep = jrAll[trains] ? jrAll[trains].ka : Infinity;
   const ayasePl = (data.platforms && data.platforms.ayase) || {};   // 綾瀬の始発の番線（綾瀬始発＝2番線。北綾瀬始発は未確認）
 
   const rapidDirect = jrLegs(data.jrRapidUp, "北千住", "新橋");
@@ -386,6 +407,7 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
   const ginzaFromTameike = ekRide(data.ginzaTameike, byTrainNo(data.ginzaShimbashiAsakusa));
   const asakusaFromHigashi = ekRide(data.asakusaHigashiginza, byTrainNo(data.asakusaShimbashi));
   const lineName = (name, x) => name + (x.type ? " " + x.type : "") + (x.dest ? "（" + x.dest + "行き）" : "");
+  const eitherBy = {};   // 駅ごとの「山手線か京浜東北線」の一覧（亀有の電車ごとに作り直さへん）
 
   for (const t of jr) {
     // 亀有→北千住（直通ならそのまま。綾瀬止まりなら綾瀬で始発に乗り換え）
@@ -403,7 +425,7 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
     if (!opts.noJr) add("北千住で常磐線快速（上野東京ライン直通）", [...legs0, { list: rapidDirect, tmin: T("kitasenju-chiyoda-to-jr"), line: x => "常磐線 " + x.type + "（上野東京ライン直通・" + x.dest + "行き）", from: "北千住", to: "新橋" }], { estimated });
     // (b) 北千住 → 快速 → 日暮里／上野 → 山手線外回り・京浜東北線南行
     //     山手線外回りと京浜東北線南行は同じホームなので、1つの一覧にして「先に来たほう」に乗る（間に合わなかったら次も、両方の線から探す。夏目さん 2026-11-05）
-    const either = st => eitherLine(["山手線 外回り", yam(st)], ["京浜東北線 南行", kei(st)]);
+    const either = st => eitherBy[st] || (eitherBy[st] = eitherLine(["山手線 外回り", yam(st)], ["京浜東北線 南行", kei(st)]));
     if (!opts.noJr) for (const [st, list] of [["日暮里", rapidNippori], ["上野", rapidUeno]]) {
       const tid = st === "日暮里" ? "nippori-jr-to-yamanote" : "ueno-jr-to-yamanote";
       add(`北千住で快速 → ${st}で山手線か京浜東北線`, [...legs0, { list, tmin: T("kitasenju-chiyoda-to-jr"), line: x => "常磐線 " + x.type, from: "北千住", to: st }, { list: either(st), tmin: T(tid), line: x => x.lineName, from: st, to: "新橋" }], { estimated });
@@ -422,11 +444,12 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
     }
   }
   // (f) バス → 青砥 → 京成押上線・都営浅草線直通で新橋【青砥経由】
-  if (opts.bus) for (const c of aotoCandidates(data, depMin, "shimbashi", 2)) out.push({ ...c, via: "バスで青砥 → 京成・都営浅草線直通", kind: "bus" });
+  // busAll（子豚ダッシュのまとめた候補用）＝次の亀有発（nextDep）より前に出るバスを全部。ふだんは早く着く2つ
+  if (opts.bus) for (const c of aotoCandidates(data, depMin, "shimbashi", 2, opts.busAll ? { until: Math.min(nextDep, depMin + 300) } : {})) out.push({ ...c, via: "バスで青砥 → 京成・都営浅草線直通", kind: "bus" });
   // 新橋へは乗り換え1回まで（夏目さん 2026-11-05。綾瀬の同じホームでの乗り換えは数えない）。
   // ただし「東京メトロ経由を含める＝はい」で出す東京メトロ経由だけは、わざわざ選んだものなので2回でも出す
   // 子豚ダッシュ（opts.allow2）は「上野・北千住で乗り換えるJRだけの道」を出したいので乗り換え2回まで
-  return pickTop(out.filter(c => transferCount(c) <= (opts.allow2 ? 2 : 1) || c.kind === "metro"), limit);
+  return { out: out.filter(c => transferCount(c) <= (opts.allow2 ? 2 : 1) || c.kind === "metro"), nextDep };
 }
 
 // =====================================================================
@@ -499,6 +522,7 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
   for (const b of trips) {
     i++;
     if (b.dep < depMin) continue;
+    if (opts.until !== undefined && b.dep >= opts.until) break;   // until＝この時刻より前に出るバスを全部（しぼらずに返す）
     // 余裕を見るなら1本前：それより前に出て、青砥にも先に着くバス
     const prev = trips.slice(0, i).reverse().find(p => p.dep < b.dep && p.arr <= b.arr) || null;
     // 並ぶ時間を見るときは、「バス停に着いてから並ぶ分だけ後に出る電車」だけを候補にする
@@ -515,8 +539,9 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
     c.wait = c.legs[2].dep - c.legs[1].arr;
     c.lead = opts.queue ? aotoLead(c.train.dep, b.walk.minutes) : b.walk.minutes;   // バス停に着いてから電車が出るまでに要る分（並ぶ分を含む）
     out.push(c);
-    if (out.length >= limit * 2) break;   // 多めに作ってから、着く順に並べて limit 個にする
+    if (opts.until === undefined && out.length >= limit * 2) break;   // 多めに作ってから、着く順に並べて limit 個にする
   }
+  if (opts.until !== undefined) return out;
   return out.sort(byArrival(c => c.arr, c => c.dep)).slice(0, limit);
 }
 
@@ -524,11 +549,18 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
 // 各地から亀有へ帰る（新橋・川崎・成田空港）
 // =====================================================================
 // opts は新橋からのときだけ使う: { bus: 都営浅草線→青砥経由→バスを含めるか, metro: 東京メトロ（銀座線・浅草線・日比谷線）経由を含めるか }
-function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
+// 経路の作り方の一覧（出発時刻を入れると候補を返す関数）。時刻表から作る電車の一覧は出発時刻によらないので、
+// data ごとに1回だけ作って使い回す（出発時刻を1分ずつ進めて何十回も計算するため。2026-12-09。覚えておく場所は ROUTE_CACHE）
+function kameariRoutes(data, origin, limit, opts) {
+  const key = origin + "|" + limit + "|" + ["noJr", "noNishi", "metro", "bus"].map(k => (opts[k] ? 1 : 0)).join("");
+  let cache = ROUTE_CACHE.get(data);
+  if (!cache) ROUTE_CACHE.set(data, cache = new Map());
+  if (cache.has(key)) return cache.get(key);
   const tr = data.transfers;
   const T = id => transferMin(tr, id);
-  const out = [];
-  const add = (via, kind, specs, extra = {}) => { const c = finish(depMin, specs, { via, kind, ...extra }); if (c) out.push(c); };
+  const makers = [];
+  // extra は、決まった値か、出発時刻から決まる値（dm => {...}）
+  const add = (via, kind, specs, extra = {}) => { makers.push(dm => finish(dm, specs, { via, kind, ...(typeof extra === "function" ? extra(dm) : extra) })); };
 
   // ---- 共通：JRの駅（品川・新橋・東京・上野・日暮里）に着いてから亀有へ ----
   const rapidFrom = {};
@@ -592,7 +624,7 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
     // 浅草線→押上線直通で青砥→バス【青砥経由】
     if (opts.bus) {
       const list = toAoto(data.asakusaShimbashiOshiage).filter(x => x.dest !== "押上");
-      addBus("都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "新橋", to: "青砥" }], { estimated: !!(after(list, depMin) || {}).est });
+      addBus("都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "新橋", to: "青砥" }], dm => ({ estimated: !!(after(list, dm) || {}).est }));
     }
   }
 
@@ -601,7 +633,7 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
       for (const st of stations) viaJr(st, [{ list: jrLegs(table, "川崎", st).filter(notLtdExp), line: x => name + " " + x.type + "（" + x.dest + "行き）", from: "JR川崎", to: st }], name);
     }
     const list = toAoto(data.keikyuKawasakiUp).filter(x => ["青砥", "京成高砂", "印旛日本医大", "成田空港", "印西牧の原", "芝山千代田", "京成佐倉", "京成成田"].includes(x.dest));
-    addBus("京急→都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "京急線→都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "京急川崎", to: "青砥" }], { estimated: !!(after(list, depMin) || {}).est });
+    addBus("京急→都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "京急線→都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "京急川崎", to: "青砥" }], dm => ({ estimated: !!(after(list, dm) || {}).est }));
   }
 
   // ---- 東京始発で座って帰る：京葉線・武蔵野線直通（東京始発＝ずっと座れる）→ 新松戸 → 常磐線各駅停車 上り → 亀有（夏目さん 2026-11-05）----
@@ -615,11 +647,11 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
       .map(t => ({ dep: toMin(t.times["東京"]), arr: mus.get(t.no + "@" + t.times["西船橋"]), type: t.type, dest: t.dest, no: t.no }))
       .sort((a, b) => a.dep - b.dep);
     const localShinmatsudo = jrLegs(data.jrUp, "新松戸", "亀有");
-    for (const x of direct.filter(x => x.dep >= depMin).slice(0, limit + 2)) {
-      add("京葉線→武蔵野線直通で新松戸 → 常磐線各駅停車（ずっと座れる）", "jr", [
-        { x, line: "京葉線→武蔵野線直通 " + x.type + "（" + x.dest + "行き）", from: "東京", to: "新松戸" },
-        { list: localShinmatsudo, tmin: T("shinmatsudo-musashino-to-joban"), line: x => "常磐線各駅停車 上り（" + x.dest + "行き）", from: "新松戸", to: "亀有" }], { seated: true });
-    }
+    const tmin = T("shinmatsudo-musashino-to-joban");
+    makers.push(dm => direct.filter(x => x.dep >= dm).slice(0, limit + 2).map(x => finish(dm, [
+      { x, line: "京葉線→武蔵野線直通 " + x.type + "（" + x.dest + "行き）", from: "東京", to: "新松戸" },
+      { list: localShinmatsudo, tmin, line: x => "常磐線各駅停車 上り（" + x.dest + "行き）", from: "新松戸", to: "亀有" }],
+      { via: "京葉線→武蔵野線直通で新松戸 → 常磐線各駅停車（ずっと座れる）", kind: "jr", seated: true })));
   };
   if (origin === "tokyo") addTokyoSeated();
 
@@ -642,7 +674,7 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
     if (cheap && st0 === "東京") addTokyoSeated();
     if (!cheap && st0 === "品川" && data.keikyuShinagawaUp) {
       const list = toAoto(data.keikyuShinagawaUp).filter(x => ["青砥", "京成高砂", "印旛日本医大", "成田空港", "印西牧の原", "芝山千代田", "京成佐倉", "京成成田"].includes(x.dest));
-      addBus("京急→都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "京急線→都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "品川（京急）", to: "青砥" }], { estimated: !!(after(list, depMin) || {}).est });
+      addBus("京急→都営浅草線→京成押上線直通 → 青砥からバス", [{ list, line: x => "京急線→都営浅草線→京成押上線直通 " + x.type + "（" + x.dest + "行き）", from: "品川（京急）", to: "青砥" }], dm => ({ estimated: !!(after(list, dm) || {}).est }));
     }
   }
 
@@ -658,6 +690,15 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
     }
   }
 
+  cache.set(key, makers);
+  return makers;
+}
+function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
+  const out = [];
+  for (const make of kameariRoutes(data, origin, limit, opts)) {
+    const r = make(depMin);
+    for (const c of Array.isArray(r) ? r : [r]) if (c) out.push(c);
+  }
   for (const c of out) if (c.kind === "bus" && c.legs[c.legs.length - 1].x && c.legs[c.legs.length - 1].x.est) c.estimated = true;
   // 新橋・川崎からは乗り換え1回まで（夏目さん 2026-11-05）。東京・品川の最速・最安は2回まで、成田空港は従来どおり
   // （「東京メトロ経由を含める＝はい」で出す東京メトロ経由だけは、わざわざ選んだものなので2回でも出す）
@@ -684,6 +725,9 @@ export function withMinTransfer(data, minMin) {
   const t = data.transfers || {};
   return { ...data, transfers: { ...t, transfers: (t.transfers || []).map(x => x.walk ? x : { ...x, minutes: Math.max(x.minutes, minMin) }) } };
 }
+// 「乗り換えは2分以上」のデータは、もとの data ごとに1回だけ作る（作り直すたびに、覚えた経路の作り方が使えなくなるため）
+const MIN2_CACHE = new WeakMap();
+const min2Data = data => { let d = MIN2_CACHE.get(data); if (!d) MIN2_CACHE.set(data, d = withMinTransfer(data, 2)); return d; };
 export function routeGroup(c) {
   if (c.kind === "metro" || c.kind === "bus") return c.kind;
   return c.legs.some(l => l.from === "西日暮里" || l.to === "西日暮里") ? "nishi" : "jr";
@@ -691,7 +735,7 @@ export function routeGroup(c) {
 export function kobutaCandidates(data, dir, depMin, limit = 6, opts = {}) {
   const jrOn = opts.jr !== false, nishiOn = opts.nishi === true; // 指定が無ければ JR線のみ（画面の初期値と同じ）
   // 道の種類ごとに別々に計算してから混ぜる（まとめて計算すると早い道だけで埋まり、JRだけの道が出てこないことがあるため）
-  const d = opts.min2 ? withMinTransfer(data, 2) : data;   // 「乗り換えは2分以上」＝はい
+  const d = opts.min2 ? min2Data(data) : data;   // 「乗り換えは2分以上」＝はい
   const calc = o => dir === "iki" ? shimbashiCandidates(d, depMin, 20, o) : kameariCandidates(d, "shimbashi", depMin, opts.one ? 16 : 8, o).filter(c => !c.extra);   // 1回に限るときは松戸折り返しなどを除くと減るので多めに探す
   const o = { bus: !!opts.bus, metro: !!opts.metro };
   const pool = [];
@@ -772,6 +816,171 @@ export function kobutaGolden(data, dir, fromMin, limit = 40) {
     }
   }
   return out.sort((a, b) => a.dep - b.dep || a.arr - b.arr);
+}
+
+// =====================================================================
+// 着く時刻が同じ行き方を1枚のカードにまとめる（夏目さん 2026-12-09 19:15：
+//   「着くのは全部同じ時間なのに、出る時刻が遅い順にカードが何枚も並ぶ。もっと表示の仕方があるはず」）
+//  1) 選ぶ理由が無い行き方は出さない（o.prune。子豚ダッシュだけ）：同じ区分（定期券で乗れる／運賃がかかる など）の中に、
+//     同じ時刻かもっと遅く出て、もっと早く着き、乗り換えも多くない行き方がほかにあるもの。
+//     o.over(区分Y, 区分X) が true の組（子豚ダッシュ：定期券で乗れる道 Y と、運賃がかかる道 X）では、着く時刻が同じでも X を出さない
+//  2) 着く時刻が同じ行き方（同じ区分）は1つにまとめる。カードの見出しにするのは、ゴールデン・プラチナがあればそれ、無ければいちばん遅く出るもの
+//  3) まとめた残り（same）に出すのは、見出しやほかの残りとくらべて「遅く出られる」「乗り換えが少ない」「乗り換えに使える時間が長い」の
+//     どれかが当てはまるものだけ。多くても maxSame（3つ）。出る時刻の早い順
+// 返すもの：見出しの候補に same（ほかの乗り方の一覧）を付けたものを、早く着く順に limit 個
+// =====================================================================
+// ゆっくり乗り換えられるか：1＝どの乗り換えにも4分以上使える（歩きのあとの乗り物は、歩いたあとに3分以上残る）。0＝そうでない。
+// 綾瀬の向かいのホーム（待つだけ）は数えない。「乗り換えは2分以上」のスイッチには左右されへん（使える時間そのもので決める）。
+// 1分や2分しか違わない乗り方を「ほかの乗り方」として何個も並べへんための目安
+export const COMFORT_GAP = 4, COMFORT_AFTER_WALK = 3;
+export function comfortLevel(c) {
+  for (const l of c.legs) {
+    if (l.walk || l.gap === undefined || l.noMiss) continue;
+    if (l.gap < (l.afterWalk ? COMFORT_AFTER_WALK : COMFORT_GAP)) return 0;
+  }
+  return 1;
+}
+export function groupSameArrival(list, limit = 6, o = {}) {
+  const classOf = o.classOf || (c => c.kind || "");
+  const medalOf = o.medalOf || (() => null);
+  const maxSame = o.maxSame === undefined ? 3 : o.maxSame;
+  const over = o.over || (() => false);
+  const info = new Map();   // 候補 → { cls, rides, comfort, rank }（何度もくらべるので先に計算しておく）
+  const I = c => info.get(c);
+  // 同じ区分・同じ発・同じ着は1つに（乗り換えの少ないほう、区間の少ないほう）
+  const uniq = new Map();
+  for (const c of list) {
+    const cls = classOf(c), rides = rideCount(c);
+    info.set(c, { cls, rides, comfort: 0, rank: 0 });
+    const k = cls + "|" + c.dep + "|" + c.arr;
+    const u = uniq.get(k);
+    if (!u || rides < I(u).rides || (rides === I(u).rides && c.legs.length < u.legs.length)) uniq.set(k, c);
+  }
+  let pool = [...uniq.values()];
+  // 1) 選ぶ理由が無い行き方を除く
+  if (o.prune) pool = pool.filter(x => !pool.some(y => y !== x && y.dep >= x.dep && I(y).rides <= I(x).rides
+    && (I(y).cls === I(x).cls ? y.arr < x.arr : (y.arr <= x.arr && over(I(y).cls, I(x).cls)))));
+  // 2) 着く時刻と区分ごとにまとめる
+  const groups = new Map();
+  for (const c of pool) {
+    I(c).comfort = comfortLevel(c);
+    I(c).rank = { platinum: 2, gold: 1 }[medalOf(c)] || 0;
+    const k = c.arr + "|" + I(c).cls;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(c);
+  }
+  const out = [];
+  for (const g of groups.values()) {
+    g.sort((a, b) => I(b).rank - I(a).rank || b.dep - a.dep || I(a).rides - I(b).rides || a.legs.length - b.legs.length);
+    const head = g[0];
+    // 3) 残りは、ほかのどれとくらべても「悪いところばかり」ではないものだけ
+    //    （y が x より遅く出て、乗り換えが多くなく、余裕も少なくないなら、x を出す理由が無い）
+    const rest = g.slice(1).filter(x => !g.some(y => y !== x && y.dep > x.dep && I(y).rides <= I(x).rides && I(y).comfort >= I(x).comfort));
+    rest.sort((a, b) => b.dep - a.dep);
+    out.push({ ...head, same: rest.slice(0, maxSame).sort((a, b) => a.dep - b.dep) });
+  }
+  out.sort((a, b) => a.arr - b.arr || b.dep - a.dep);
+  return out.slice(0, limit);
+}
+// depMin から先の候補を、出る時刻の早い順に1歩ずつたどって集める道具（亀有へ帰る）。step() を呼ぶたびに1歩進む。
+// all＝ここまでに集めた候補、horizon＝「これより前に着く候補は、もう増えない」と言える時刻
+// （次にたどる出発時刻 ＋ ここまでに見たいちばん短い所要時間 − 5分。5分は、もっと速い電車がこの先にあるかもしれない分のゆとり）、
+// done＝もう進めない（この先の電車が無い＝horizon は Infinity、または歩数の上限）
+function kameariStepper(data, origin, depMin, opts, maxIter = 200) {
+  const it = { all: [], horizon: -Infinity, done: false };
+  const seen = new Set();
+  let dm = depMin, minDur = Infinity, i = 0;
+  it.step = () => {
+    if (it.done) return;
+    const res = kameariOnce(data, origin, dm, 8, opts);
+    if (!res.length) { it.done = true; it.horizon = Infinity; return; }
+    let minDep = Infinity;
+    for (const c of res) {
+      minDep = Math.min(minDep, c.dep);
+      minDur = Math.min(minDur, c.arr - c.dep);
+      const key = c.dep + "@" + c.arr + "@" + c.via;
+      if (!seen.has(key)) { seen.add(key); it.all.push(c); }
+    }
+    dm = minDep + 1;
+    it.horizon = dm + minDur - 5;
+    if (++i >= maxIter) it.done = true;
+  };
+  return it;
+}
+// 子豚ダッシュ（行き・帰り）の画面に出す候補：着く時刻が同じ行き方を1つにまとめ、選ぶ理由が無い行き方を除いたもの。
+// スイッチの意味は kobutaCandidates と同じ。各候補に group、same（同じ時刻に着く、ほかの乗り方）
+export function kobutaGroups(data, dir, depMin, limit = 6, opts = {}) {
+  const jrOn = opts.jr !== false, nishiOn = opts.nishi === true;
+  const d = opts.min2 ? min2Data(data) : data;
+  const o = { bus: !!opts.bus, metro: !!opts.metro };
+  // 定期券で乗れる道（jr）より良いところが無い「運賃がかかる道」（西日暮里・東京メトロ・バス）は出さない
+  const G = { classOf: c => c.group, medalOf: c => kobutaMedal(c, dir), prune: true, over: (y, x) => y === "jr" && x !== "jr" };
+  const tag = c => ({ ...c, group: routeGroup(c) });
+  // 道の種類ごとに別々に集める（kobutaCandidates と同じ分け方）。keep＝その種類として出してよい候補
+  const kinds = [];
+  if (jrOn) kinds.push({ o: { noNishi: true, allow2: !opts.one }, keep: c => c.group === "jr" && !c.legs.some(l => l.to === "松戸") });
+  if (nishiOn) kinds.push({ o: { noJr: true }, keep: c => c.group === "nishi" });
+  if (o.bus || o.metro) kinds.push({ o: { ...o, noJr: true, noNishi: true, busAll: true }, keep: c => (c.group === "metro" && o.metro) || (c.group === "bus" && o.bus) });
+  if (!kinds.length) return [];
+  // 種類ごとに、出る時刻の早い順に少しずつ集める（list＝集めた候補、horizon＝これより前に着く候補はもう増えない、done＝もう進めない）
+  const steppers = kinds.map(k => {
+    const keep = c => k.keep(c) && (!opts.one || rideCount(c) <= 1);
+    const st = { list: [], horizon: -Infinity, done: false };
+    if (dir === "iki") {
+      const sizes = [12, 24, 48, 96];   // 亀有を出る電車を何本ぶん調べるか（足りなければ倍にする）
+      let i = 0;
+      st.step = () => {
+        const r = shimbashiAll(d, depMin, sizes[i], k.o);
+        st.list = r.out.map(tag).filter(keep);
+        st.horizon = r.nextDep === Infinity ? Infinity : r.nextDep + (r.out.length ? Math.min(...r.out.map(c => c.arr - c.dep)) : 0) - 5;
+        if (++i >= sizes.length || r.nextDep === Infinity) st.done = true;
+      };
+    } else {
+      const it = kameariStepper(d, "shimbashi", depMin, k.o);
+      st.step = () => { it.step(); st.list = it.all.map(tag).filter(keep); st.horizon = it.horizon; st.done = it.done; };
+    }
+    return st;
+  });
+  // H より前に着く候補を混ぜる。西日暮里の道は「JRだけの道でいちばん早く着くもの」より10分以上早いときだけ（kobutaCandidates と同じ）
+  const combine = (H, checking) => {
+    let res = steppers.flatMap(st => st.list).filter(c => c.arr < H);
+    if (jrOn && nishiOn) {
+      const bestJr = Math.min(...res.filter(c => c.group === "jr").map(c => c.arr));
+      if (isFinite(bestJr)) res = res.filter(c => c.group !== "nishi" || c.arr <= bestJr - KOBUTA_PAY_MIN).map(c => c.group === "nishi" ? { ...c, faster: bestJr - c.arr } : c);
+      else if (checking) return [];   // JRだけの道がまだ1つも無いうちは、西日暮里の道を出してよいか決められへん
+    }
+    return res;
+  };
+  // どの種類も「H より前に着く候補はもう増えない」と言える H を少しずつ進め、H より前だけで limit 個のまとまりができたら止める
+  // （opts.spanMin＝テスト用。まとまりの数を見ずに、depMin から spanMin 分先まで全部たどる）
+  for (let guard = 0; guard < 800; guard++) {
+    const lowest = steppers.reduce((a, b) => (b.horizon < a.horizon ? b : a));
+    const H = lowest.horizon;
+    if (opts.spanMin ? H >= depMin + opts.spanMin : groupSameArrival(combine(H, true), Infinity, G).length >= limit) break;
+    if (lowest.done) break;
+    lowest.step();
+  }
+  const res = combine(Infinity, false);
+  if (opts.raw) return res;   // テスト用：まとめる前の候補
+  return groupSameArrival(res, limit, G);
+}
+// 亀有へ帰る（新橋・川崎・成田空港）と、帰り 品川・東京から（最速・最安・東京の座って帰る）の画面に出す候補：
+// 着く時刻が同じ行き方（JR経由どうし、バス経由どうし）を1つにまとめる。選ぶ理由が無い行き方を除くのは子豚ダッシュだけ
+// （ここでは、松戸で折り返す道など、遅く着いても出しておきたい道があるので除かない）
+export function kameariGroups(data, origin, depMin, limit = 6, opts = {}) {
+  const G = { classOf: c => c.kind || "" };
+  const it = kameariStepper(data, origin, depMin, opts);
+  // まとめたものが limit 個より2つ多くできるまで集める（川崎・成田で、JR経由かバス経由を入れ替えて出すときの分）
+  while (!it.done && groupSameArrival(it.all.filter(c => c.arr < it.horizon), Infinity, G).length < limit + 2) it.step();
+  const groups = groupSameArrival(it.all, Infinity, G);
+  const res = groups.slice(0, limit);
+  // 川崎・成田は「JR経由」と「バス経由」の両方を必ず1つは見せる（数は limit のまま。最後の1つと入れ替える）
+  for (const kind of (["kawasaki", "narita1", "narita2"].includes(origin) ? ["jr", "bus"] : [])) {
+    if (res.some(c => c.kind === kind)) continue;
+    const best = groups.find(c => c.kind === kind);
+    if (best) { if (res.length >= limit) res.pop(); res.push({ ...best, extra: true }); }
+  }
+  return res;
 }
 
 // 亀有へ帰る：1回の計算は「出発時刻のあと最初の電車」で経路ごとに1つずつしか出ないので、
