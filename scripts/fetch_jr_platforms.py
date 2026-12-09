@@ -33,6 +33,23 @@ def heading(page):
     return strip(m.group(1)) if m else ""
 
 
+# 取り込み方の版。上げると、週1チェック（check_updates.py）が「取り込み直しが要る」と言う
+PARSER = 2
+
+
+def platform_at(page, station):
+    """列車のページから、その駅の番線。成田線から直通する列車のページは、成田線の列（834M など）と常磐線の列（754H など）が
+    1つの行に並んでいて、最初の番線の欄（成田線の列）は空になる。空でない番線の欄を使う（2026-12-09、PARSER 2）。"""
+    for row in re.findall(r'<tr class="time">(.*?)</tr>', page, re.S):
+        th = re.search(r'<th class="time">(.*?)</th>', row, re.S)
+        if not th or strip(th.group(1)) != station:
+            continue
+        pls = [strip(x).translate(str.maketrans("０１２３４５６７８９", "0123456789")) for x in re.findall(r'<td class="platform">(.*?)</td>', row, re.S)]
+        pls = [x for x in pls if x]
+        return pls[0] if pls else None
+    return None
+
+
 def train_no(page):
     m = re.search(r'<th>列車番号</th>\s*<td[^>]*>(.*?)</td>', page, re.S)
     return strip(m.group(1)) if m else ""
@@ -56,6 +73,7 @@ def main(argv):
                 info = parse_train_page(tp, turl)
                 time.sleep(1)
                 stop = next((s for s in info["stops"] if s["station"] == station), None)
+                pl = platform_at(tp, station)
                 trains.append({
                     "time": f"{h}:{m:02d}",
                     "type": train.replace("無印", "").replace(",", ""),
@@ -63,7 +81,7 @@ def main(argv):
                     "misc": misc,
                     "no": train_no(tp),
                     "days": info["days"],
-                    "platform": stop["platform"] if stop else None,
+                    "platform": pl,
                     "dep": stop["dep"] if stop else None,
                     "url": turl,
                 })
@@ -73,6 +91,7 @@ def main(argv):
                     "title": title + ("（平日）" if kind == "weekday" else "（土休日）"),
                     "heading": head,
                     "station": station,
+                    "parser": PARSER,
                     "sources": [{"name": "JR東日本 時刻表 " + head + "（各列車の停車駅一覧ページの番線）", "url": url, "version": ver}],
                     "imported": datetime.date.today().isoformat(),
                     "note": "time は駅時刻表の発車時刻、platform はその列車のページに書いてある番線。engine.js が縦の時刻表の同じ駅の時刻と結ぶ。",

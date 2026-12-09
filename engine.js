@@ -88,17 +88,108 @@ function ekRide(ek, arrMap, filter = () => true) {
     .filter(x => (arrMap ? x.arr !== undefined : true) && filter(x))
     .sort((a, b) => a.dep - b.dep);
 }
-// JR の表から「駅A発→駅B」の一覧（両方の時刻がある列車だけ）
-function jrLegs(table, a, b, extra = []) {
+// ---- 番線（夏目さん 2026-12-09：「何番線の何行きに乗ればいいか」を出す）----
+// 1) その列車の番線が時刻表にあればそれ。JRの縦の時刻表の「上野番線」「東京番線」の行と、同じ列車を別の表から写したもの
+//    （attachPlatforms：上野東京ライン←東海道線の表、常磐線快速 下り←品川始発の各列車のページ）
+// 2) 無ければ、駅と線・向き（JRの表の番号。例 630d＝山手線 外回り）ごとに決まっている番線（data/platforms.json）
+// 値には「6」「6)\n2月28日はこの時刻に変更」「・」「↓」などがあるので、頭の数字だけ取る（数字が無ければ「分からない」）
+const platNorm = v => { const m = /^\s*(\d+)/.exec(String(v ?? "")); return m ? m[1] : null; };
+export function tableCode(table) {
+  const name = ((((table && table.meta && table.meta.sources) || [])[0]) || {}).name || "";
+  const m = /(\d{3}[ud])\d\s*$/.exec(name);
+  return m ? m[1] : null;
+}
+function platAt(table, t, station) {
+  const p = t && t.platform ? platNorm(t.platform[station + "番線"]) : null;
+  if (p) return { pl: p, plNote: null };
+  const f = table && table.platFixed && table.platFixed[station];
+  if (!f) return { pl: null, plNote: null };
+  return typeof f === "object" ? { pl: String(f.pl), plNote: f.note || null } : { pl: String(f), plNote: null };
+}
+// 常磐線の列車の始発駅（夏目さん 2026-12-09：取手始発・成田始発の電車は空いてる）
+// 縦の時刻表の「始発」の行（表の外から来る列車だけ書いてある）を fetch_jr.py が origin に入れる。
+// まだ origin が無いデータでは、常磐線の表（642u/642d）だけ次のとおり読む（JR東日本 642u1 の「始発」の行で 2026-12-09 に確かめた）：
+//   取手が「・」（取手を通らない）＝成田線から来る成田始発。列車番号の末尾が M（中距離電車）＝取手より先（土浦・勝田・水戸・高萩）から来る。
+//   それ以外（快速）＝表の中で最初に時刻のある駅（取手・松戸など）。
+export function trainOrigin(table, t) {
+  if (t.origin) return t.origin;
+  const code = tableCode(table);
+  if (code !== "642u" && code !== "642d") return null;
+  if (t.times["取手"] === "・") return "成田";
+  if (/M$/.test(t.no || "")) return null;
+  // 「1718\n1月31日はこの時刻に変更」のような注記つきの時刻も、時刻として数える
+  return ((table && table.stations) || []).find(s => isTime(t.times[s]) || /^\d{3,4}\s/.test(t.times[s] || "")) || null;
+}
+// JR の表から「駅A発→駅B」の一覧（両方の時刻がある列車だけ）。keep で列車をしぼれる。pl＝駅Aの番線、origin＝始発駅
+function jrLegs(table, a, b, extra = [], keep = null) {
   return ((table && table.trains) || [])
-    .filter(t => runsNormally(t.days) && isTime(t.times[a]) && (isTime(t.times[b]) || isTime(t.times[b + "着"])))
+    .filter(t => runsNormally(t.days) && isTime(t.times[a]) && (isTime(t.times[b]) || isTime(t.times[b + "着"])) && (!keep || keep(t)))
     .map(t => {
-      const o = { dep: toMin(t.times[a]), arr: toMin(t.times[b] || t.times[b + "着"]), type: t.type, dest: t.dest, no: t.no };
+      const o = { dep: toMin(t.times[a]), arr: toMin(t.times[b] || t.times[b + "着"]), type: t.type, dest: t.dest, no: t.no, origin: trainOrigin(table, t), ...platAt(table, t, a) };
       for (const e of extra) o[e] = isTime(t.times[e]) ? toMin(t.times[e]) : null;
       return o;
     })
     .sort((x, y) => x.dep - y.dep);
 }
+// 番線の決まり（data/platforms.json の fixed）を各表に付け、同じ列車の番線を別の表から写す。読み込んだあと1回だけ呼ぶ
+export function attachPlatforms(data) {
+  if (!data || data.__platforms) return data;
+  const fixed = (data.platforms && data.platforms.fixed) || {};
+  for (const v of Object.values(data)) {
+    if (!v || typeof v !== "object" || !Array.isArray(v.trains) || !v.meta) continue;
+    const code = tableCode(v);
+    if (code && fixed[code]) v.platFixed = fixed[code];
+  }
+  // 上野東京ラインの表には番線の行が無いので、同じ列車番号の東海道線の表の「東京番線」「上野番線」を写す
+  const copyByNo = (to, from) => {
+    if (!to || !from) return;
+    const by = new Map((from.trains || []).map(t => [t.no, t]));
+    for (const t of to.trains || []) { const f = by.get(t.no); if (f && f.platform) t.platform = { ...f.platform, ...(t.platform || {}) }; }
+  };
+  copyByNo(data.utlNorth, data.tokaidoUp);
+  copyByNo(data.utlSouth, data.tokaidoDown);
+  // 品川始発の常磐線（各列車のページに品川・東京・上野・北千住・松戸の番線がある）→ 常磐線快速 下りの表へ（品川の発時刻で結ぶ）
+  if (data.shinagawa && data.jrRapidDown) {
+    const by = new Map((data.shinagawa.trains || []).map(t => [t.shinagawaDep, t]));
+    for (const t of data.jrRapidDown.trains || []) {
+      const s = isTime(t.times["品川"]) ? by.get(t.times["品川"]) : null;
+      if (!s) continue;
+      const pl = {};
+      for (const st of s.stops || []) if (st.platform) pl[st.station + "番線"] = st.platform;
+      t.platform = { ...pl, ...(t.platform || {}) };
+    }
+  }
+  // 列車ごとの番線（fetch_jr_platforms.py：北千住の常磐線快速 上りは2番線と3番線が列車で違う）→ 縦の時刻表の同じ駅の発時刻で結ぶ
+  const byTime = (table, pf) => {
+    const st = pf && pf.meta && pf.meta.station;
+    if (!table || !st) return;
+    const m = new Map((pf.trains || []).filter(t => t.platform).map(t => [t.time, t.platform]));
+    for (const t of table.trains || []) {
+      const p = isTime(t.times[st]) ? m.get(t.times[st]) : null;
+      if (p) t.platform = { ...(t.platform || {}), [st + "番線"]: p };
+    }
+  };
+  byTime(data.jrRapidUp, data.platKitasenjuUp);
+  data.__platforms = true;
+  return data;
+}
+
+// ---- 上野東京ライン（夏目さん 2026-12-09：宇都宮線・高崎線も候補に入れる）----
+// 上野東京ラインの表には、常磐線の直通列車も入っている（日暮里に時刻がある）。上野で常磐線と乗り換える道では、それを除く。
+const UTSUNOMIYA_LINE = ["宇都宮", "小金井", "古河", "久喜", "小山", "黒磯", "那須塩原", "自治医大", "石橋", "雀宮", "栗橋", "蓮田", "白岡", "東鷲宮", "野木", "間々田", "宝積寺", "氏家", "矢板", "西那須野", "東大宮", "土呂", "新白岡"];
+const TAKASAKI_LINE = ["高崎", "籠原", "前橋", "新前橋", "深谷", "熊谷", "本庄", "鴻巣", "北本", "桶川", "上尾", "宮原", "北上尾", "行田", "吹上", "北鴻巣", "岡部", "神保原", "新町", "倉賀野", "伊勢崎"];
+export function utlLineName(dest) {
+  if (UTSUNOMIYA_LINE.includes(dest)) return "宇都宮線";
+  if (TAKASAKI_LINE.includes(dest)) return "高崎線";
+  return "上野東京ライン";
+}
+const notJoban = t => !isTime(t.times["日暮里"]);   // 常磐線の直通列車（日暮里に止まる）を除く
+// 北行（新橋・東京・品川→上野）：宇都宮線・高崎線の電車（上野止まりも）。線の名前は行き先から
+const utlNorthLegs = (data, a) => jrLegs(data.utlNorth, a, "上野", [], notJoban).filter(notLtdExp)
+  .map(x => ({ ...x, lineName: utlLineName(x.dest) === "上野東京ライン" ? "上野東京ライン" : utlLineName(x.dest) + "（上野東京ライン）" }));
+// 南行（上野→新橋）：宇都宮線・高崎線から来て東海道線へ行く電車
+const utlSouthLegs = data => jrLegs(data.utlSouth, "上野", "新橋", [], notJoban).filter(notLtdExp)
+  .map(x => ({ ...x, lineName: "上野東京ライン" + (["東京", "新橋", "品川"].includes(x.dest) ? "" : "（東海道線直通）") }));
 // 同じホームから出る2つの線（例：山手線と京浜東北線）を1つの一覧にまとめる（先に来たほうに乗る。lineName に線の名前）
 const eitherLine = (...lists) => lists.flatMap(([name, l]) => l.map(x => ({ ...x, lineName: name }))).sort((a, b) => a.dep - b.dep || a.arr - b.arr);
 const notLtdExp = x => !/特急|ライナー|踊り子|湘南|サフィール|寝台/.test(x.type) || x.type === "特別快速";
@@ -120,6 +211,7 @@ export function chain(start, specs, force = null) {
       continue;
     }
     let x = s.x;
+    if (x && force && force.i === i && s.list) x = null;   // 決め打ちの電車に間に合わへんかったときは、一覧から次を探す
     if (!x) {
       let th = i === 0 ? t : t + (s.tmin ?? 0);
       if (force && force.i === i) th = Math.max(th, force.after + 1);
@@ -127,7 +219,8 @@ export function chain(start, specs, force = null) {
       if (!x) return null;
     }
     if (x.arr === undefined || x.arr === null) return null;
-    legs.push({ line: typeof s.line === "function" ? s.line(x) : s.line, from: s.from, to: s.to, dep: x.dep, arr: x.arr, tmin: i === 0 ? 0 : (s.tmin ?? 0), x, noMiss: !!s.noMiss });
+    // pl＝乗る駅の番線、dest＝行き先（画面に「N番線 ○○行き」を出す。夏目さん 2026-12-09）
+    legs.push({ line: typeof s.line === "function" ? s.line(x) : s.line, from: s.from, to: s.to, dep: x.dep, arr: x.arr, tmin: i === 0 ? 0 : (s.tmin ?? 0), x, noMiss: !!s.noMiss, pl: x.pl || null, plNote: x.plNote || null, dest: x.dest || null });
     t = x.arr;
   }
   return legs;
@@ -146,7 +239,7 @@ export function finish(start, specs, info = {}) {
       const alt = chain(start, specs, { i, after: l.dep });
       // line: 次の電車が「2つの線をまとめた一覧」（山手線か京浜東北線）のものなら、その線の名前（別の線なら画面に添える）
       const ax = (alt && alt[i].x) || {};
-      l.ifMissed = alt ? { dep: alt[i].dep, arr: alt[alt.length - 1].arr, to: alt[alt.length - 1].to, line: ax.lineName || null, dest: ax.dest || null, route: ax.route || null } : null;
+      l.ifMissed = alt ? { dep: alt[i].dep, arr: alt[alt.length - 1].arr, to: alt[alt.length - 1].to, line: ax.lineName || null, dest: ax.dest || null, route: ax.route || null, pl: ax.pl || null } : null;
     }
   }
   return { ...info, legs, dep: legs[0].dep, arr: legs[legs.length - 1].arr };
@@ -250,6 +343,21 @@ function pickTop(out, limit, keyFn = c => c.dep + "@" + c.arr) {
   return res;
 }
 
+// 亀有発の常磐線各駅停車 上り（JR直通の電車は北千住・西日暮里・国会議事堂前の時刻を持つ）。pl＝亀有の番線、dest＝行き先
+function kameariUp(data) {
+  const table = data.jrUp;
+  return ((table && table.trains) || [])
+    .filter(t => runsNormally(t.days) && isTime(t.times["亀有"]))
+    .map(t => ({
+      ka: toMin(t.times["亀有"]), ayase: isTime(t.times["綾瀬"]) ? Math.min(toMin(t.times["綾瀬着"] || t.times["綾瀬"]), toMin(t.times["亀有"]) + 4) : null,
+      kitasenju: isTime(t.times["北千住"]) ? toMin(t.times["北千住"]) : null,
+      nishinippori: isTime(t.times["西日暮里"]) ? toMin(t.times["西日暮里"]) : null,
+      kokkai: isTime(t.times["国会議事堂前"]) ? toMin(t.times["国会議事堂前"]) : null,
+      dest: stationName(t.dest), ...platAt(table, t, "亀有"),
+    }))
+    .sort((a, b) => a.ka - b.ka);
+}
+
 // opts: { bus: 都営浅草線→青砥経由→バスを含めるか, metro: 東京メトロ（銀座線・浅草線・日比谷線）経由を含めるか, noJr / noNishi: 子豚ダッシュ用（JRだけの道／西日暮里の道を出さない） }。どちらも初期値は含めない（夏目さん）
 export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
   const tr = data.transfers;
@@ -263,20 +371,13 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
     .sort((a, b) => a.dep - b.dep);
   const ksUpMap = byTrainNo(data.kitasenjuUp);
   const ayaseMin = transferMin(tr, "ayase-jr-to-start");
-  const jr = ((data.jrUp && data.jrUp.trains) || [])
-    .filter(t => runsNormally(t.days) && isTime(t.times["亀有"]))
-    .map(t => ({
-      ka: toMin(t.times["亀有"]), ayase: isTime(t.times["綾瀬"]) ? Math.min(toMin(t.times["綾瀬着"] || t.times["綾瀬"]), toMin(t.times["亀有"]) + 4) : null,
-      kitasenju: isTime(t.times["北千住"]) ? toMin(t.times["北千住"]) : null,
-      nishinippori: isTime(t.times["西日暮里"]) ? toMin(t.times["西日暮里"]) : null,
-      kokkai: isTime(t.times["国会議事堂前"]) ? toMin(t.times["国会議事堂前"]) : null,
-      dest: t.dest,
-    }))
-    .filter(t => t.ka >= depMin).sort((a, b) => a.ka - b.ka).slice(0, Math.max(4, limit + 2));
+  const jr = kameariUp(data).filter(t => t.ka >= depMin).slice(0, Math.max(4, limit + 2));
+  const ayasePl = (data.platforms && data.platforms.ayase) || {};   // 綾瀬の始発の番線（綾瀬始発＝2番線。北綾瀬始発は未確認）
 
   const rapidDirect = jrLegs(data.jrRapidUp, "北千住", "新橋");
   const rapidNippori = jrLegs(data.jrRapidUp, "北千住", "日暮里", ["上野"]);
   const rapidUeno = jrLegs(data.jrRapidUp, "北千住", "上野");
+  const utlSouth = utlSouthLegs(data);   // 上野→新橋の上野東京ライン（宇都宮線・高崎線から来る電車。上野東京ライン 南行の表があるときだけ）
   const yam = st => jrLegs(data.yamanote, st, "新橋"), kei = st => jrLegs(data.keihin, st, "新橋");
   const hibiya = ekRide(data.hibiyaKitasenju, null);
   const hibGinza = byTrainNo(data.hibiyaGinza), hibHigashi = byTrainNo(data.hibiyaHigashiginza);
@@ -289,15 +390,15 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
   for (const t of jr) {
     // 亀有→北千住（直通ならそのまま。綾瀬止まりなら綾瀬で始発に乗り換え）
     let legs0, estimated = false, nishi = t.nishinippori, kokkai = t.kokkai, ksArr = t.kitasenju;
-    if (ksArr !== null) legs0 = [{ x: { dep: t.ka, arr: t.kitasenju }, line: "常磐線各駅停車（千代田線直通）", from: "亀有", to: "北千住" }];
+    if (ksArr !== null) legs0 = [{ x: { dep: t.ka, arr: t.kitasenju, pl: t.pl, plNote: t.plNote, dest: t.dest }, line: "常磐線各駅停車（千代田線直通）", from: "亀有", to: "北千住" }];
     else if (t.ayase !== null) {
-      const sl = starts.filter(s => s.dest !== "北千住" && s.dest !== "町屋").map(s => ({ dep: s.dep, arr: ksUpMap.get(s.trainNo) ?? (s.dep + 4), origin: s.origin, dest: s.dest }));
-      legs0 = [{ x: { dep: t.ka, arr: t.ayase }, line: "常磐線各駅停車", from: "亀有", to: "綾瀬" }, { list: sl, tmin: ayaseMin, noMiss: true, line: x => "千代田線（" + x.origin + "・" + x.dest + "行き）", from: "綾瀬", to: "北千住" }];
+      const sl = starts.filter(s => s.dest !== "北千住" && s.dest !== "町屋").map(s => ({ dep: s.dep, arr: ksUpMap.get(s.trainNo) ?? (s.dep + 4), origin: s.origin, dest: s.dest, pl: ayasePl[s.origin] || null }));
+      legs0 = [{ x: { dep: t.ka, arr: t.ayase, pl: t.pl, plNote: t.plNote, dest: t.dest }, line: "常磐線各駅停車", from: "亀有", to: "綾瀬" }, { list: sl, tmin: ayaseMin, noMiss: true, line: x => "千代田線（" + x.origin + "・" + x.dest + "行き）", from: "綾瀬", to: "北千住" }];
       const s = after(sl, t.ayase + ayaseMin);
       if (!s) continue;
       ksArr = s.arr; nishi = s.dep + 10; kokkai = s.dep + 27; estimated = true;
     } else continue;
-    const stopAt = (st, arr) => legs0.length === 1 ? [{ ...legs0[0], x: { dep: t.ka, arr }, to: st }] : [legs0[0], { ...legs0[1], list: legs0[1].list.map(x => ({ ...x, arr: x.dep + (st === "西日暮里" ? 10 : 27) })), to: st }];
+    const stopAt = (st, arr) => legs0.length === 1 ? [{ ...legs0[0], x: { ...legs0[0].x, arr }, to: st }] : [legs0[0], { ...legs0[1], list: legs0[1].list.map(x => ({ ...x, arr: x.dep + (st === "西日暮里" ? 10 : 27) })), to: st }];
     // (a) 北千住 → 上野東京ライン直通で新橋
     if (!opts.noJr) add("北千住で常磐線快速（上野東京ライン直通）", [...legs0, { list: rapidDirect, tmin: T("kitasenju-chiyoda-to-jr"), line: x => "常磐線 " + x.type + "（上野東京ライン直通・" + x.dest + "行き）", from: "北千住", to: "新橋" }], { estimated });
     // (b) 北千住 → 快速 → 日暮里／上野 → 山手線外回り・京浜東北線南行
@@ -307,6 +408,9 @@ export function shimbashiCandidates(data, depMin, limit = 3, opts = {}) {
       const tid = st === "日暮里" ? "nippori-jr-to-yamanote" : "ueno-jr-to-yamanote";
       add(`北千住で快速 → ${st}で山手線か京浜東北線`, [...legs0, { list, tmin: T("kitasenju-chiyoda-to-jr"), line: x => "常磐線 " + x.type, from: "北千住", to: st }, { list: either(st), tmin: T(tid), line: x => x.lineName, from: st, to: "新橋" }], { estimated });
     }
+    // (b2) 北千住 → 快速 → 上野 → 上野東京ライン（宇都宮線・高崎線から来て東海道線へ行く電車）で新橋（夏目さん 2026-12-09）
+    //      山手線・京浜東北線とはホームが違うので、「先に来たほう」にはまとめず、別の道として比べる
+    if (!opts.noJr && utlSouth.length) add("北千住で快速 → 上野で上野東京ライン（宇都宮線・高崎線から来る電車）", [...legs0, { list: rapidUeno, tmin: T("kitasenju-chiyoda-to-jr"), line: x => "常磐線 " + x.type, from: "北千住", to: "上野" }, { list: utlSouth, tmin: T("ueno-joban-to-utl"), line: x => x.lineName + (x.type && x.type !== "普通" ? " " + x.type : ""), from: "上野", to: "新橋" }], { estimated });
     // (c) 西日暮里 → 山手線外回り・京浜東北線南行（同じホーム。先に来たほう）
     if (nishi !== null && !opts.noNishi) add("西日暮里で山手線か京浜東北線", [...stopAt("西日暮里", nishi), { list: either("西日暮里"), tmin: T("nishinippori-chiyoda-to-jr"), line: x => x.lineName, from: "西日暮里", to: "新橋" }], { estimated });
     // (d) 北千住 → 日比谷線 → 銀座（銀座線）／東銀座（浅草線）【東京メトロ経由】
@@ -433,14 +537,14 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
   const chiyodaNishinippori = jrLegs(data.jrDown, "西日暮里", "亀有");
   const localMatsudo = jrLegs(data.jrUp, "松戸", "亀有");
   const TID = { "品川": "shinagawa-tokaido-to-joban", "新橋": "shimbashi-jr-to-joban", "東京": "tokyo-jr-to-joban", "上野": "ueno-jr-to-joban", "日暮里": "nippori-jr-to-joban" };
-  function viaJr(st, specs0, headName, kind = "jr", extra = {}) {
+  function viaJr(st, specs0, headName, kind = "jr", extra = {}, tidId = null) {
     const first = specs0.length === 0;
     if (st === "西日暮里") {
       add((headName ? headName + " → " : "") + "西日暮里で千代田線", kind, [...specs0, { list: chiyodaNishinippori, tmin: T("nishinippori-jr-to-chiyoda"), line: x => "千代田線（" + x.dest + "行き）", from: "西日暮里", to: "亀有" }], extra);
       return;
     }
     const head = headName ? headName + ` → ${st}で常磐線` : "常磐線（上野東京ライン直通）";
-    const tid = first ? 0 : T(TID[st]);
+    const tid = first ? 0 : T(tidId || TID[st]);
     const rapid = { list: rapidFrom[st] || [], tmin: tid, line: x => "常磐線 " + x.type + "（" + x.dest + "行き）", from: st, to: "北千住" };
     add(head + " → 北千住で千代田線", kind, [...specs0, rapid, { list: chiyodaKitasenju, tmin: T("kitasenju-jr-to-chiyoda"), line: x => "千代田線（" + x.dest + "行き）", from: "北千住", to: "亀有" }], extra);
     const rapidM = { ...rapid, list: rapid.list.filter(x => x.松戸 !== null).map(x => ({ ...x, arr: x.松戸 })), to: "松戸" };
@@ -470,6 +574,8 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
       const list = eitherLine(["山手線 内回り", jrLegs(data.yamanoteInner, "新橋", st)], ["京浜東北線 北行", jrLegs(data.keihinNorth, "新橋", st)]);
       viaJr(st, [{ list, line: x => x.lineName + "（新橋から）", from: "新橋", to: st }], "山手線か京浜東北線");
     }
+    // 上野東京ライン（宇都宮線・高崎線）→ 上野で常磐線（夏目さん 2026-12-09。山手線・京浜東北線とはホームが違うので別の道）
+    if (!opts.noJr) viaJr("上野", [{ list: utlNorthLegs(data, "新橋"), line: x => x.lineName + (x.type && x.type !== "普通" ? " " + x.type : ""), from: "新橋", to: "上野" }], "宇都宮線・高崎線（上野東京ライン）", "jr", {}, "ueno-utl-to-joban");
     // 銀座線→銀座→日比谷線／浅草線→東銀座→日比谷線 → 北千住（南千住発+2分の目安）→ 千代田線【東京メトロ経由】
     if (opts.metro) {
       const minamiMap = byTrainNo(data.hibiyaMinamisenjuUp);
@@ -531,6 +637,8 @@ function kameariOnce(data, origin, depMin, limit = 3, opts = {}) {
     if (!cheap) viaJr("西日暮里", hop("西日暮里"), "山手線か京浜東北線");
     // 常磐線快速（上野始発）への乗り換えは上野で（日暮里は出さない。上野のほうが近く、上野始発なら座れることもある。夏目さん 2026-11-05）
     viaJr("上野", hop("上野"), "山手線か京浜東北線");
+    // 上野東京ライン（宇都宮線・高崎線）→ 上野で常磐線（夏目さん 2026-12-09。JRだけなので最速・最安の両方）
+    viaJr("上野", [{ list: utlNorthLegs(data, st0), line: x => x.lineName + (x.type && x.type !== "普通" ? " " + x.type : ""), from: st0, to: "上野" }], "宇都宮線・高崎線（上野東京ライン）", "jr", {}, "ueno-utl-to-joban");
     if (cheap && st0 === "東京") addTokyoSeated();
     if (!cheap && st0 === "品川" && data.keikyuShinagawaUp) {
       const list = toAoto(data.keikyuShinagawaUp).filter(x => ["青砥", "京成高砂", "印旛日本医大", "成田空港", "印西牧の原", "芝山千代田", "京成佐倉", "京成成田"].includes(x.dest));
@@ -603,6 +711,66 @@ export function kobutaCandidates(data, dir, depMin, limit = 6, opts = {}) {
     if (isFinite(bestJr)) res = res.filter(c => c.group !== "nishi" || c.arr <= bestJr - KOBUTA_PAY_MIN).map(c => c.group === "nishi" ? { ...c, faster: bestJr - c.arr } : c);
   }
   return pickTop(res, limit);
+}
+
+// =====================================================================
+// 黄金パターン・スーパープラチナパターン（子豚ダッシュ。夏目さん 2026-12-09）
+//   黄金：北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分のもの
+//     行き＝亀有→北千住は千代田線直通の各駅停車（綾瀬で乗り換えへん）、北千住→新橋は常磐線の上野東京ライン直通
+//     帰り＝新橋→北千住は常磐線の上野東京ライン直通、北千住→亀有は千代田線（亀有に止まる我孫子・取手・柏・松戸行き）
+//   スーパープラチナ：黄金のうち、空いてる電車に乗れるもの
+//     行き＝北千住から乗る常磐線が取手始発か成田始発、帰り＝新橋から乗る常磐線が成田行き（成田線に入る）か取手行き
+//   （スーパープラチナは黄金の条件も満たすもの、と読んだ。2026-12-09）
+// =====================================================================
+export const GOLD_GAP = [2, 5];
+const EMPTY_ORIGIN = ["取手", "成田"], EMPTY_DEST = ["成田", "取手"];
+// 1つの候補が黄金か、スーパープラチナか（どちらでもなければ null）
+export function kobutaMedal(c, dir) {
+  const L = ((c && c.legs) || []).filter(l => !l.walk);
+  if (L.length !== 2) return null;
+  const [a, b] = L;
+  const ends = dir === "iki" ? ["亀有", "北千住", "新橋"] : ["新橋", "北千住", "亀有"];
+  if (a.from !== ends[0] || a.to !== ends[1] || b.from !== ends[1] || b.to !== ends[2]) return null;
+  const gap = b.dep - a.arr;
+  if (gap < GOLD_GAP[0] || gap > GOLD_GAP[1]) return null;
+  const joban = dir === "iki" ? b.x : a.x;   // 常磐線（上野東京ライン直通）の電車
+  const empty = dir === "iki" ? EMPTY_ORIGIN.includes(joban && joban.origin) : EMPTY_DEST.includes(joban && joban.dest);
+  return empty ? "platinum" : "gold";
+}
+// fromMin 以降に出る黄金・スーパープラチナの道を、出る順に（各候補に medal）。行きは亀有発、帰りは新橋発
+export function kobutaGolden(data, dir, fromMin, limit = 40) {
+  const tr = data.transfers;
+  const out = [];
+  if (dir === "iki") {
+    const direct = jrLegs(data.jrRapidUp, "北千住", "新橋");
+    const line2 = x => "常磐線 " + x.type + "（上野東京ライン直通・" + x.dest + "行き）";
+    for (const t of kameariUp(data)) {
+      if (t.ka < fromMin || t.kitasenju === null) continue;
+      const leg1 = { x: { dep: t.ka, arr: t.kitasenju, pl: t.pl, plNote: t.plNote, dest: t.dest }, line: "常磐線各駅停車（千代田線直通）", from: "亀有", to: "北千住" };
+      const ok = direct.filter(y => y.dep - t.kitasenju >= GOLD_GAP[0] && y.dep - t.kitasenju <= GOLD_GAP[1]);
+      // 2〜5分のうち、いちばん早い電車（黄金）と、空いてる電車（スーパープラチナ。あれば）
+      const picks = [ok[0], ok.find(y => EMPTY_ORIGIN.includes(y.origin))].filter((y, i, a) => y && a.indexOf(y) === i);
+      for (const y of picks) {
+        const c = finish(t.ka, [leg1, { x: y, list: direct, tmin: transferMin(tr, "kitasenju-chiyoda-to-jr"), line: line2, from: "北千住", to: "新橋" }], { via: "北千住で常磐線快速（上野東京ライン直通）", kind: "jr", group: "jr" });
+        if (c && (c.medal = kobutaMedal(c, "iki"))) out.push(c);
+      }
+      if (out.length >= limit) break;
+    }
+  } else {
+    const rapid = jrLegs(data.jrRapidDown, "新橋", "北千住").filter(notLtdExp);
+    const chiyoda = jrLegs(data.jrDown, "北千住", "亀有");
+    for (const y of rapid) {
+      if (y.dep < fromMin) continue;
+      const z = chiyoda.find(z => z.dep - y.arr >= GOLD_GAP[0] && z.dep - y.arr <= GOLD_GAP[1]);
+      if (!z) continue;
+      const c = finish(y.dep, [{ x: y, line: x => "常磐線 " + x.type + "（" + x.dest + "行き）", from: "新橋", to: "北千住" },
+        { x: z, list: chiyoda, tmin: transferMin(tr, "kitasenju-jr-to-chiyoda"), line: x => "千代田線（" + x.dest + "行き）", from: "北千住", to: "亀有" }],
+        { via: "常磐線（上野東京ライン直通） → 北千住で千代田線", kind: "jr", group: "jr" });
+      if (c && (c.medal = kobutaMedal(c, "back"))) out.push(c);
+      if (out.length >= limit) break;
+    }
+  }
+  return out.sort((a, b) => a.dep - b.dep || a.arr - b.arr);
 }
 
 // 亀有へ帰る：1回の計算は「出発時刻のあと最初の電車」で経路ごとに1つずつしか出ないので、

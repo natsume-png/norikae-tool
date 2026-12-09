@@ -1,5 +1,5 @@
 // 亀有の達人 ― 画面側（データの読み込み、入力、表示）。計算は engine.js に任せる。
-import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount } from "./engine.js";
+import { toMin, fmt, toInput, dayKind, DEST, ikiCandidates, kaeriCandidates, shimbashiCandidates, aotoCandidates, kameariCandidates, kobutaCandidates, rideCount, attachPlatforms, kobutaMedal, kobutaGolden } from "./engine.js";
 
 const $ = id => document.getElementById(id);
 const store = {
@@ -59,23 +59,29 @@ const OPTIONAL = k => ({
   airport2SAUp: `./data/ekitan-keisei-sa-airport2-up-${k}.json`,
   keikyuKawasakiUp: `./data/ekitan-keikyu-kawasaki-up-${k}.json`,
   keikyuShinagawaUp: `./data/ekitan-keikyu-shinagawa-up-${k}.json`,   // 品川（京急）→青砥（帰り 品川から最速）
+  utlSouth: `./data/jr-utl-south-${k}.json`,         // 上野東京ライン 南行（上野→新橋。子豚ダッシュ行きの宇都宮線・高崎線。2026-12-09）
+  tokaidoDown: `./data/jr-tokaido-down-${k}.json`,   // 東海道線 下り（上野東京ライン 南行の上野・東京の番線を写す元）
+  platKitasenjuUp: `./data/jr-platforms-kitasenju-joban-up-${k}.json`,   // 北千住の常磐線快速 上りの各列車の番線（2番線か3番線）
 });
-const D = { wd: {}, hd: {}, holidays: null, transfers: null, bus: null, busKeisei: null, missing: { wd: [], hd: [] } };
+const D = { wd: {}, hd: {}, holidays: null, transfers: null, bus: null, busKeisei: null, platforms: null, missing: { wd: [], hd: [] } };
+// 無くても困らん JR の表（足したばかりで、まだ取り込めてへんことがある）。「地下鉄の時刻表が足りへん」の注意には数えへん
+const QUIET = ["utlSouth", "tokaidoDown", "platKitasenjuUp"];
 async function fetchJson(url, optional = false) {
   const r = await fetch(url, { cache: "no-cache" }).catch(() => null);
   if (!r || !r.ok) { if (optional) return null; throw new Error(url + " が読めへん"); }
   return r.json();
 }
 async function loadData() {
-  [D.holidays, D.transfers, D.bus, D.busKeisei] = await Promise.all([fetchJson("./data/holidays.json"), fetchJson("./data/transfers.json"), fetchJson("./data/bus-shuttle-seven.json"), fetchJson("./data/bus-keiseibus-kameari.json")]);
+  [D.holidays, D.transfers, D.bus, D.busKeisei, D.platforms] = await Promise.all([fetchJson("./data/holidays.json"), fetchJson("./data/transfers.json"), fetchJson("./data/bus-shuttle-seven.json"), fetchJson("./data/bus-keiseibus-kameari.json"), fetchJson("./data/platforms.json", true)]);
   for (const [kind, k] of Object.entries(KINDS)) {
     const req = Object.entries(FILES(k)).map(async ([key, url]) => [key, await fetchJson(url)]);
     const opt = Object.entries(OPTIONAL(k)).map(async ([key, url]) => [key, await fetchJson(url, true)]);
     for (const [key, v] of await Promise.all([...req, ...opt])) {
       D[kind][key] = v;
-      if (v === null) D.missing[kind].push(key);
+      if (v === null && !QUIET.includes(key)) D.missing[kind].push(key);
     }
     D[kind].transfers = D.transfers; D[kind].bus = D.bus; D[kind].busKeisei = D.busKeisei; D[kind].dayKind = k;
+    D[kind].platforms = D.platforms; attachPlatforms(D[kind]);   // 乗る番線（夏目さん 2026-12-09）
   }
 }
 
@@ -200,16 +206,33 @@ function rideHtml(c) { return `<p class="ride">${rideText(rideCount(c), c.arr - 
 //   H:MM ○○に接続                          ← 乗り換え後の乗り物
 //        （H:MM発に間に合わへんかったら次は H:MM発（○○行き）→ 駅 H:MM着）   ← 使える時間が5分以内のとき
 //   H:MM 駅 着
+// 乗る番線と行き先（夏目さん 2026-12-09：「何番線の何行きに乗ればいいか」をしっかり出す）
+// 番線は engine.js が時刻表と data/platforms.json から付ける。分からん電車は「番線未確認」。バスと歩きには出さへん
+const JR_LINE = /^(山手線|京浜東北線|常磐線|上野東京ライン|宇都宮線|高崎線|東海道線|京葉線|千代田線)/;
+function plHtml(l) {
+  if (l.walk) return "";
+  if (l.pl) return `<span class="pl">${l.pl}番線</span>`;
+  // 番線を調べたのは JR と千代田線（北千住・西日暮里・綾瀬）だけ。ほかの会社の電車とバスには何も出さへん
+  return JR_LINE.test(l.line || "") ? `<span class="pl unk">番線未確認</span>` : "";
+}
+// 行き先。山手線は回り続ける電車が多いので「方面」で出す。線の名前にもう「○○行き」があれば重ねへん
+function destText(l) {
+  const line = l.line || "";
+  if (/^山手線/.test(line)) return /外回り/.test(line) ? " 東京・品川方面" : " 上野・池袋方面";
+  if (!l.dest || line.includes(l.dest + "行き")) return "";
+  return " " + l.dest + "行き";
+}
 function legsHtml(c) {
   const L = c.legs;
   const rows = [];
-  const shortName = s => s.replace(/（新橋から）|南口\d番のりば/g, "").trim();
+  const shortName = s => s.replace(/（(新橋|東京|品川)から）|南口\d番のりば/g, "").trim();
   const shortLine = l => shortName(l.line);
-  // 「次」の行。別の線（山手線⇄京浜東北線）ならその線の名前、行き先（バスは系統）を添える
+  // 「次」の行。番線がちがえば番線、別の線（山手線⇄京浜東北線）ならその線の名前、行き先（バスは系統）を添える
   const missedRow = l => {
     const m = l.ifMissed; if (!m) return "";
     const lineDiff = m.line && m.line !== (l.x && l.x.lineName) ? m.line : "";
-    const what = [lineDiff, m.dest ? m.dest + "行き" : (m.route || "")].filter(Boolean).join(" ");
+    const plDiff = m.pl && m.pl !== l.pl ? m.pl + "番線" : "";
+    const what = [plDiff, lineDiff, m.dest ? m.dest + "行き" : (m.route || "")].filter(Boolean).join(" ");
     return `<span class="t"></span><span class="sub">（${fmt(l.dep)}発に間に合わへんかったら次は <b>${fmt(m.dep)}発</b>${what ? "（" + what + "）" : ""} → ${m.to} ${fmt(m.arr)}着）</span>`;
   };
   for (let i = 0; i < L.length; i++) {
@@ -219,9 +242,10 @@ function legsHtml(c) {
       rows.push(`<span class="t">${fmt(l.dep)}</span><span>${l.from} から歩き（${l.minutes}分の目安）</span><span class="t">${fmt(l.arr)}</span><span>${l.to} 着</span>`);
       continue;
     }
-    // 発の行：最初の乗り物は「駅 発（○○）」、乗り換え後は「○○に接続」＋「次」
-    if (i === 0) rows.push(`<span class="t">${fmt(l.dep)}</span><span>${l.from} 発（${shortLine(l)}）</span>`);
-    else rows.push(`<span class="t">${fmt(l.dep)}</span><span><b>${shortLine(l)}</b>に接続</span>` + missedRow(l));
+    // 発の行：最初の乗り物は「駅 発　N番線 ○○ △△行き」、乗り換え後は「N番線 ○○ △△行きに接続」＋「次」
+    const note = l.plNote ? `<span class="pl-note">（${l.plNote}）</span>` : "";
+    if (i === 0) rows.push(`<span class="t">${fmt(l.dep)}</span><span>${l.from} 発　${plHtml(l)} <b>${shortLine(l)}${destText(l)}</b>${note}</span>`);
+    else rows.push(`<span class="t">${fmt(l.dep)}</span><span>${plHtml(l)} <b>${shortLine(l)}${destText(l)}</b>に接続${note}</span>` + missedRow(l));
     // 着の行：次の乗り物があれば「乗り換えに使える時間N分」を同じ行に
     const walkNext = L[i + 1] && L[i + 1].walk ? L[i + 1] : null;
     const next = walkNext ? L[i + 2] : L[i + 1];
@@ -278,16 +302,77 @@ function renderShimbashi() {
     </article>`).join("");
     return;
   }
-  if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("sList").innerHTML = note + NO_OPTS; return; }
+  const top = note + medalBoxes("iki");
+  if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("sList").innerHTML = top + NO_OPTS; return; }
   const rows = kobutaCandidates(D[kind()], "iki", t, 6, OPTS);
-  if (!rows.length) { $("sList").innerHTML = note + kobutaEmpty(); return; }
-  $("sList").innerHTML = note + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
-      ${headHtml(c.dep, c.legs[0].from, c.arr, "新橋")}
+  if (!rows.length) { $("sList").innerHTML = top + kobutaEmpty(); return; }
+  $("sList").innerHTML = top + rows.map((c, i) => kobutaCard(c, i, "iki")).join("");
+}
+
+// ---- 黄金パターン・スーパープラチナパターン（子豚ダッシュ。夏目さん 2026-12-09）----
+// 黄金＝北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分。金色の枠と「★黄金」の印。
+// スーパープラチナ＝黄金のうち、空いてる電車（行き＝取手始発・成田始発、帰り＝成田行き・取手行き）に乗れるもの。プラチナ色の枠と「◆スーパープラチナ」の印。
+// 一覧の上に「次の黄金パターンまで ○分○○秒」「次のスーパープラチナパターンまで …」を、いまの時刻から秒刻みで出す（押すと乗り方が開く）。
+const MEDAL = { gold: { cls: "gold", mark: "★ 黄金", name: "黄金パターン" }, platinum: { cls: "plat", mark: "◆ スーパープラチナ", name: "スーパープラチナパターン" } };
+const medalBadge = m => m ? `<span class="medal ${MEDAL[m].cls}">${MEDAL[m].mark}</span>` : "";
+// いまの時刻（4時より前は前の日の続き＝24時、25時…として数える。時刻表と同じ数え方）と、その日の0時の時刻（ミリ秒）
+function appNow() {
+  const d = new Date();
+  let m = d.getHours() * 60 + d.getMinutes();
+  if (d.getHours() < 4) m += 1440;
+  return { min: m, ms: d.getTime(), base: d.getTime() - (m * 60 + d.getSeconds()) * 1000 - d.getMilliseconds() };
+}
+function cdText(ms) {
+  const s = Math.max(0, Math.ceil(ms / 1000));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+  return (h ? `${h}時間${String(m).padStart(2, "0")}分` : `${m}分`) + `${String(ss).padStart(2, "0")}秒`;
+}
+// 空いてる電車の説明（スーパープラチナのとき）
+function emptyWhy(c, dir) {
+  const L = c.legs.filter(l => !l.walk);
+  return dir === "iki" ? `${L[1].x.origin}始発の電車に乗れる（空いてる）` : `${L[0].dest}行きに乗れる（空いてる）`;
+}
+function medalBoxes(dir) {
+  const n = appNow();
+  const list = kobutaGolden(D[kind()], dir, n.min, 400).filter(c => n.base + c.dep * 60000 > n.ms);
+  const gold = list[0];                                   // スーパープラチナも黄金の条件を満たすので、いちばん早いもの
+  const plat = list.find(c => c.medal === "platinum");
+  const box = (c, m) => {
+    const label = "次の" + MEDAL[m].name;
+    if (!c) return `<div class="medal-box ${MEDAL[m].cls}">${medalBadge(m)} <span class="cd-line">${label}は、今日はもうあらへん</span></div>`;
+    const due = n.base + c.dep * 60000;
+    const L = c.legs.filter(l => !l.walk);
+    const gap = L[1].dep - L[0].arr;
+    const goal = dir === "iki" ? "新橋" : "亀有";
+    return `<details class="medal-box ${MEDAL[m].cls}"><summary>
+      ${medalBadge(m)} <span class="cd-line">${label}まで</span><b class="cd" data-due="${due}">${cdText(due - n.ms)}</b>
+      <span class="cd-what">${L[0].from} ${fmt(c.dep)}発 → ${goal} ${fmt(c.arr)}着・北千住で乗り換え${gap}分${c.medal === "platinum" ? "・" + emptyWhy(c, dir) : ""}（押すと乗り方）</span>
+    </summary>${rideHtml(c)}${legsHtml(c)}</details>`;
+  };
+  return `<div class="medals">${box(gold, "gold")}${box(plat, "platinum")}</div>`;
+}
+// 子豚ダッシュの候補のカード。黄金・スーパープラチナなら枠の色を変えて印を付ける
+function kobutaCard(c, i, dir) {
+  const m = kobutaMedal(c, dir);
+  return `<article class="card${i === 0 ? " first" : ""}${m ? " " + MEDAL[m].cls : ""}">
+      ${m ? `<p class="medal-line">${medalBadge(m)}${m === "platinum" ? `<span class="why">${emptyWhy(c, dir)}</span>` : ""}</p>` : ""}
+      ${headHtml(c.dep, c.legs[0].from, c.arr, dir === "iki" ? "新橋" : "亀有")}
       ${rideHtml(c)}
       <p class="note" style="margin:0"><b>${c.via}</b><br>${fareNote(c)}</p>
       ${legsHtml(c)}
-    </article>`).join("");
+    </article>`;
 }
+// 秒刻みの残り時間。0秒になったら、次の黄金・スーパープラチナを出し直す
+setInterval(() => {
+  const now = Date.now();
+  let passed = false;
+  document.querySelectorAll("[data-due]").forEach(el => {
+    const left = Number(el.dataset.due) - now;
+    if (left <= 0) passed = true;
+    el.textContent = cdText(left);
+  });
+  if (passed && D.wd.jrUp) { renderShimbashi(); renderHomeShimbashi(); }
+}, 1000);
 
 // ---- 青砥経由 ----
 function renderAoto() {
@@ -326,15 +411,11 @@ function renderHome() {
 function renderHomeShimbashi() {
   const t = toMin($("hsTime").value || "00:00");
   const note = missingNote();
-  if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("hsList").innerHTML = note + NO_OPTS; return; }
+  const top = note + medalBoxes("back");
+  if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("hsList").innerHTML = top + NO_OPTS; return; }
   const rows = kobutaCandidates(D[kind()], "back", t, 6, OPTS);
-  if (!rows.length) { $("hsList").innerHTML = note + kobutaEmpty(); return; }
-  $("hsList").innerHTML = note + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
-      ${headHtml(c.dep, "新橋", c.arr, "亀有")}
-      ${rideHtml(c)}
-      <p class="note" style="margin:0"><b>${c.via}</b><br>${fareNote(c)}</p>
-      ${legsHtml(c)}
-    </article>`).join("");
+  if (!rows.length) { $("hsList").innerHTML = top + kobutaEmpty(); return; }
+  $("hsList").innerHTML = top + rows.map((c, i) => kobutaCard(c, i, "back")).join("");
 }
 
 // ---- タブ ----
@@ -353,7 +434,7 @@ function renderAll() { renderDay(); renderIki(); renderKaeri(); renderShimbashi(
 function renderSources() {
   const seen = new Map();
   const add = d => { if (!d) return; for (const s of (d.meta && d.meta.sources) || []) { const key = s.name + s.version; if (!seen.has(key)) seen.set(key, `${s.name}（${s.version}）取り込み ${d.meta.imported}`); } };
-  add(D.holidays); add(D.transfers); add(D.bus); add(D.busKeisei);
+  add(D.holidays); add(D.transfers); add(D.bus); add(D.busKeisei); add(D.platforms);
   for (const k of Object.keys(KINDS)) for (const d of Object.values(D[k])) add(d);
   $("sourceList").innerHTML = [...seen.values()].map(x => `<li>${x}</li>`).join("");
 }

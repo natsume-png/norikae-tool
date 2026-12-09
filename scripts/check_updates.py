@@ -41,8 +41,14 @@ def check_jr(report):
     missing = sorted({f for f, _ in fetch_jr.TABLES.values() if not os.path.exists(os.path.join(DATA, f))})
     # 各列車の番線（fetch_jr_platforms.py。2026-12-09 に足した）
     import fetch_jr_platforms
-    missing += sorted(f"jr-platforms-{n}-{k}.json" for n in fetch_jr_platforms.TARGETS for k in ("weekday", "holiday")
-                      if not os.path.exists(os.path.join(DATA, f"jr-platforms-{n}-{k}.json")))
+    for n in fetch_jr_platforms.TARGETS:
+        for k in ("weekday", "holiday"):
+            f = f"jr-platforms-{n}-{k}.json"
+            path = os.path.join(DATA, f)
+            if not os.path.exists(path):
+                missing.append(f)
+            elif json.load(open(path, encoding="utf-8"))["meta"].get("parser", 1) < fetch_jr_platforms.PARSER:
+                missing.append(f + "（取り込み方を直したので取り込み直し）")
     report["jr"] = {"siteVersion": cur, "dataVersions": sorted(stored), "changed": not same, "missing": missing}
     print(f"[JR東日本] サイトの版 {cur} / data の版 {sorted(stored)} → {'変わっている！' if not same else '同じ'}")
     if missing:
