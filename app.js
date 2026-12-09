@@ -302,6 +302,7 @@ function renderShimbashi() {
     </article>`).join("");
     return;
   }
+  if (TT.iki.open) renderGoldTT("iki");
   const top = note + medalBoxes("iki");
   if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("sList").innerHTML = top + NO_OPTS; return; }
   const rows = kobutaCandidates(D[kind()], "iki", t, 6, OPTS);
@@ -351,6 +352,58 @@ function medalBoxes(dir) {
   };
   return `<div class="medals">${box(gold, "gold")}${box(plat, "platinum")}</div>`;
 }
+// ---- 黄金・スーパープラチナだけの時刻表（夏目さん 2026-12-09）----
+// 子豚ダッシュ行き・帰りの、時刻の行の上のボタンで開け閉めする。いま選んでいる平日／土休日の1日分（始発から終電まで）を出る順に。
+// 今日と同じダイヤなら、もう出た電車は薄くして、次に出るものに「次」を付ける。
+const TT = { iki: { btn: "sTTBtn", box: "sTT", open: false }, back: { btn: "hsTTBtn", box: "hsTT", open: false } };
+function goldTableHtml(dir) {
+  const k = kind();
+  const list = kobutaGolden(D[k], dir, 0, 999);
+  const plats = list.filter(c => c.medal === "platinum").length;
+  const n = appNow();
+  const today = dayKind(new Date(), D.holidays) === k;
+  const from = dir === "iki" ? "亀有" : "新橋", to = dir === "iki" ? "新橋" : "亀有";
+  const head = `<p class="gtt-head"><b>${k === "hd" ? "土休日" : "平日"}ダイヤ</b>　${medalBadge("gold")} ${list.length}本（うち ${medalBadge("platinum")} ${plats}本）</p>
+    <p class="gtt-note">${dir === "iki" ? "亀有は2番線から乗る。北千住から乗る常磐線は品川行き（番線は列車ごと）" : "新橋は2番線から乗る。北千住の千代田線も2番線"}</p>`;
+  if (!list.length) return head + '<p class="empty">このダイヤでは、黄金パターンがあらへん。</p>';
+  let nextSeen = false;
+  const rows = list.map(c => {
+    const [a, b] = c.legs;
+    const gap = b.dep - a.arr;
+    const gone = today && n.base + c.dep * 60000 <= n.ms;
+    const next = today && !gone && !nextSeen;
+    if (next) nextSeen = true;
+    const m = c.medal === "platinum" ? "plat" : "gold";
+    const mark = `<span class="medal ${m} sm">${m === "plat" ? "◆" : "★"}</span>`;
+    const type = l => (l.x && l.x.type && l.x.type !== "普通" ? l.x.type + " " : "");
+    // 狭い画面でも折り返しが少なくなるよう、短い行に分けて書く
+    const mid = dir === "iki"
+      ? `<div>北千住 ${fmt(a.arr)}着 → <b>${fmt(b.dep)}発</b></div>
+         <div>乗り換え${gap}分 ${b.pl ? `<span class="pl">${b.pl}番線</span>` : ""}${b.dest && b.dest !== "品川" ? " " + b.dest + "行き" : ""}</div>
+         ${b.x && b.x.origin ? `<div>${type(b)}<b>${b.x.origin}始発</b></div>` : ""}`
+      : `<div><b>${type(a)}${a.dest}行き</b>　乗り換え${gap}分</div>
+         <div>北千住 ${fmt(a.arr)}着 → <b>${fmt(b.dep)}発</b></div>
+         <div>千代田線 ${b.dest}行き</div>`;
+    return `<tr class="${m}${gone ? " gone" : ""}${next ? " next" : ""}"><td class="mk">${mark}${next ? '<span class="next-tag">次</span>' : ""}</td>
+      <td class="t">${fmt(c.dep)}</td><td class="mid">${mid}</td><td class="t">${fmt(c.arr)}</td></tr>`;
+  }).join("");
+  return `${head}<table><thead><tr><th></th><th>${from}発</th><th>北千住で乗り換え</th><th>${to}着</th></tr></thead><tbody>${rows}</tbody></table>
+    <button class="now gtt-close" type="button" data-tt="${dir}">時刻表を閉じる</button>`;
+}
+function renderGoldTT(dir) {
+  const t = TT[dir], btn = $(t.btn), box = $(t.box);
+  btn.setAttribute("aria-expanded", String(t.open));
+  btn.querySelector(".gtt-label").textContent = t.open ? "だけの時刻表を閉じる" : "だけの時刻表を見る";
+  box.hidden = !t.open;
+  box.innerHTML = t.open ? goldTableHtml(dir) : "";
+}
+for (const dir of Object.keys(TT)) $(TT[dir].btn).addEventListener("click", () => { TT[dir].open = !TT[dir].open; renderGoldTT(dir); });
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest(".gtt-close");
+  if (!b) return;
+  TT[b.dataset.tt].open = false; renderGoldTT(b.dataset.tt);
+  $(TT[b.dataset.tt].btn).scrollIntoView({ block: "nearest" });
+});
 // 子豚ダッシュの候補のカード。黄金・スーパープラチナなら枠の色を変えて印を付ける
 function kobutaCard(c, i, dir) {
   const m = kobutaMedal(c, dir);
@@ -411,6 +464,7 @@ function renderHome() {
 function renderHomeShimbashi() {
   const t = toMin($("hsTime").value || "00:00");
   const note = missingNote();
+  if (TT.back.open) renderGoldTT("back");
   const top = note + medalBoxes("back");
   if (!OPTS.jr && !OPTS.nishi && !OPTS.bus && !OPTS.metro) { $("hsList").innerHTML = top + NO_OPTS; return; }
   const rows = kobutaCandidates(D[kind()], "back", t, 6, OPTS);

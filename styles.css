@@ -183,3 +183,24 @@ details.medal-box{padding:10px 14px}
 .medal-box .pl{color:inherit}
 .medal-box .pl.unk{color:inherit;opacity:.75}
 .medal-box .leg{margin-top:8px}
+/* 黄金・スーパープラチナだけの時刻表（夏目さん 2026-12-09）。時刻の行の上のボタンで開け閉め */
+.gtt-btn{width:100%;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 8px;font:inherit;font-size:16px;font-weight:800;padding:10px 12px;min-height:52px;margin:2px 0 10px;border-radius:14px;cursor:pointer;color:var(--ink);
+  border:2px solid var(--gold-edge);background:linear-gradient(120deg,var(--gold-tint) 0%,var(--card) 50%,var(--plat-tint) 100%)}
+.gtt-btn[aria-expanded="true"]{box-shadow:inset 0 0 0 2px var(--gold-edge)}
+.gtt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 10px 12px;margin:0 0 12px}
+.gtt-head{margin:2px 2px 2px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.gtt-note{margin:0 2px 8px;font-size:12px;color:var(--sub)}
+.gtt table{width:100%;border-collapse:separate;border-spacing:0 4px;font-variant-numeric:tabular-nums}
+.gtt th{font-size:12px;font-weight:700;color:var(--sub);text-align:left;padding:0 4px}
+.gtt td{padding:6px 4px;vertical-align:middle;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.gtt td.t{font-size:19px;font-weight:900;white-space:nowrap}
+.gtt td.mk{width:2.2em;text-align:center}
+.gtt td.mid .pl{font-size:12px;padding:0 4px}
+.gtt tr.gold td{background:var(--gold-tint)} .gtt tr.plat td{background:var(--plat-tint)}
+.gtt tr td:first-child{border-radius:10px 0 0 10px} .gtt tr td:last-child{border-radius:0 10px 10px 0}
+.gtt tr.gold td:first-child{box-shadow:inset 4px 0 0 var(--gold-edge)} .gtt tr.plat td:first-child{box-shadow:inset 4px 0 0 var(--plat-edge)}
+.gtt tr.gone{opacity:.42}
+.gtt tr.next td.t{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.gtt .next-tag{display:block;margin-top:2px;font-size:11px;font-weight:900}
+.medal.sm{font-size:12px;padding:1px 7px}
+.gtt-close{width:100%;margin-top:6px}
