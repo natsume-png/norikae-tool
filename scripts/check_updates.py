@@ -37,9 +37,13 @@ def check_jr(report):
         for s in d["meta"]["sources"]:
             stored.add(s.get("version", "").split("（")[0])
     same = stored == {cur}
-    report["jr"] = {"siteVersion": cur, "dataVersions": sorted(stored), "changed": not same}
+    # fetch_jr.py の取り込む表（TABLES）に足したのに、まだ data/ に無いファイル（2026-12-09：上野東京ライン 南行・東海道線 下り）
+    missing = sorted({f for f, _ in fetch_jr.TABLES.values() if not os.path.exists(os.path.join(DATA, f))})
+    report["jr"] = {"siteVersion": cur, "dataVersions": sorted(stored), "changed": not same, "missing": missing}
     print(f"[JR東日本] サイトの版 {cur} / data の版 {sorted(stored)} → {'変わっている！' if not same else '同じ'}")
-    return not same
+    if missing:
+        print(f"[JR東日本] まだ取り込んでいない表がある → 取り込めば増える: {', '.join(missing)}")
+    return (not same) or bool(missing)
 
 
 def check_ekitan(report):
