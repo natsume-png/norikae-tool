@@ -51,7 +51,19 @@ TARGETS = {
     "keikyu-kawasaki-down":       ("250-14", 2, "浦賀方面", "京急本線 京急川崎駅 浦賀方面（品川側から来る電車の京急川崎発）"),
     "keisei-main-airport2-down":  ("254-41", 2, "成田空港方面", "京成本線 空港第2ビル駅（成田空港第2・3ターミナル） 成田空港方面（青砥から本線経由で来た電車の着時刻の代わり＝発時刻）"),
     "keisei-sa-airport2-down":    ("682-6", 2, "成田空港方面", "京成成田スカイアクセス線 空港第2ビル駅（成田空港第2・3ターミナル） 成田空港方面（アクセス特急の着時刻の代わり＝発時刻）"),
+    # 青砥始発の電車が途中の駅に着く時刻（夏目さん 2026-12-10。行き 青砥経由の川崎の画面に出す）。その駅を出る時刻を、着く時刻の代わりに使う
+    "toei-asakusa-nihombashi-nishimagome": ("222-12", 1, "西馬込方面", "都営浅草線 日本橋駅 西馬込方面（青砥から来る電車の日本橋発。日本橋に着く時刻の代わり）"),
+    "keikyu-shinagawa-down":      ("250-1", 2, "浦賀方面", "京急本線 品川駅 浦賀方面（青砥から来る電車の品川発。品川に着く時刻の代わり）"),
 }
+# 駅の名前を確かめる取り込み先（名前 → 駅探のページに出る駅の名前）。
+# 路線駅コードは「その路線の端の駅から数えた番号」（都営浅草線 222：新橋=9、東銀座=10 → 日本橋=12。京急本線 250：品川=1、京急川崎=14）
+# から決めたもので、取り込む前にページを見て確かめられていない。ちがう駅のページやったら保存せずに止める
+EXPECT_STATION = {
+    "toei-asakusa-nihombashi-nishimagome": "日本橋",
+    "keikyu-shinagawa-down": "品川",
+}
+# うまくいかなくても、ほかの取り込みを止めない取り込み先（足したばかりで、まだ1回も取り込めていないもの）
+SOFT = set(EXPECT_STATION)
 # 東京メトロ・都営・京成・京急は土曜と休日が同じダイヤ（土休日ダイヤ）なので、土曜に取っても holiday として保存する
 DAYKIND = {"平日": "weekday", "土曜": "holiday", "休日": "holiday"}
 
@@ -119,6 +131,9 @@ def fetch_one(name):
     url = f"{BASE}{code}/d{d}"
     page = get(url)
     p = parse(page, direction)
+    want = EXPECT_STATION.get(name)
+    if want and p["station"] != want:
+        raise RuntimeError(f"{name}: 駅の名前がちがう（ページは「{p['station']}」、ほしいのは「{want}」）。路線駅コード {code} を確かめること。保存していない")
     fname = f"ekitan-{name}-{p['dayKind']}.json"
     data = {
         "meta": {
@@ -142,7 +157,12 @@ def fetch_one(name):
 def main(argv):
     names = [a for a in argv if a in TARGETS] or list(TARGETS)
     for n in names:
-        fetch_one(n)
+        try:
+            fetch_one(n)
+        except Exception as e:
+            if n not in SOFT:
+                raise
+            print(f"  !! {n}: 取り込めへんかった（{e}）。ほかの取り込みは続ける")
         time.sleep(1.5)
     return 0
 

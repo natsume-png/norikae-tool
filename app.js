@@ -59,13 +59,15 @@ const OPTIONAL = k => ({
   airport2SAUp: `./data/ekitan-keisei-sa-airport2-up-${k}.json`,
   keikyuKawasakiUp: `./data/ekitan-keikyu-kawasaki-up-${k}.json`,
   keikyuShinagawaUp: `./data/ekitan-keikyu-shinagawa-up-${k}.json`,   // 品川（京急）→青砥（帰り 品川から最速）
+  asakusaNihombashi: `./data/ekitan-toei-asakusa-nihombashi-nishimagome-${k}.json`,   // 都営浅草線 日本橋（青砥始発の電車が日本橋に着く時刻。夏目さん 2026-12-10）
+  keikyuShinagawaDown: `./data/ekitan-keikyu-shinagawa-down-${k}.json`,               // 京急 品川 下り（青砥始発の電車が品川に着く時刻。夏目さん 2026-12-10）
   utlSouth: `./data/jr-utl-south-${k}.json`,         // 上野東京ライン 南行（上野→新橋。子豚ダッシュ行きの宇都宮線・高崎線。2026-12-09）
   tokaidoDown: `./data/jr-tokaido-down-${k}.json`,   // 東海道線 下り（上野東京ライン 南行の上野・東京の番線を写す元）
   platKitasenjuUp: `./data/jr-platforms-kitasenju-joban-up-${k}.json`,   // 北千住の常磐線快速 上りの各列車の番線（2番線か3番線）
 });
 const D = { wd: {}, hd: {}, holidays: null, transfers: null, bus: null, busKeisei: null, platforms: null, missing: { wd: [], hd: [] } };
 // 無くても困らん JR の表（足したばかりで、まだ取り込めてへんことがある）。「地下鉄の時刻表が足りへん」の注意には数えへん
-const QUIET = ["utlSouth", "tokaidoDown", "platKitasenjuUp"];
+const QUIET = ["utlSouth", "tokaidoDown", "platKitasenjuUp", "asakusaNihombashi", "keikyuShinagawaDown"];
 async function fetchJson(url, optional = false) {
   const r = await fetch(url, { cache: "no-cache" }).catch(() => null);
   if (!r || !r.ok) { if (optional) return null; throw new Error(url + " が読めへん"); }
@@ -264,6 +266,8 @@ function legsHtml(c, o = {}) {
       else if (next.from === "綾瀬") info = `　<b>${next.gap}分の待ち合わせ</b>`;
       else info = `　${dashMark(next.from, next.gap, false)}<span class="${next.tight ? "tight" : ""}"><b>乗り換えに使える時間${next.gap}分</b></span>`;
     }
+    // 途中の駅に着く時刻（行き 青砥経由の川崎：日本橋・新橋・品川）
+    for (const s of l.viaStops || []) rows.push(`<span class="t">${fmt(s.time)}</span><span>${s.name} 着</span>`);
     rows.push(`<span class="t">${fmt(l.arr)}</span><span>${l.to} 着${info}</span>`);
   }
   return `<div class="leg">${rows.join("")}</div>${c.estimated ? `<p class="note">一部の時刻は手前の駅からの目安</p>` : ""}`;
@@ -472,15 +476,18 @@ function renderAoto() {
   const t = toMin($("aTime").value || "00:00");
   const dest = $("aDest").value;
   // 行き先が川崎（京急川崎）のときは、青砥始発で京急川崎まで1本で行く電車だけ。亀有駅を出るバスは、
-  // 青砥のバス停に着いてから電車が出るまで10分以上あるもの（夏目さん 2026-12-10）。電車1本につきカード1枚
+  // 青砥のバス停に着いてから電車が出るまで9分以上あるもの（夏目さん 2026-12-10）。電車1本につきカード1枚。
+  // カードには、その電車が日本橋・新橋・品川に着く時刻も出す（via）
   const seat = dest === "kawasaki";
-  const rows = aotoCandidates(D[kind()], t, dest, 6, seat ? { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true } : {});
+  const rows = aotoCandidates(D[kind()], t, dest, 6, seat ? { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true, via: true } : {});
   const note = missingNote();
   if (!rows.length) { $("aList").innerHTML = note + `<p class="empty">${seat ? "この時刻のあとに、青砥始発で京急川崎まで1本で行く電車に間に合うバスが出えへん。" : "この時刻のあとの行き方が出えへん。"}</p>`; return; }
   // 青砥始発の電車がしばらく無いとき（選んだ時刻から1時間以上あと）は、カードの上に書いて出す
   const far = seat && rows[0].train.dep - t >= 60 ? `<div class="warnbox">このあと ${fmt(rows[0].train.dep)} まで、青砥始発で京急川崎まで1本で行く電車が無い。青砥始発でない電車は、この画面では出してへん。</div>` : "";
+  // 途中の駅の時刻表をまだ取り込めていないとき（足したばかりの駅、土休日の分など）は、カードの上に書いて出す
+  const lack = seat && rows[0].viaMissing && rows[0].viaMissing.length ? `<div class="warnbox">${rows[0].viaMissing.join("と")}の時刻表を、まだ取り込めてへん。${rows[0].viaMissing.join("と")}に着く時刻は、取り込めたら出る。</div>` : "";
   const goal = { narita: "成田空港第2・3ターミナル", narita1: "成田空港第1ターミナル", shimbashi: "新橋", kawasaki: "京急川崎" }[dest];   // 川崎＝京急川崎（JR川崎への歩きは出さない）
-  $("aList").innerHTML = note + far + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
+  $("aList").innerHTML = note + far + lack + rows.map((c, i) => `<article class="card${i === 0 ? " first" : ""}">
       ${headHtml(c.dep, "亀有駅", c.arr, goal, c.estimated ? "（目安）" : "")}
       ${rideHtml(c)}
       <p class="note" style="margin:0">バス ${c.bus.route}（${c.bus.boarding}）→ ${c.bus.stop}で降りて${seat ? `、<b>青砥始発</b>の電車に乗る（バス停に着いてから電車が出るまで${c.lead}分以上あるバス）` : "京成線"}</p>
@@ -546,7 +553,9 @@ async function main() {
   $("status").textContent = "";
   $("dest").innerHTML = DEST.map((d, i) => `<option value="${i}">${d[0]}</option>`).join("");
   $("dest").value = store.get("dest") ?? String(DEST.findIndex(d => d[0] === "新御茶ノ水"));   // 最初の行き先は新御茶ノ水（夏目さん）
-  $("aDest").value = store.get("aDest") ?? "narita";
+  // 行き先の「新橋」は消した（夏目さん 2026-12-10 2:58）。前に新橋を選んで保存していたときは、新橋に着く時刻も出る「川崎（京急川崎）」にする
+  $("aDest").value = store.get("aDest") === "shimbashi" ? "kawasaki" : (store.get("aDest") ?? "narita");
+  if (!$("aDest").value) $("aDest").value = "narita";
   const now = toInput(nowMin());
   for (const id of ["ikiTime", "kTime", "sTime", "aTime", "hTime", "hsTime"]) $(id).value = now;
   $("hsNow").onclick = () => { $("hsTime").value = toInput(nowMin()); renderHomeShimbashi(); };

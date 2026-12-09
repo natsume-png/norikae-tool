@@ -494,13 +494,21 @@ export function aotoLead(trainDep, walkMin) {
   return q ? Math.max(q.minutes, walkMin) : walkMin;
 }
 // 行き 青砥経由の川崎：バス停に着いてから青砥始発の電車が出るまでにほしい分
-// （夏目さん 2026-12-10：「バス停に着いてから、青砥始発の電車が出るまで、10分ぐらい時間がほしい」→ 10分以上として計算する）
-export const AOTO_KAWASAKI_LEAD = 10;
+// （夏目さん 2026-12-10 2:12：「バス停に着いてから、青砥始発の電車が出るまで、10分ぐらい時間がほしい」。
+//   はじめは10分以上で計算した。同じ日の3時すぎに「9分のバスも出す」と決まったので、9分以上）
+export const AOTO_KAWASAKI_LEAD = 9;
+// 行き 青砥経由の川崎：青砥始発の電車が途中の駅に着く時刻も出す
+// （夏目さん 2026-12-10 2:58：「青砥を出た電車が京橋、新橋、品川、京急川崎に何時に着くかをおしえてほしい」。
+//   都営浅草線に京橋という駅は無いので夏目さんにたずねたら、日本橋のことやった）
+// [駅の名前, data の中の時刻表の名前]。青砥から近い順。時刻表は駅探の駅時刻表（その駅を出る時刻）で、着く時刻の代わりに使う
+export const AOTO_KAWASAKI_VIA = [["日本橋", "asakusaNihombashi"], ["新橋", "asakusaShimbashi"], ["品川", "keikyuShinagawaDown"]];
 // opts:
 //   startOnly: 青砥始発の電車だけ（新橋・京急川崎まで1本。座るため）
 //   queue:     上の「並ぶ時間」（AOTO_QUEUE。時間帯で変わる）を見てバスを選ぶ
 //   lead:      バス停に着いてから電車が出るまでにほしい分（時間帯によらず同じ）。queue より先に見る
 //              （夏目さん 2026-12-10：行き 青砥経由の川崎は、青砥始発で京急川崎まで1本の電車だけ。バス停に着いてから10分ぐらいほしい）
+//   via:       川崎のとき、途中の駅（AOTO_KAWASAKI_VIA）に着く時刻を、電車の区間（legs[2].viaStops）に付ける。
+//              時刻表をまだ取り込めていない駅の名前は viaMissing に入れる
 //   perTrain:  電車1本につき候補1つ（その電車に間に合うバスのうち、いちばん遅く亀有駅を出るもの）。
 //              青砥始発だけにすると電車が少なく、同じ電車に乗る候補（バスだけ違う）が何枚も並ぶため。
 //              同じバスで前の電車に乗れるなら、あとの電車の候補は出さない
@@ -509,13 +517,14 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
   const trips = busesToAoto(data);
   const shimbashi = byTrainNo(data.asakusaShimbashi), kawasaki = byTrainNo(data.keikyuKawasaki);
   const airMain = byTrainNo(data.airportMain), airSA = byTrainNo(data.airportSA);
-  let list, line, to, tail = [];
+  let list, line, to, tail = [], viaMaps = null;
   if (dest === "shimbashi") {
     list = ekRide(data.keiseiAotoUp, shimbashi, x => !opts.startOnly || x.start); to = "新橋";
     line = x => "京成押上線→都営浅草線直通 " + x.type + "（" + x.dest + "行き）" + (x.typeNote ? "・" + x.typeNote : "");
   } else if (dest === "kawasaki") {
     // 川崎＝京急川崎（夏目さん 2026-11-05）。JR川崎への歩きは出さない。青砥から1本で行ける電車だけ（京急川崎の時刻表に同じ列車番号があるもの）
     list = ekRide(data.keiseiAotoUp, kawasaki, x => !opts.startOnly || x.start); to = "京急川崎";
+    if (opts.via) viaMaps = AOTO_KAWASAKI_VIA.map(([name, key]) => ({ name, loaded: !!(data[key] && data[key].trains && data[key].trains.length), map: byTrainNo(data[key]) }));
     line = x => "京成押上線→都営浅草線→京急線直通 " + x.type + "（" + x.dest + "行き）";
   } else {
     // 成田空港第2・3ターミナル（空港第2ビル駅）の着は、その駅の発時刻で代用。第1ターミナル（成田空港駅）は終点で着時刻が無いので
@@ -545,6 +554,12 @@ export function aotoCandidates(data, depMin, dest, limit = 3, opts = {}) {
     c.train = c.legs[2].x;
     c.wait = c.legs[2].dep - c.legs[1].arr;
     c.lead = need(c.train, b);   // バス停に着いてから電車が出るまでに要る分（並ぶ分を含む）
+    if (viaMaps) {
+      // 途中の駅に着く時刻。その電車の列車番号が時刻表にある駅だけ（通過する駅は出さない）。青砥を出たあと・終点に着く前の時刻だけ
+      const leg = c.legs[2];
+      leg.viaStops = viaMaps.filter(v => v.map.has(c.train.trainNo)).map(v => ({ name: v.name, time: v.map.get(c.train.trainNo) })).filter(s => s.time > leg.dep && s.time < leg.arr);
+      c.viaMissing = viaMaps.filter(v => !v.loaded).map(v => v.name);
+    }
     return c;
   };
   if (opts.perTrain) {

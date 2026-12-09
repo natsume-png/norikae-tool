@@ -229,6 +229,8 @@ function fullData(k) {
     asakusaHigashiginza: loadOpt(`ekitan-toei-asakusa-higashiginza-nishimagome-${k}.json`), asakusaShimbashi: loadOpt(`ekitan-toei-asakusa-shimbashi-nishimagome-${k}.json`),
     keiseiAotoUp: loadOpt(`ekitan-keisei-oshiage-aoto-up-${k}.json`), keiseiAotoDown: loadOpt(`ekitan-keisei-main-aoto-down-${k}.json`),
     keikyuKawasaki: loadOpt(`ekitan-keikyu-kawasaki-down-${k}.json`), airportMain: loadOpt(`ekitan-keisei-main-airport2-down-${k}.json`), airportSA: loadOpt(`ekitan-keisei-sa-airport2-down-${k}.json`),
+    // 青砥始発の電車が途中の駅に着く時刻（足したばかりの間は、まだ無いことがある）
+    asakusaNihombashi: loadOpt(`ekitan-toei-asakusa-nihombashi-nishimagome-${k}.json`), keikyuShinagawaDown: loadOpt(`ekitan-keikyu-shinagawa-down-${k}.json`),
   };
 }
 test("新橋：各候補の時刻が順に増え、乗り換えの分数を守り、30〜70分で着く（平日・土休日）", () => {
@@ -611,10 +613,11 @@ test("行き 新橋 青砥経由：青砥始発（新橋まで1本）だけ。�
   assert.ok(all.some(c => !startNos.has(c.train.trainNo)), "通常の青砥経由に青砥始発以外が無い");
 });
 
-import { AOTO_KAWASAKI_LEAD, busesToAoto } from "../engine.js";
-test("行き 青砥経由 川崎：青砥始発で京急川崎まで1本の電車だけ。バス停に着いてから10分以上。電車1本につき1枚で、いちばん遅く出るバス（夏目さん 2026-12-10）", () => {
-  assert.equal(AOTO_KAWASAKI_LEAD, 10);
-  const O = { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true };
+import { AOTO_KAWASAKI_LEAD, AOTO_KAWASAKI_VIA, busesToAoto } from "../engine.js";
+test("行き 青砥経由 川崎：青砥始発で京急川崎まで1本の電車だけ。バス停に着いてから9分以上。電車1本につき1枚で、いちばん遅く出るバス。日本橋・新橋・品川に着く時刻（夏目さん 2026-12-10）", () => {
+  assert.equal(AOTO_KAWASAKI_LEAD, 9);
+  assert.deepEqual(AOTO_KAWASAKI_VIA.map(v => v[0]), ["日本橋", "新橋", "品川"]);
+  const O = { startOnly: true, lead: AOTO_KAWASAKI_LEAD, perTrain: true, via: true };
   for (const k of ["weekday", "holiday"]) {
     const data = fullData(k);
     const startNos = new Set(data.keiseiAotoUp.trains.filter(t => t.start).map(t => t.trainNo));
@@ -649,7 +652,16 @@ test("行き 青砥経由 川崎：青砥始発で京急川崎まで1本の電�
         assert.equal(c.arr, kawasakiArr.get(c.train.trainNo), `${k} ${t}: 京急川崎の着く時刻`);
         assert.ok(c.bus.dep >= T && c.dep === c.bus.dep, `${k} ${t}: 選んだ時刻より前のバス`);
         assert.equal(c.lead, AOTO_KAWASAKI_LEAD);
-        assert.ok(c.train.dep - c.bus.arr >= AOTO_KAWASAKI_LEAD, `${k} ${t}: バス停着 ${fmt(c.bus.arr)} → 青砥発 ${fmt(c.train.dep)} は10分より短い`);
+        assert.ok(c.train.dep - c.bus.arr >= AOTO_KAWASAKI_LEAD, `${k} ${t}: バス停着 ${fmt(c.bus.arr)} → 青砥発 ${fmt(c.train.dep)} は9分より短い`);
+        // 途中の駅に着く時刻：取り込めている時刻表の駅は、その電車の列車番号の時刻。青砥発より後、京急川崎着より前で、青砥から近い順に増える
+        const leg = c.legs[2];
+        const wantVia = AOTO_KAWASAKI_VIA.filter(([, key]) => data[key] && data[key].trains.some(x => x.trainNo === c.train.trainNo)).map(([name, key]) => ({ name, time: toMin(data[key].trains.find(x => x.trainNo === c.train.trainNo).time) }));
+        assert.deepEqual(leg.viaStops, wantVia, `${k} ${t}: ${fmt(c.train.dep)}発の電車の、途中の駅の時刻`);
+        let prev = leg.dep;
+        for (const s of leg.viaStops) { assert.ok(s.time > prev && s.time < leg.arr, `${k} ${t}: ${s.name} ${fmt(s.time)} の順番が変`); prev = s.time; }
+        assert.deepEqual(c.viaMissing, AOTO_KAWASAKI_VIA.filter(([, key]) => !data[key]).map(v => v[0]), `${k} ${t}: まだ取り込めていない駅の名前`);
+        // 時刻表が取り込めている駅は、全部の電車に時刻がある（青砥始発で京急川崎まで行く電車は、日本橋・新橋・品川に止まる）
+        for (const [name, key] of AOTO_KAWASAKI_VIA) if (data[key]) assert.ok(leg.viaStops.some(s => s.name === name), `${k} ${t}: ${fmt(c.train.dep)}発の電車に、${name}に着く時刻が無い`);
         // その電車に間に合うバスのうち、いちばん遅く亀有駅を出るバス
         const later = trips.find(b => b.dep > c.bus.dep && b.arr + Math.max(AOTO_KAWASAKI_LEAD, b.walk.minutes) <= c.train.dep);
         assert.ok(!later, `${k} ${t}: ${fmt(c.train.dep)}発の電車には、もっと遅い ${later && fmt(later.dep)}発のバスでも間に合う`);
@@ -661,7 +673,8 @@ test("行き 青砥経由 川崎：青砥始発で京急川崎まで1本の電�
     const plain = [];
     for (const t of ["7:30", "12:14", "18:00"]) plain.push(...aotoCandidates(data, toMin(t), "kawasaki", 6));
     assert.ok(plain.some(c => !startNos.has(c.train.trainNo)), `${k}: 前からの計算に青砥始発でない電車が無い`);
-    assert.ok(plain.some(c => c.train.dep - c.bus.arr < AOTO_KAWASAKI_LEAD), `${k}: 前からの計算に10分より短い乗り継ぎが無い`);
+    assert.ok(plain.some(c => c.train.dep - c.bus.arr < AOTO_KAWASAKI_LEAD), `${k}: 前からの計算に9分より短い乗り継ぎが無い`);
+    assert.ok(plain.every(c => c.legs[2].viaStops === undefined && c.viaMissing === undefined), `${k}: 前からの計算に、途中の駅の時刻が付いている`);
   }
 });
 
