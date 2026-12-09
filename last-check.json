@@ -7,10 +7,8 @@
   ],
   "changed": false,
   "missing": [
-   "jr-tokaido-down-holiday.json",
-   "jr-tokaido-down-weekday.json",
-   "jr-utl-south-holiday.json",
-   "jr-utl-south-weekday.json"
+   "jr-platforms-kitasenju-joban-up-holiday.json",
+   "jr-platforms-kitasenju-joban-up-weekday.json"
   ]
  },
  "ekitan": [
@@ -67,22 +65,22 @@
   {
    "name": "toei-asakusa-shimbashi-nishimagome",
    "dayKind": "weekday",
-   "status": "違い 118 件"
+   "status": "同じ"
   },
   {
    "name": "toei-asakusa-higashiginza-nishimagome",
    "dayKind": "weekday",
-   "status": "違い 118 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-oshiage-aoto-up",
    "dayKind": "weekday",
-   "status": "違い 118 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-aoto-down",
    "dayKind": "weekday",
-   "status": "違い 120 件"
+   "status": "同じ"
   },
   {
    "name": "metro-ginza-ginza-asakusa",
@@ -107,72 +105,72 @@
   {
    "name": "toei-asakusa-shimbashi-oshiage",
    "dayKind": "weekday",
-   "status": "違い 130 件"
+   "status": "同じ"
   },
   {
    "name": "toei-asakusa-higashiginza-oshiage",
    "dayKind": "weekday",
-   "status": "違い 128 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-aoto-up",
    "dayKind": "weekday",
-   "status": "違い 12 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-nippori-up",
    "dayKind": "weekday",
-   "status": "違い 12 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-airport2-up",
    "dayKind": "weekday",
-   "status": "違い 8 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-sa-airport2-up",
    "dayKind": "weekday",
-   "status": "違い 10 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-airport1-up",
    "dayKind": "weekday",
-   "status": "違い 10 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-sa-airport1-up",
    "dayKind": "weekday",
-   "status": "違い 10 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-oshiage-tateishi-down",
    "dayKind": "weekday",
-   "status": "違い 84 件"
+   "status": "同じ"
   },
   {
    "name": "keikyu-kawasaki-up",
    "dayKind": "weekday",
-   "status": "違い 281 件"
+   "status": "同じ"
   },
   {
    "name": "keikyu-shinagawa-up",
    "dayKind": "weekday",
-   "status": "違い 136 件"
+   "status": "同じ"
   },
   {
    "name": "keikyu-kawasaki-down",
    "dayKind": "weekday",
-   "status": "違い 212 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-main-airport2-down",
    "dayKind": "weekday",
-   "status": "違い 16 件"
+   "status": "同じ"
   },
   {
    "name": "keisei-sa-airport2-down",
    "dayKind": "weekday",
-   "status": "違い 8 件"
+   "status": "同じ"
   }
  ],
  "bus": [
