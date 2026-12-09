@@ -47,5 +47,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # 上で送った「公開用のまとまり」が GitHub の一覧に出るまで、少し待つ。
+      # 2026-12-10 の3時台、送った1秒後に下の公開の手順が一覧を見ると「0個」と返ってきて、公開が4回続けて失敗した
+      # （テストは通っていた。まとまりは送れていて、数分後に見ると一覧に出ていた）
+      - name: 送ったまとまりが一覧に出るまで待つ
+        run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
