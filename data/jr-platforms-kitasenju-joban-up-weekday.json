@@ -3,6 +3,7 @@
 "title": "北千住駅 常磐線快速（上野東京ライン） 上野・東京・品川方面（上り）の各列車の番線（平日）",
 "heading": "北千住きたせんじゅ",
 "station": "北千住",
+"parser": 2,
 "sources": [
 {
 "name": "JR東日本 時刻表 北千住きたせんじゅ（各列車の停車駅一覧ページの番線）",
@@ -54,7 +55,7 @@
 "misc": "",
 "no": "820M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "05:53",
 "url": "https://timetables.jreast.co.jp/2612/train/010/014011.html"
 },
@@ -98,7 +99,7 @@
 "misc": "",
 "no": "822M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "06:34",
 "url": "https://timetables.jreast.co.jp/2612/train/015/015491.html"
 },
@@ -164,7 +165,7 @@
 "misc": "",
 "no": "826M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "07:20",
 "url": "https://timetables.jreast.co.jp/2612/train/015/015521.html"
 },
@@ -230,7 +231,7 @@
 "misc": "",
 "no": "830M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "07:45",
 "url": "https://timetables.jreast.co.jp/2612/train/040/042211.html"
 },
@@ -252,7 +253,7 @@
 "misc": "",
 "no": "832M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "07:56",
 "url": "https://timetables.jreast.co.jp/2612/train/015/017081.html"
 },
@@ -296,7 +297,7 @@
 "misc": "",
 "no": "834M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "08:12",
 "url": "https://timetables.jreast.co.jp/2612/train/040/042221.html"
 },
@@ -362,7 +363,7 @@
 "misc": "",
 "no": "836M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "08:38",
 "url": "https://timetables.jreast.co.jp/2612/train/015/018861.html"
 },
@@ -472,7 +473,7 @@
 "misc": "",
 "no": "842M",
 "days": "",
-"platform": null,
+"platform": "2",
 "dep": "10:00",
 "url": "https://timetables.jreast.co.jp/2612/train/015/019541.html"
 },
@@ -571,7 +572,7 @@
 "misc": "",
 "no": "848M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "11:19",
 "url": "https://timetables.jreast.co.jp/2612/train/065/066951.html"
 },
@@ -637,7 +638,7 @@
 "misc": "",
 "no": "852M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "12:19",
 "url": "https://timetables.jreast.co.jp/2612/train/080/081141.html"
 },
@@ -703,7 +704,7 @@
 "misc": "",
 "no": "856M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "13:19",
 "url": "https://timetables.jreast.co.jp/2612/train/105/106811.html"
 },
@@ -769,7 +770,7 @@
 "misc": "",
 "no": "860M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "14:19",
 "url": "https://timetables.jreast.co.jp/2612/train/065/066961.html"
 },
@@ -835,7 +836,7 @@
 "misc": "",
 "no": "864M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "15:19",
 "url": "https://timetables.jreast.co.jp/2612/train/080/081151.html"
 },
@@ -912,7 +913,7 @@
 "misc": "",
 "no": "868M",
 "days": "",
-"platform": null,
+"platform": "2",
 "dep": "16:30",
 "url": "https://timetables.jreast.co.jp/2612/train/105/106841.html"
 },
@@ -1066,7 +1067,7 @@
 "misc": "",
 "no": "876M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "18:24",
 "url": "https://timetables.jreast.co.jp/2612/train/105/106901.html"
 },
@@ -1110,7 +1111,7 @@
 "misc": "",
 "no": "878M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "18:51",
 "url": "https://timetables.jreast.co.jp/2612/train/015/018801.html"
 },
@@ -1176,7 +1177,7 @@
 "misc": "",
 "no": "880M",
 "days": "",
-"platform": null,
+"platform": "2",
 "dep": "19:30",
 "url": "https://timetables.jreast.co.jp/2612/train/065/066981.html"
 },
@@ -1308,7 +1309,7 @@
 "misc": "",
 "no": "886M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "21:03",
 "url": "https://timetables.jreast.co.jp/2612/train/105/106971.html"
 },
@@ -1418,7 +1419,7 @@
 "misc": "",
 "no": "894M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "22:54",
 "url": "https://timetables.jreast.co.jp/2612/train/105/107011.html"
 },
@@ -1451,7 +1452,7 @@
 "misc": "",
 "no": "896M",
 "days": "",
-"platform": null,
+"platform": "3",
 "dep": "23:24",
 "url": "https://timetables.jreast.co.jp/2612/train/105/107021.html"
 },
