@@ -714,17 +714,18 @@ export function kobutaCandidates(data, dir, depMin, limit = 6, opts = {}) {
 }
 
 // =====================================================================
-// 黄金パターン・スーパープラチナパターン（子豚ダッシュ。夏目さん 2026-12-09）
-//   黄金：北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分のもの
+// ゴールデンパターン・プラチナパターン（子豚ダッシュ。夏目さん 2026-12-09。最初の名前は黄金・スーパープラチナ、同じ日の16時半に今の名前に）
+//   ゴールデン：北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分のもの
 //     行き＝亀有→北千住は千代田線直通の各駅停車（綾瀬で乗り換えへん）、北千住→新橋は常磐線の上野東京ライン直通
 //     帰り＝新橋→北千住は常磐線の上野東京ライン直通、北千住→亀有は千代田線（亀有に止まる我孫子・取手・柏・松戸行き）
-//   スーパープラチナ：黄金のうち、空いてる電車に乗れるもの
+//   プラチナ：ゴールデンのうち、空いてる電車に乗れるもの
 //     行き＝北千住から乗る常磐線が取手始発か成田始発、帰り＝新橋から乗る常磐線が成田行き（成田線に入る）か取手行き
-//   （スーパープラチナは黄金の条件も満たすもの、と読んだ。2026-12-09）
+//   （プラチナはゴールデンの条件も満たすもの、と読んだ。2026-12-09）
+//   コードの中の名前は前のまま（gold＝ゴールデン、platinum＝プラチナ）
 // =====================================================================
 export const GOLD_GAP = [2, 5];
 const EMPTY_ORIGIN = ["取手", "成田"], EMPTY_DEST = ["成田", "取手"];
-// 1つの候補が黄金か、スーパープラチナか（どちらでもなければ null）
+// 1つの候補がゴールデンか、プラチナか（どちらでもなければ null）
 export function kobutaMedal(c, dir) {
   const L = ((c && c.legs) || []).filter(l => !l.walk);
   if (L.length !== 2) return null;
@@ -737,7 +738,7 @@ export function kobutaMedal(c, dir) {
   const empty = dir === "iki" ? EMPTY_ORIGIN.includes(joban && joban.origin) : EMPTY_DEST.includes(joban && joban.dest);
   return empty ? "platinum" : "gold";
 }
-// fromMin 以降に出る黄金・スーパープラチナの道を、出る順に（各候補に medal）。行きは亀有発、帰りは新橋発
+// fromMin 以降に出るゴールデン・プラチナの道を、出る順に（各候補に medal）。行きは亀有発、帰りは新橋発
 export function kobutaGolden(data, dir, fromMin, limit = 40) {
   const tr = data.transfers;
   const out = [];
@@ -748,7 +749,7 @@ export function kobutaGolden(data, dir, fromMin, limit = 40) {
       if (t.ka < fromMin || t.kitasenju === null) continue;
       const leg1 = { x: { dep: t.ka, arr: t.kitasenju, pl: t.pl, plNote: t.plNote, dest: t.dest }, line: "常磐線各駅停車（千代田線直通）", from: "亀有", to: "北千住" };
       const ok = direct.filter(y => y.dep - t.kitasenju >= GOLD_GAP[0] && y.dep - t.kitasenju <= GOLD_GAP[1]);
-      // 2〜5分のうち、いちばん早い電車（黄金）と、空いてる電車（スーパープラチナ。あれば）
+      // 2〜5分のうち、いちばん早い電車（ゴールデン）と、空いてる電車（プラチナ。あれば）
       const picks = [ok[0], ok.find(y => EMPTY_ORIGIN.includes(y.origin))].filter((y, i, a) => y && a.indexOf(y) === i);
       for (const y of picks) {
         const c = finish(t.ka, [leg1, { x: y, list: direct, tmin: transferMin(tr, "kitasenju-chiyoda-to-jr"), line: line2, from: "北千住", to: "新橋" }], { via: "北千住で常磐線快速（上野東京ライン直通）", kind: "jr", group: "jr" });

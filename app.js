@@ -310,11 +310,11 @@ function renderShimbashi() {
   $("sList").innerHTML = top + rows.map((c, i) => kobutaCard(c, i, "iki")).join("");
 }
 
-// ---- 黄金パターン・スーパープラチナパターン（子豚ダッシュ。夏目さん 2026-12-09）----
-// 黄金＝北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分。金色の枠と「★黄金」の印。
-// スーパープラチナ＝黄金のうち、空いてる電車（行き＝取手始発・成田始発、帰り＝成田行き・取手行き）に乗れるもの。プラチナ色の枠と「◆スーパープラチナ」の印。
-// 一覧の上に「次の黄金パターンまで ○分○○秒」「次のスーパープラチナパターンまで …」を、いまの時刻から秒刻みで出す（押すと乗り方が開く）。
-const MEDAL = { gold: { cls: "gold", mark: "★ 黄金", name: "黄金パターン" }, platinum: { cls: "plat", mark: "◆ スーパープラチナ", name: "スーパープラチナパターン" } };
+// ---- ゴールデンパターン・プラチナパターン（子豚ダッシュ。夏目さん 2026-12-09。最初の名前は「黄金」「スーパープラチナ」、16時半に今の名前に）----
+// ゴールデン＝北千住の乗り換えだけで行ける・帰れる道で、乗り換えに使える時間が2〜5分。金色の枠と「★ゴールデン」の印。
+// プラチナ＝ゴールデンのうち、空いてる電車（行き＝取手始発・成田始発、帰り＝成田行き・取手行き）に乗れるもの。プラチナ色の枠と「◆プラチナ」の印。
+// 一覧の上に「次のゴールデンパターンまで ○分○○秒」「次のプラチナパターンまで …」を、いまの時刻から秒刻みで出す（押すと乗り方が開く）。
+const MEDAL = { gold: { cls: "gold", mark: "★ ゴールデン", name: "ゴールデンパターン" }, platinum: { cls: "plat", mark: "◆ プラチナ", name: "プラチナパターン" } };
 const medalBadge = m => m ? `<span class="medal ${MEDAL[m].cls}">${MEDAL[m].mark}</span>` : "";
 // いまの時刻（4時より前は前の日の続き＝24時、25時…として数える。時刻表と同じ数え方）と、その日の0時の時刻（ミリ秒）
 function appNow() {
@@ -328,7 +328,7 @@ function cdText(ms) {
   const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
   return (h ? `${h}時間${String(m).padStart(2, "0")}分` : `${m}分`) + `${String(ss).padStart(2, "0")}秒`;
 }
-// 空いてる電車の説明（スーパープラチナのとき）
+// 空いてる電車の説明（プラチナのとき）
 function emptyWhy(c, dir) {
   const L = c.legs.filter(l => !l.walk);
   return dir === "iki" ? `${L[1].x.origin}始発の電車に乗れる（空いてる）` : `${L[0].dest}行きに乗れる（空いてる）`;
@@ -336,7 +336,7 @@ function emptyWhy(c, dir) {
 function medalBoxes(dir) {
   const n = appNow();
   const list = kobutaGolden(D[kind()], dir, n.min, 400).filter(c => n.base + c.dep * 60000 > n.ms);
-  const gold = list[0];                                   // スーパープラチナも黄金の条件を満たすので、いちばん早いもの
+  const gold = list[0];                                   // プラチナもゴールデンの条件を満たすので、いちばん早いもの
   const plat = list.find(c => c.medal === "platinum");
   const box = (c, m) => {
     const label = "次の" + MEDAL[m].name;
@@ -350,11 +350,17 @@ function medalBoxes(dir) {
       <span class="cd-what">${L[0].from} ${fmt(c.dep)}発 → ${goal} ${fmt(c.arr)}着・北千住で乗り換え${gap}分${c.medal === "platinum" ? "・" + emptyWhy(c, dir) : ""}（押すと乗り方）</span>
     </summary>${rideHtml(c)}${legsHtml(c)}</details>`;
   };
+  // 次のゴールデンがプラチナでもある（同じ電車）ときは、プラチナの1つだけ出す（夏目さん 2026-12-09 19:13：同時に出てる。どっちかでええ）。
+  // 今日はもうどちらも無いときも1つにまとめる
+  if (!gold) return `<div class="medals"><div class="medal-box gold">${medalBadge("gold")} ${medalBadge("platinum")} <span class="cd-line">ゴールデン・プラチナパターンは、今日はもうあらへん</span></div></div>`;
+  if (gold === plat) return `<div class="medals">${box(plat, "platinum")}</div>`;
   return `<div class="medals">${box(gold, "gold")}${box(plat, "platinum")}</div>`;
 }
-// ---- 黄金・スーパープラチナだけの時刻表（夏目さん 2026-12-09）----
+// ---- ゴールデン・プラチナだけの時刻表（夏目さん 2026-12-09）----
 // 子豚ダッシュ行き・帰りの、時刻の行の上のボタンで開け閉めする。いま選んでいる平日／土休日の1日分（始発から終電まで）を出る順に。
 // 今日と同じダイヤなら、もう出た電車は薄くして、次に出るものに「次」を付ける。
+// 乗る番線を行ごとに出す（夏目さん 2026-12-09 16:36）：最初に乗る駅（亀有・新橋）の番線は出る時刻の下、
+// 北千住で乗る電車の番線はその電車の前。列車によって違うのにまだ取り込めてへん番線（「2か3」）は点線で、表の下に説明。
 const TT = { iki: { btn: "sTTBtn", box: "sTT", open: false }, back: { btn: "hsTTBtn", box: "hsTT", open: false } };
 function goldTableHtml(dir) {
   const k = kind();
@@ -364,8 +370,15 @@ function goldTableHtml(dir) {
   const today = dayKind(new Date(), D.holidays) === k;
   const from = dir === "iki" ? "亀有" : "新橋", to = dir === "iki" ? "新橋" : "亀有";
   const head = `<p class="gtt-head"><b>${k === "hd" ? "土休日" : "平日"}ダイヤ</b>　${medalBadge("gold")} ${list.length}本（うち ${medalBadge("platinum")} ${plats}本）</p>
-    <p class="gtt-note">${dir === "iki" ? "亀有は2番線から乗る。北千住から乗る常磐線は品川行き（番線は列車ごと）" : "新橋は2番線から乗る。北千住の千代田線も2番線"}</p>`;
-  if (!list.length) return head + '<p class="empty">このダイヤでは、黄金パターンがあらへん。</p>';
+    <p class="gtt-note">四角の中が乗る番線（${from}の番線は${from}を出る時刻の下）。${dir === "iki" ? "北千住から乗る常磐線は品川行き。" : ""}</p>`;
+  if (!list.length) return head + '<p class="empty">このダイヤでは、ゴールデンパターンがあらへん。</p>';
+  // 乗る番線の四角。列車によって違うのにまだ取り込めてへん番線（plNote あり）と、分からん番線は点線
+  let unsure = false;
+  const chip = l => {
+    if (l.pl && !l.plNote) return `<span class="pl">${l.pl}番線</span>`;
+    unsure = true;
+    return `<span class="pl unk">${l.pl ? l.pl + "番線" : "番線未確認"}</span>`;
+  };
   let nextSeen = false;
   const rows = list.map(c => {
     const [a, b] = c.legs;
@@ -375,19 +388,20 @@ function goldTableHtml(dir) {
     if (next) nextSeen = true;
     const m = c.medal === "platinum" ? "plat" : "gold";
     const mark = `<span class="medal ${m} sm">${m === "plat" ? "◆" : "★"}</span>`;
-    const type = l => (l.x && l.x.type && l.x.type !== "普通" ? l.x.type + " " : "");
+    const type = l => (l.x && l.x.type) || "";
     // 狭い画面でも折り返しが少なくなるよう、短い行に分けて書く
     const mid = dir === "iki"
       ? `<div>北千住 ${fmt(a.arr)}着 → <b>${fmt(b.dep)}発</b></div>
-         <div>乗り換え${gap}分 ${b.pl ? `<span class="pl">${b.pl}番線</span>` : ""}${b.dest && b.dest !== "品川" ? " " + b.dest + "行き" : ""}</div>
-         ${b.x && b.x.origin ? `<div>${type(b)}<b>${b.x.origin}始発</b></div>` : ""}`
-      : `<div><b>${type(a)}${a.dest}行き</b>　乗り換え${gap}分</div>
+         <div>乗り換え${gap}分</div>
+         <div>${chip(b)} ${type(b) || "常磐線"}${b.x && b.x.origin ? ` <b>${b.x.origin}始発</b>` : ""}${b.dest && b.dest !== "品川" ? " " + b.dest + "行き" : ""}</div>`
+      : `<div><b>${type(a) && type(a) !== "普通" ? type(a) + " " : ""}${a.dest}行き</b>　乗り換え${gap}分</div>
          <div>北千住 ${fmt(a.arr)}着 → <b>${fmt(b.dep)}発</b></div>
-         <div>千代田線 ${b.dest}行き</div>`;
+         <div>${chip(b)} 千代田線 ${b.dest}行き</div>`;
     return `<tr class="${m}${gone ? " gone" : ""}${next ? " next" : ""}"><td class="mk">${mark}${next ? '<span class="next-tag">次</span>' : ""}</td>
-      <td class="t">${fmt(c.dep)}</td><td class="mid">${mid}</td><td class="t">${fmt(c.arr)}</td></tr>`;
+      <td class="t"><span class="tt">${fmt(c.dep)}</span><span class="gtt-pl">${chip(a)}</span></td><td class="mid">${mid}</td><td class="t"><span class="tt">${fmt(c.arr)}</span></td></tr>`;
   }).join("");
-  return `${head}<table><thead><tr><th></th><th>${from}発</th><th>北千住で乗り換え</th><th>${to}着</th></tr></thead><tbody>${rows}</tbody></table>
+  const foot = unsure ? `<p class="gtt-note">点線の番線は、列車によって違うのに、その電車の番線をまだ取り込めてへんもの（「2か3番線」＝2番線か3番線）。</p>` : "";
+  return `${head}<table><thead><tr><th></th><th>${from}発</th><th>北千住で乗り換え</th><th>${to}着</th></tr></thead><tbody>${rows}</tbody></table>${foot}
     <button class="now gtt-close" type="button" data-tt="${dir}">時刻表を閉じる</button>`;
 }
 function renderGoldTT(dir) {
@@ -404,7 +418,7 @@ document.addEventListener("click", e => {
   TT[b.dataset.tt].open = false; renderGoldTT(b.dataset.tt);
   $(TT[b.dataset.tt].btn).scrollIntoView({ block: "nearest" });
 });
-// 子豚ダッシュの候補のカード。黄金・スーパープラチナなら枠の色を変えて印を付ける
+// 子豚ダッシュの候補のカード。ゴールデン・プラチナなら枠の色を変えて印を付ける
 function kobutaCard(c, i, dir) {
   const m = kobutaMedal(c, dir);
   return `<article class="card${i === 0 ? " first" : ""}${m ? " " + MEDAL[m].cls : ""}">
@@ -415,7 +429,7 @@ function kobutaCard(c, i, dir) {
       ${legsHtml(c)}
     </article>`;
 }
-// 秒刻みの残り時間。0秒になったら、次の黄金・スーパープラチナを出し直す
+// 秒刻みの残り時間。0秒になったら、次のゴールデン・プラチナを出し直す
 setInterval(() => {
   const now = Date.now();
   let passed = false;

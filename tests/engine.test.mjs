@@ -671,7 +671,7 @@ test("子豚ダッシュ：「乗り換え1回に限る？」＝はいなら乗�
   for (const x of withMinTransfer(fullData("weekday"), 2).transfers.transfers) assert.ok(x.walk ? x.minutes >= 3 : x.minutes >= 2, x.id);
 });
 
-// ---- 乗る番線・宇都宮線と高崎線・黄金とスーパープラチナ（夏目さん 2026-12-09）----
+// ---- 乗る番線・宇都宮線と高崎線・ゴールデンとプラチナ（夏目さん 2026-12-09）----
 import { attachPlatforms, kobutaGolden, kobutaMedal, trainOrigin, utlLineName, GOLD_GAP } from "../engine.js";
 // アプリと同じ形のデータ（行き・帰りの両方の表と、番線の決まり・列車ごとの番線）
 function allData(k) {
@@ -744,7 +744,7 @@ test("宇都宮線・高崎線（上野東京ライン）も候補に入る：�
       "shinagawaCheap:宇都宮線・高崎線（上野東京ライン） → 上野で常磐線 → 北千住で千代田線", "iki:北千住で快速 → 上野で上野東京ライン（宇都宮線・高崎線から来る電車）"]) assert.ok(vias.has(v), `${k} ${v} が出えへん`);
   }
 });
-test("黄金パターン（北千住の乗り換えだけ・2〜5分）とスーパープラチナ（行き＝取手始発・成田始発、帰り＝成田行き・取手行き）", () => {
+test("ゴールデンパターン（北千住の乗り換えだけ・2〜5分）とプラチナ（行き＝取手始発・成田始発、帰り＝成田行き・取手行き）", () => {
   // 始発駅：JRの列車ページ（730H・1188H＝取手始発、1132M＝土浦始発）と、642u1 の「始発」の行（580H＝成田）で確かめた
   const up = load("jr-joban-rapid-up-weekday.json");
   const org = no => trainOrigin(up, up.trains.find(t => t.no === no));
@@ -753,7 +753,7 @@ test("黄金パターン（北千住の乗り換えだけ・2〜5分）とスー
     const d = allData(k);
     for (const dir of ["iki", "back"]) {
       const list = kobutaGolden(d, dir, toMin("5:00"), 400);
-      assert.ok(list.length >= 10, `${k} ${dir}: 黄金が ${list.length} 本しかない`);   // 2612版：平日 行き29・帰り32、土休日 行き18・帰り29
+      assert.ok(list.length >= 10, `${k} ${dir}: ゴールデンが ${list.length} 本しかない`);   // 2612版：平日 行き29・帰り32、土休日 行き18・帰り29
       let plat = 0;
       for (const c of list) {
         assert.equal(c.legs.length, 2);
@@ -765,16 +765,16 @@ test("黄金パターン（北千住の乗り換えだけ・2〜5分）とスー
         assert.equal(kobutaMedal(c, dir), c.medal);
         if (c.medal === "platinum") plat++;
       }
-      assert.ok(plat >= 2, `${k} ${dir}: スーパープラチナが ${plat} 本しかない`);   // 2612版：平日 行き13・帰り8、土休日 行き6・帰り3
+      assert.ok(plat >= 2, `${k} ${dir}: プラチナが ${plat} 本しかない`);   // 2612版：平日 行き13・帰り8、土休日 行き6・帰り3
     }
   }
-  // 答え合わせ（平日・JR 2612版）：行き 亀有8:00→北千住8:07、8:12発の成田始発 品川行き（乗り換え5分）→新橋8:36＝スーパープラチナ
-  //                                帰り 新橋18:13発 成田行き→北千住18:40、18:43発 千代田線 柏行き（乗り換え3分）→亀有18:50＝スーパープラチナ
+  // 答え合わせ（平日・JR 2612版）：行き 亀有8:00→北千住8:07、8:12発の成田始発 品川行き（乗り換え5分）→新橋8:36＝プラチナ
+  //                                帰り 新橋18:13発 成田行き→北千住18:40、18:43発 千代田線 柏行き（乗り換え3分）→亀有18:50＝プラチナ
   const d = allData("weekday");
   const iki = kobutaGolden(d, "iki", toMin("8:00"), 5)[0];
   assert.deepEqual([fmt(iki.dep), fmt(iki.legs[1].dep), fmt(iki.arr), iki.medal, iki.legs[1].x.origin], ["8:00", "8:12", "8:36", "platinum", "成田"]);
   const back = kobutaGolden(d, "back", toMin("18:10"), 5)[0];
   assert.deepEqual([fmt(back.dep), fmt(back.legs[1].dep), fmt(back.arr), back.medal, back.legs[0].dest], ["18:13", "18:43", "18:50", "platinum", "成田"]);
-  // 3つ以上乗る道や、北千住以外で乗り換える道は黄金にならない
+  // 3つ以上乗る道や、北千住以外で乗り換える道はゴールデンにならない
   for (const c of kobutaCandidates(d, "back", toMin("18:00"), 20, { jr: true })) if (c.legs.length !== 2) assert.equal(kobutaMedal(c, "back"), null);
 });
