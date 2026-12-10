@@ -44,6 +44,9 @@
       <span class="snd"><button class="wafu" type="button">和風</button><button class="dededen" type="button">デデデン</button></span>
       <label for="dest" style="flex:1 1 100%">行き先（千代田線の駅）<select id="dest"></select></label>
     </div>
+    <!-- 遅れの情報を X で見るボタン（夏目さん 2026-12-11）。押すと X（旧Twitter）が開いて、鉄道会社の公式の運行情報アカウントの投稿をさがす画面が出る。
+         アプリが X を読むのではなく、使う人が X で読む。JR東日本とメトロを使う4つのタブは同じ行き先、青砥経由の2つのタブは京成・京急 -->
+    <a class="xbtn" href="https://x.com/search?q=from%3AJRE_F_Joban%20OR%20from%3AJRE_F_Tokaido%20OR%20from%3AJRE_F_Sobu%20OR%20from%3AC_line_info&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>JR東日本・千代田線</small></a>
     <div class="list" id="ikiList" style="margin-top:12px"></div>
   </section>
 
@@ -57,6 +60,7 @@
       <button class="now" id="kNow">今</button>
       <span class="snd"><button class="wafu" type="button">和風</button><button class="dededen" type="button">デデデン</button></span>
     </div>
+    <a class="xbtn" href="https://x.com/search?q=from%3AJRE_F_Joban%20OR%20from%3AJRE_F_Tokaido%20OR%20from%3AJRE_F_Sobu%20OR%20from%3AC_line_info&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>JR東日本・千代田線</small></a>
     <div class="list" id="kList" style="margin-top:12px"></div>
   </section>
 
@@ -86,6 +90,7 @@
       <div class="opt"><span>乗り換えは2分以上</span>
         <div class="seg" role="group"><button data-opt="min2" data-val="0" aria-pressed="true">いいえ</button><button data-opt="min2" data-val="1" aria-pressed="false">はい</button></div></div>
     </div>
+    <a class="xbtn" href="https://x.com/search?q=from%3AJRE_F_Joban%20OR%20from%3AJRE_F_Tokaido%20OR%20from%3AJRE_F_Sobu%20OR%20from%3AC_line_info&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>JR東日本・千代田線</small></a>
     <div class="list" id="sList" style="margin-top:8px"></div>
   </section>
 
@@ -99,6 +104,7 @@
         <option value="keikyu">新橋・京急川崎・横浜方面</option>
       </select></label>
     </div>
+    <a class="xbtn" href="https://x.com/search?q=from%3Akeiseirailway%20OR%20from%3Akeikyu_official&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>京成・京急</small></a>
     <div class="list" id="aList" style="margin-top:8px"></div>
   </section>
 
@@ -117,6 +123,7 @@
         <option value="yokohama">横浜</option>
       </select></label>
     </div>
+    <a class="xbtn" href="https://x.com/search?q=from%3Akeiseirailway%20OR%20from%3Akeikyu_official&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>京成・京急</small></a>
     <div class="list" id="hList" style="margin-top:8px"></div>
   </section>
 
@@ -142,6 +149,7 @@
       <div class="opt"><span>乗り換えは2分以上</span>
         <div class="seg" role="group"><button data-opt="min2" data-val="0" aria-pressed="true">いいえ</button><button data-opt="min2" data-val="1" aria-pressed="false">はい</button></div></div>
     </div>
+    <a class="xbtn" href="https://x.com/search?q=from%3AJRE_F_Joban%20OR%20from%3AJRE_F_Tokaido%20OR%20from%3AJRE_F_Sobu%20OR%20from%3AC_line_info&amp;f=live" target="_blank" rel="noopener noreferrer"><b><span class="nb">遅れの情報を</span> <span class="nb">X で見る</span></b><small>JR東日本・千代田線</small></a>
     <div class="list" id="hsList" style="margin-top:8px"></div>
   </section>
 
@@ -176,6 +184,7 @@
     <summary>このページについて</summary>
     <ul>
       <li>時刻はすべて<b>時刻表どおり</b>。遅れや運休は反映してへん。</li>
+      <li>遅れが出ているかどうかは、一覧の上の「遅れの情報を X で見る」で見る。押すと X（旧Twitter）が開いて、鉄道会社の公式の運行情報アカウントの投稿をさがす画面が出る（X にログインしていることが要る）。「行き」「帰り 品川・東京から」「子豚ダッシュ」では、JR東日本（常磐方面・東海道方面・総武方面）と東京メトロ千代田線。「青砥経由」では、京成と京急。各社が知らせるのは、JR東日本は30分以上、千代田線は5分以上、京成はおおむね15分以上、京急は10分以上の遅れ。都営浅草線の分は入れてへん。</li>
       <li>「乗り換えに使える時間」は、前の電車が着いてから次が出るまでの分数（この時間内に移動する）。計算の最低は2分、北千住の常磐線⇄千代田線と松戸の快速→各停はダッシュで1分、綾瀬の始発は同じホームか向かいのホームなので0分。最低分数ちょうどなら「ギリギリ」。使える時間が5分以内のときは「○分発に間に合わへんかったら次は何分」も出す（綾瀬は出さない）。</li>
       <li>「推定」が付いた松戸着は推定（快速は公式ページに着時刻が載ってへん）。</li>
       <li>行き先の着時刻は、綾瀬発車からの平日昼の所要分で出した目安（±1分、朝夕は1〜2分延びることあり）。</li>

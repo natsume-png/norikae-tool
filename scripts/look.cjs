@@ -101,7 +101,7 @@ async function overflow() {
         const out = [];
         const de = document.documentElement;
         if (de.scrollWidth > de.clientWidth) out.push(`ページ全体 ${de.scrollWidth}>${de.clientWidth}`);
-        for (const el of document.querySelectorAll(".card,.gtt,.opts,.opt,.medal-box,.tabs button,.seg,.ctrl,details,.gtt table,.gtt-btn,header,.route,.leg,.same-item,.chon")) {
+        for (const el of document.querySelectorAll(".card,.gtt,.opts,.opt,.medal-box,.tabs button,.seg,.ctrl,details,.gtt table,.gtt-btn,header,.route,.leg,.same-item,.chon,.xbtn")) {
           if (!el.offsetParent) continue;
           const rc = el.getBoundingClientRect();
           if (rc.right > de.clientWidth + 0.5 || rc.left < -0.5) out.push(`${el.className || el.tagName} が画面の外 ${Math.round(rc.left)}..${Math.round(rc.right)}`);

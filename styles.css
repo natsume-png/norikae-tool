@@ -80,7 +80,7 @@ h1::after{content:"";position:absolute;right:-8px;top:-7px;width:13px;height:13p
 .tabs button.kq[aria-selected="true"]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--chiyoda)}
 .tabs button.kq .kq-name{display:block;margin:0 -8px 5px;padding:0 8px 4px;border-bottom:4px solid #fff}
 .tabs button.kq small,.tabs button.kq[aria-selected="true"] small{color:#fff;font-weight:700}
-.tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active{transform:translateY(1px)}
+.tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active,.xbtn:active{transform:translateY(1px)}
 /* 子豚ダッシュの2つは絵のボタン。2枚とも縦横比 16:10 にそろえ、絵の余白に縁取り文字を重ねる（絵と文字の位置は前のまま） */
 .tabs button.pic{position:relative;padding:0;min-height:0;aspect-ratio:16/10;overflow:hidden;border:0;background:#2a3140;container-type:inline-size;box-shadow:0 2px 0 rgba(122,96,48,.22)}
 .tabs button.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
@@ -98,7 +98,13 @@ h1::after{content:"";position:absolute;right:-8px;top:-7px;width:13px;height:13p
 input[type=time],select{font:inherit;font-size:20px;font-weight:800;padding:10px 12px;min-height:48px;border-radius:16px;border:1.5px solid var(--line);background-color:var(--card);color:var(--ink);font-variant-numeric:tabular-nums;box-shadow:var(--sh)}
 select{font-size:18px;font-weight:700;max-width:100%;-webkit-appearance:none;appearance:none;padding-right:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E %3Cpath d='M2 2l6 6 6-6' fill='none' stroke='%23418430' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:15px auto}
 .now{font:inherit;font-size:16px;font-weight:800;padding:10px 18px;min-height:48px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:var(--sh)}
-button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #7bb661;outline-offset:2px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.xbtn:focus-visible{outline:3px solid #7bb661;outline-offset:2px}
+/* 「遅れの情報を X で見る」（夏目さん 2026-12-11：「ClaudeがXを読むのでなく、ユーザーにXを読ませればいい」）。一覧のすぐ上に置く。
+   押すと X（旧Twitter）が開く（アプリの外へ出る）ので、ボタン（button）ではなくリンク（a）にしてある。見た目は「今」と同じ白い丸いボタン。
+   左に言葉、右にどの会社の分か（小さい文字）。横幅が足りない画面では、会社の名前が次の行へ回る */
+.xbtn{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 10px;margin-top:10px;padding:6px 16px;min-height:48px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;box-shadow:var(--sh);-webkit-tap-highlight-color:transparent}
+.xbtn b{font-size:15px;font-weight:800;line-height:1.45}
+.xbtn small{font-size:12px;font-weight:700;line-height:1.45;color:var(--sub);margin-left:auto}
 .list{display:flex;flex-direction:column;gap:10px}
 /* 候補のカード。いちばん上（いちばん早く着く）のカードは、若葉色のふちと、やわらかい影 */
 .card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--sh)}
@@ -172,7 +178,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 @keyframes kiai{0%,100%{transform:scale(1)}35%{transform:scale(1.05)}}
 @media (prefers-reduced-motion: reduce){.dededen-show.go img{animation:sayonara .3s reverse both}.dededen-show.go .dd-yure,.dededen-show.go::after{animation:none}
   .dededen-show.maki img{animation:sayonara .3s reverse both}.dededen-show.maki .dd-yure,.dededen-show.maki .dd-yure::before{animation:none}
-  .tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active{transform:none}}
+  .tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active,.xbtn:active{transform:none}}
 /* 時刻の列は 3.55em（約46px）。丸い文字の「19:00」が約45.6pxあるので、前の 3.2em（約41.6px）では時刻が列からはみ出して、
    うしろの文とのすき間が4pxしか無かった（夏目さんのパソコンの画面の写真 2026-12-09 23:56 で気づいた）。
    列を広げたぶん、列のあいだを8pxから6pxにして、文の折り返しが前と変わらないようにしてある */

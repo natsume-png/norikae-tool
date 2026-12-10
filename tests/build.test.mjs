@@ -194,6 +194,32 @@ test("いちばん下の絵と動画：画面が読み込むファイルがあ�
   assert.ok(head.indexOf("moov") > 0 && (head.indexOf("mdat") < 0 || head.indexOf("moov") < head.indexOf("mdat")), "moov が mdat より後ろ");
 });
 
+test("遅れの情報を X で見るボタン：6つのタブの一覧のすぐ上にあり、決めた公式アカウントの投稿だけを新しい順でさがす行き先になっている", () => {
+  // 夏目さん 2026-12-11：「ClaudeがXを読むのでなく、ユーザーにXを読ませればいい」。アプリは X を読まない（リンクを開くだけ）。
+  // アカウントの名前は、2026-12-10〜11 に各社のページと X のプロフィールで確かめたもの（CLAUDE.md）
+  const html = readFileSync(join(root, "index.html"), "utf8");
+  const JR = ["JRE_F_Joban", "JRE_F_Tokaido", "JRE_F_Sobu", "C_line_info"], KQ = ["keiseirailway", "keikyu_official"];
+  const want = { pIki: JR, pKaeri: JR, pShimbashi: JR, pHomeShimbashi: JR, pAoto: KQ, pHome: KQ };
+  for (const [id, accounts] of Object.entries(want)) {
+    const sec = html.match(new RegExp(`<section id="${id}"[\\s\\S]*?</section>`))[0];
+    const links = sec.match(/<a class="xbtn"[^>]*>/g) || [];
+    assert.equal(links.length, 1, `${id} のボタンの数`);
+    // ボタンのすぐ次が一覧（一覧のすぐ上に置く）
+    assert.match(sec, /<a class="xbtn"[^>]*>.*<\/a>\s*<div class="list"/, `${id}：ボタンのすぐ下が一覧になっていない`);
+    const href = links[0].match(/href="([^"]+)"/)[1].replace(/&amp;/g, "&");
+    const u = new URL(href);
+    assert.equal(u.origin + u.pathname, "https://x.com/search", id);
+    assert.equal(u.searchParams.get("f"), "live", `${id}：新しい順（f=live）になっていない`);
+    assert.equal(u.searchParams.get("q"), accounts.map(a => "from:" + a).join(" OR "), id);
+    // 別のアプリを開くリンクなので、もとの画面の情報を渡さない
+    assert.ok(links[0].includes('target="_blank"') && links[0].includes('rel="noopener noreferrer"'), links[0]);
+  }
+  // アプリは X からデータを取らない（読むのは使う人）。X や Twitter のサーバーへ fetch するコードが無いこと
+  for (const f of ["app.js", "engine.js", "sw.template.js"]) {
+    assert.ok(!/(x\.com|twitter\.com|twimg\.com)/.test(readFileSync(join(root, f), "utf8")), `${f} に X のアドレスがある`);
+  }
+});
+
 test("画面の言葉：丸い文字のフォントに、画面のファイル（index.html・app.js・engine.js）の文字が全部入っている", () => {
   // 入っていない文字があっても表示は崩れない（その文字だけ端末の文字で出る）が、画面の言葉を書きかえたのに
   // フォントを作り直し忘れた、を防ぐ。落ちたら python3 scripts/make-fonts.py を動かす。
