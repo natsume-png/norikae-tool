@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "title": "京急久里浜線：終点の1つ手前の駅を出てから、終点に着くまでの分（目安）",
+  "sources": [
+   {
+    "name": "駅探 三崎口駅 京急久里浜線 泉岳寺方面",
+    "url": "https://ekitan.com/timetable/railway/line-station/679-8/d1",
+    "version": "2026-12-10 表示分（平日ダイヤ）"
+   },
+   {
+    "name": "駅探 三浦海岸駅 京急久里浜線 泉岳寺方面",
+    "url": "https://ekitan.com/timetable/railway/line-station/679-7/d1",
+    "version": "2026-12-10 表示分（平日ダイヤ）"
+   },
+   {
+    "name": "駅探 京急久里浜駅 京急久里浜線 泉岳寺方面",
+    "url": "https://ekitan.com/timetable/railway/line-station/679-3/d1",
+    "version": "2026-12-10 表示分（平日ダイヤ）"
+   },
+   {
+    "name": "駅探 北久里浜駅 京急久里浜線 泉岳寺方面",
+    "url": "https://ekitan.com/timetable/railway/line-station/679-2/d1",
+    "version": "2026-12-10 表示分（平日ダイヤ）"
+   }
+  ],
+  "imported": "2026-12-10",
+  "note": "ends[終点の駅] = { from: 1つ手前の駅, minutes: 目安の分, samples: くらべた電車の本数, counts: 分ごとの本数 }。上りの時刻表で「終点を出る時刻」と「1つ手前の駅を出る時刻」の差を同じ列車番号どうしで数え、いちばん多かった分を minutes にした。終点に着く時刻の目安＝下りで1つ手前の駅を出る時刻＋minutes。"
+ },
+ "ends": {
+  "三崎口": {
+   "from": "三浦海岸",
+   "minutes": 2,
+   "samples": 85,
+   "counts": {
+    "2": 49,
+    "3": 36
+   },
+   "dayKind": "weekday"
+  },
+  "京急久里浜": {
+   "from": "北久里浜",
+   "minutes": 3,
+   "samples": 117,
+   "counts": {
+    "2": 8,
+    "3": 109
+   },
+   "dayKind": "weekday"
+  }
+ }
+}

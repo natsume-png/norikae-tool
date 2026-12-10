@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "jr": {
   "siteVersion": "2612",
   "dataVersions": [
@@ -172,12 +172,35 @@
   {
    "name": "toei-asakusa-nihombashi-nishimagome",
    "dayKind": "weekday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-shinagawa-down",
    "dayKind": "weekday",
+   "status": "同じ"
+  },
+  {
+   "name": "keikyu-yokohama-down",
+   "dayKind": "weekday",
    "status": "新しい曜日種別（data に無い）"
+  },
+  {
+   "name": "keikyu-yokohama-up",
+   "dayKind": "weekday",
+   "status": "新しい曜日種別（data に無い）"
+  },
+  {
+   "name": "toei-asakusa-nihombashi-oshiage",
+   "dayKind": "weekday",
+   "status": "新しい曜日種別（data に無い）"
+  },
+  {
+   "name": "keikyu-kurihama-kitakurihama-down",
+   "error": "路線 kurihama のコードが分からへん。「コード-8」のページの駅の名前が「三崎口」になるコードを探したが、候補には無かった（251-8＝駅の名前なし、252-8＝駅の名前なし、253-8＝駅の名前なし、249-8＝七里ケ浜、248-8＝丸山(埼玉)、247-8＝長後、246-8＝梅ケ丘、255-8＝京成千葉、256-8＝駅の名前なし、257-8＝駅の名前なし）。LINE_PROBE の candidates に足すか、scripts/ekitan-lines.json に {\"kurihama\": {\"code\": \"番号\"}} と書く"
+  },
+  {
+   "name": "keikyu-kurihama-miurakaigan-down",
+   "error": "路線 kurihama のコードが分からへん。「コード-8」のページの駅の名前が「三崎口」になるコードを探したが、候補には無かった（251-8＝駅の名前なし、252-8＝駅の名前なし、253-8＝駅の名前なし、249-8＝七里ケ浜、248-8＝丸山(埼玉)、247-8＝長後、246-8＝梅ケ丘、255-8＝京成千葉、256-8＝駅の名前なし、257-8＝駅の名前なし）。LINE_PROBE の candidates に足すか、scripts/ekitan-lines.json に {\"kurihama\": {\"code\": \"番号\"}} と書く"
   }
  ],
  "bus": [
