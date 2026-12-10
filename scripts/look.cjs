@@ -61,7 +61,10 @@ const SCREENS = [
   ["09-kobuta-kaeri-min2", "2026-12-09T19:12:20+09:00", "homeShimbashi", ['#pHomeShimbashi [data-opt="min2"][data-val="1"]', "#pHomeShimbashi .medal-box summary"]],
   ["10-about", PM, "iki", [".wrap > details:nth-of-type(1) > summary", ".wrap > details:nth-of-type(2) > summary"]],
   ["11-holiday", HOLIDAY, "homeShimbashi", []],
-  ["12-aoto-kawasaki", "2026-12-10T06:57:20+09:00", "aoto", ["SELECT:#aDest=kawasaki"]],   // 青砥始発で京急川崎まで1本の電車だけ（夏目さん 2026-12-10）
+  ["12-aoto-keikyu", "2026-12-10T06:57:20+09:00", "aoto", ["SELECT:#aDest=keikyu"]],   // 青砥経由 行き「新橋・京急川崎・横浜方面」：青砥始発で京急川崎まで1本の電車だけ（夏目さん 2026-12-10）
+  ["13-aoto-narita", "2026-12-10T06:57:20+09:00", "aoto", ["SELECT:#aDest=narita"]],   // 青砥経由 行き「成田空港方面」：2つのターミナルに着く時刻
+  ["14-home-yokohama", PM, "home", ["SELECT:#hFrom=yokohama"]],                        // 青砥経由 帰り：横浜から
+  ["15-home-nihombashi", PM, "home", ["SELECT:#hFrom=nihombashi"]],                    // 青砥経由 帰り：日本橋から
 ];
 
 async function shots(out, width, scheme) {
@@ -83,10 +86,11 @@ async function overflow() {
   let bad = 0;
   const cases = [
     [AM, "iki", []], [HOLIDAY, "iki", []], [HOLIDAY, "homeShimbashi", []], [HOLIDAY, "kaeri", []],
-    [AM, "shimbashi", ["#sTTBtn"]], [AM, "aoto", []], [AM, "aoto", ["SELECT:#aDest=kawasaki"]], ["2026-12-10T19:00:20+09:00", "aoto", ["SELECT:#aDest=kawasaki"]],
+    [AM, "shimbashi", ["#sTTBtn"]], [AM, "aoto", []], [AM, "aoto", ["SELECT:#aDest=keikyu"]], ["2026-12-10T19:00:20+09:00", "aoto", ["SELECT:#aDest=keikyu"]], [AM, "aoto", ["SELECT:#aDest=narita"]],
     [PM, "kaeri", []], [PM, "kaeri", ["#kFromTokyo", "#kModeFast"]], [PM, "kaeri", ["#kFromTokyo"]],
     ["2026-12-09T19:12:20+09:00", "homeShimbashi", ["#hsTTBtn", '#pHomeShimbashi [data-opt="min2"][data-val="1"]', '#pHomeShimbashi [data-opt="bus"][data-val="1"]', '#pHomeShimbashi [data-opt="metro"][data-val="1"]', '#pHomeShimbashi [data-opt="nishi"][data-val="1"]']],
-    [PM, "home", []], [PM, "home", ["SELECT:#hFrom=narita2"]],
+    [PM, "home", []], [PM, "home", ["SELECT:#hFrom=narita2"]], [PM, "home", ["SELECT:#hFrom=narita1"]], [PM, "home", ["SELECT:#hFrom=nihombashi"]], [PM, "home", ["SELECT:#hFrom=shimbashi"]],
+    [PM, "home", ["SELECT:#hFrom=shinagawa"]], [PM, "home", ["SELECT:#hFrom=kawasaki"]], [PM, "home", ["SELECT:#hFrom=yokohama"]],
     [PM, "iki", [".wrap > details:nth-of-type(1) > summary", ".wrap > details:nth-of-type(2) > summary"]],
   ];
   let seen = null;

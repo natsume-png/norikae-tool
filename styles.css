@@ -71,6 +71,15 @@ h1::after{content:"";position:absolute;right:-8px;top:-7px;width:13px;height:13p
 .tabs button[aria-selected="true"]{background:linear-gradient(180deg,#4d9338,#37762a);border-color:#2f6a24;color:#fff;box-shadow:0 2px 0 #2b6221,0 8px 16px rgba(58,123,44,.28)}
 .tabs small{display:block;font-weight:500;font-size:12px;line-height:1.5;color:#4b683a;text-wrap:balance}
 .tabs button[aria-selected="true"] small{color:#f4fbec;font-weight:700}
+/* 上から3つめの「青砥経由」のボタン（行き・帰り）。夏目さん 2026-12-10 14:50：「あれ、「青砥経由」ボタンにしてくれんか？
+   で、文字背景を京急っぽい赤に白のラインにしてくれ」。京急の電車（赤い車体に白い帯）にならって、赤い地に白い文字、
+   名前の下に白い線を1本、ボタンの左のふちから右のふちまで引く。選んでいる印は、絵のボタン（子豚ダッシュ）と同じ若葉色の輪。
+   赤は、白い小さい文字（12px）をのせても読める濃さ（白との明るさの比 4.7〜5.6） */
+.tabs button.kq,.tabs button.kq[aria-selected="true"]{background:linear-gradient(180deg,#dc2a2f,#c91822);border-color:#a8111a;color:#fff}
+.tabs button.kq{box-shadow:0 2px 0 #a8111a;padding:8px 8px 7px}
+.tabs button.kq[aria-selected="true"]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--chiyoda)}
+.tabs button.kq .kq-name{display:block;margin:0 -8px 5px;padding:0 8px 4px;border-bottom:4px solid #fff}
+.tabs button.kq small,.tabs button.kq[aria-selected="true"] small{color:#fff;font-weight:700}
 .tabs button:active,.now:active,.dededen:active,.wafu:active,.gtt-btn:active{transform:translateY(1px)}
 /* 子豚ダッシュの2つは絵のボタン。2枚とも縦横比 16:10 にそろえ、絵の余白に縁取り文字を重ねる（絵と文字の位置は前のまま） */
 .tabs button.pic{position:relative;padding:0;min-height:0;aspect-ratio:16/10;overflow:hidden;border:0;background:#2a3140;container-type:inline-size;box-shadow:0 2px 0 rgba(122,96,48,.22)}
