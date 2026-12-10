@@ -59,10 +59,9 @@ def check_jr(report):
 def check_ekitan(report):
     changed = False
     details = []
-    for name, (code, d, direction, title) in fetch_ekitan.TARGETS.items():
-        url = f"{fetch_ekitan.BASE}{code}/d{d}"
+    for name in fetch_ekitan.TARGETS:
         try:
-            p = fetch_ekitan.parse(fetch_ekitan.get(url), direction)
+            p, _url, _title = fetch_ekitan.load_target(name)   # 路線のコードを探すところ・駅の名前の確かめも同じにする
         except Exception as e:
             details.append({"name": name, "error": str(e)})
             print(f"[駅探] {name}: 取得できへん（{e}）")

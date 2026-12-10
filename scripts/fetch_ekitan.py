@@ -54,6 +54,17 @@ TARGETS = {
     # 青砥始発の電車が途中の駅に着く時刻（夏目さん 2026-12-10。行き 青砥経由の川崎の画面に出す）。その駅を出る時刻を、着く時刻の代わりに使う
     "toei-asakusa-nihombashi-nishimagome": ("222-12", 1, "西馬込方面", "都営浅草線 日本橋駅 西馬込方面（青砥から来る電車の日本橋発。日本橋に着く時刻の代わり）"),
     "keikyu-shinagawa-down":      ("250-1", 2, "浦賀方面", "京急本線 品川駅 浦賀方面（青砥から来る電車の品川発。品川に着く時刻の代わり）"),
+    # 青砥経由の行き：青砥始発の電車が横浜と終点の駅に着く時刻。青砥経由の帰り：日本橋・横浜から青砥まで1本で行ける電車（夏目さん 2026-12-10 14:50）
+    # 京急本線の番号は、泉岳寺=0、品川=1、京急川崎=14 と数えて 横浜=25
+    "keikyu-yokohama-down":       ("250-25", 2, "浦賀方面", "京急本線 横浜駅 浦賀方面（青砥から来る電車の横浜発。横浜に着く時刻の代わり）"),
+    "keikyu-yokohama-up":         ("250-25", 1, "泉岳寺方面", "京急本線 横浜駅 泉岳寺方面（上り。都営浅草線・京成線直通で青砥へ）"),
+    "toei-asakusa-nihombashi-oshiage": ("222-12", 2, "押上方面", "都営浅草線 日本橋駅 押上方面（京成押上線直通で青砥へ）"),
+    # 終点の駅に着く時刻は、駅の時刻表（出る時刻の表）に載っていない。終点の1つ手前の駅を出る時刻に、
+    # scripts/measure_keikyu_ends.py が測った分（data/keikyu-kurihama-ends.json）を足して目安にする。
+    # 京急久里浜線の路線のコードは分かっていないので「kurihama:番号」と書き、LINE_PROBE の候補から探す
+    # （番号は、堀ノ内=0、新大津=1、北久里浜=2、京急久里浜=3、YRP野比=4、京急長沢=5、津久井浜=6、三浦海岸=7、三崎口=8）
+    "keikyu-kurihama-kitakurihama-down": ("kurihama:2", 2, "三崎口方面", "京急久里浜線 北久里浜駅 三崎口方面（京急久里浜行きが終点に着く時刻の目安＝北久里浜発＋測った分）"),
+    "keikyu-kurihama-miurakaigan-down": ("kurihama:7", 2, "三崎口方面", "京急久里浜線 三浦海岸駅 三崎口方面（三崎口行きが終点に着く時刻の目安＝三浦海岸発＋測った分）"),
 }
 # 駅の名前を確かめる取り込み先（名前 → 駅探のページに出る駅の名前）。
 # 路線駅コードは「その路線の端の駅から数えた番号」（都営浅草線 222：新橋=9、東銀座=10 → 日本橋=12。京急本線 250：品川=1、京急川崎=14）
@@ -61,9 +72,23 @@ TARGETS = {
 EXPECT_STATION = {
     "toei-asakusa-nihombashi-nishimagome": "日本橋(東京)",  # 駅探の駅名は「日本橋(東京)」（ほかの日本橋と区別する印。2026-12-10 確認）
     "keikyu-shinagawa-down": "品川",
+    "keikyu-yokohama-down": "横浜",
+    "keikyu-yokohama-up": "横浜",
+    "toei-asakusa-nihombashi-oshiage": "日本橋(東京)",
+    "keikyu-kurihama-kitakurihama-down": "北久里浜",
+    "keikyu-kurihama-miurakaigan-down": "三浦海岸",
 }
 # うまくいかなくても、ほかの取り込みを止めない取り込み先（足したばかりで、まだ1回も取り込めていないもの）
 SOFT = set(EXPECT_STATION)
+# 路線のコードがまだ分かっていない路線。候補のコードを順に試して、ページに出る駅の名前が合ったものを使う。
+# 分かったコードは scripts/ekitan-lines.json に覚える（次からは試さない。このファイルも commit に入れる）
+LINES_FILE = os.path.join(ROOT, "scripts", "ekitan-lines.json")
+LINE_PROBE = {
+    # 京急久里浜線：「コード-8」のページの駅の名前が「三崎口」なら、そのコード。
+    # 候補は、京急本線（250）と京成本線（254）のあいだの番号から先に試す（京急のほかの線がこのあたりに並んでいると見て）
+    "kurihama": {"index": 8, "station": "三崎口", "candidates": ["251", "252", "253", "249", "248", "247", "246", "255", "256", "257"]},
+}
+_line_error = {}
 # 東京メトロ・都営・京成・京急は土曜と休日が同じダイヤ（土休日ダイヤ）なので、土曜に取っても holiday として保存する
 DAYKIND = {"平日": "weekday", "土曜": "holiday", "休日": "holiday"}
 
@@ -85,14 +110,32 @@ def get(url, retries=3):
     raise RuntimeError(f"取得できへん: {url}: {last}")
 
 
-def parse(page, want_direction):
-    tabs = re.findall(r'<li class="ek-direction_tab[^"]*"[^>]*data-ek-direction_name="([^"]*)"', page)
+def station_of(page):
+    """ページに出ている駅の名前（路線のコードを探すときに使う）。無ければ空"""
+    m = re.search(r'data-ek-station_name="([^"]*)"', page)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def direction_tabs(page):
+    """ページにある方面の名前と、その表（HTML）を、ページに並んでいる順に返す"""
+    tabs = [html.unescape(t) for t in re.findall(r'<li class="ek-direction_tab[^"]*"[^>]*data-ek-direction_name="([^"]*)"', page)]
     tables = re.findall(r'<table class="search-result-data ek-search-result">(.*?)</table>', page, re.S)
     if len(tabs) != len(tables):
         raise RuntimeError(f"方面タブ {len(tabs)} と表 {len(tables)} の数が合わへん")
-    if want_direction not in tabs:
-        raise RuntimeError(f"方面 {want_direction} が見つからへん（{tabs}）")
-    tbl = tables[tabs.index(want_direction)]
+    return tabs, tables
+
+
+def parse(page, want_direction):
+    """want_direction は方面の名前。「A方面|B方面」と書くと、先に見つかったほうを使う（駅探での呼び名が分からないとき用）"""
+    tabs, tables = direction_tabs(page)
+    wants = [w for w in want_direction.split("|") if w in tabs]
+    if not wants:
+        raise RuntimeError(f"方面 {want_direction} が見つからへん（ページにある方面: {tabs}）")
+    want_direction = wants[0]
+    return parse_table(page, tables[tabs.index(want_direction)], want_direction)
+
+
+def parse_table(page, tbl, want_direction):
     day = re.search(r'<th class="select-day">(.*?)</th>', tbl).group(1).strip()
     dm = re.search(r'[?&]dt=(\d{8})', tbl)
     date = dm.group(1) if dm else ""
@@ -126,14 +169,61 @@ def parse(page, want_direction):
     }
 
 
-def fetch_one(name):
+def line_code(alias):
+    """路線のコードを返す。覚えていなければ、候補を順に試して探す（1ページごとに 1.5 秒あける）"""
+    known = {}
+    if os.path.exists(LINES_FILE):
+        with open(LINES_FILE, encoding="utf-8") as f:
+            known = json.load(f)
+    if alias in known:
+        return known[alias]["code"]
+    if alias in _line_error:
+        raise RuntimeError(_line_error[alias])
+    pr = LINE_PROBE[alias]
+    seen = []
+    for c in pr["candidates"]:
+        url = f"{BASE}{c}-{pr['index']}/d1"
+        try:
+            st = station_of(get(url, retries=1))
+        except Exception:
+            st = None
+        seen.append(f"{c}-{pr['index']}＝{'読めへん' if st is None else (st or '駅の名前なし')}")
+        time.sleep(1.5)
+        if st == pr["station"]:
+            known[alias] = {"code": c, "found": datetime.date.today().isoformat(), "how": f"{url} の駅の名前が「{st}」"}
+            with open(LINES_FILE, "w", encoding="utf-8") as f:
+                json.dump(known, f, ensure_ascii=False, indent=1)
+            print(f"  路線 {alias} のコードは {c}（{'、'.join(seen)}）→ scripts/ekitan-lines.json に覚えた")
+            return c
+    _line_error[alias] = (f"路線 {alias} のコードが分からへん。「コード-{pr['index']}」のページの駅の名前が「{pr['station']}」になるコードを探したが、"
+                          f"候補には無かった（{'、'.join(seen)}）。LINE_PROBE の candidates に足すか、scripts/ekitan-lines.json に "
+                          f'{{"{alias}": {{"code": "番号"}}}} と書く')
+    raise RuntimeError(_line_error[alias])
+
+
+def resolve(code):
+    """「kurihama:7」のような書き方を「番号-7」に直す。ふつうの「250-14」はそのまま"""
+    if ":" in code:
+        alias, idx = code.split(":")
+        return f"{line_code(alias)}-{idx}"
+    return code
+
+
+def load_target(name):
+    """取り込み先のページを読んで、(中身, URL, 題名) を返す。駅の名前がちがえば止める（check_updates.py からも使う）"""
     code, d, direction, title = TARGETS[name]
+    code = resolve(code)
     url = f"{BASE}{code}/d{d}"
-    page = get(url)
-    p = parse(page, direction)
+    p = parse(get(url), direction)
     want = EXPECT_STATION.get(name)
     if want and p["station"] != want:
         raise RuntimeError(f"{name}: 駅の名前がちがう（ページは「{p['station']}」、ほしいのは「{want}」）。路線駅コード {code} を確かめること。保存していない")
+    return p, url, title
+
+
+def fetch_one(name):
+    p, url, title = load_target(name)
+    direction = p["direction"]
     fname = f"ekitan-{name}-{p['dayKind']}.json"
     data = {
         "meta": {

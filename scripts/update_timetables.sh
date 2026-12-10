@@ -13,6 +13,9 @@ python3 scripts/fetch_jr_shinagawa.py
 # 列車ごとに番線が変わる駅（北千住の常磐線快速 上り）の各列車の番線。うまくいかなくても、ほかの取り込みは続ける
 python3 scripts/fetch_jr_platforms.py || echo "!! 番線の取り込み（fetch_jr_platforms.py）がうまくいかへんかった。前の data/jr-platforms-*.json のまま"
 python3 scripts/fetch_ekitan.py
+# 京急久里浜線の「終点の1つ手前の駅を出てから、終点に着くまでの分」（青砥経由の行きの画面で、終点の駅に着く時刻の目安に使う）。
+# まだ測っていないときだけ測る。うまくいかなくても、ほかの取り込みは続ける（終点の駅に着く時刻が画面に出ないだけ）
+[ -f data/keikyu-kurihama-ends.json ] || python3 scripts/measure_keikyu_ends.py || echo "!! 京急久里浜線の終点までの分（measure_keikyu_ends.py）が測れへんかった。data/keikyu-kurihama-ends.json は無いまま"
 # 時刻表に新しい文字（新しい行き先の漢字など）が増えていたら、画面の丸い文字のフォントを作り直す。
 # うまくいかなくても続ける（その文字だけ端末の文字で出るだけで、表示は崩れない）。作り直したら fonts/ も commit に入れる
 if ! node -e 'import("./scripts/build-site.mjs").then(m => process.exit(m.missingFontChars(".").length ? 1 : 0))'; then
