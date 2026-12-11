@@ -1,0 +1,1070 @@
+{
+"meta": {
+"title": "京急久里浜線 北久里浜駅 三崎口方面（京急久里浜行きが終点に着く時刻の目安＝北久里浜発＋測った分）　土曜",
+"sources": [
+{
+"name": "駅探 北久里浜駅 京急久里浜線 三崎口方面",
+"url": "https://ekitan.com/timetable/railway/line-station/679-2/d2",
+"version": "2026-12-12 表示分（土曜ダイヤ）"
+}
+],
+"imported": "2026-12-11",
+"dayKind": "holiday",
+"note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
+},
+"station": "北久里浜",
+"line": "京急久里浜線",
+"direction": "三崎口方面",
+"trains": [
+{
+"time": "5:21",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1267-562H",
+"prefix": "",
+"trainNo": "562H"
+},
+{
+"time": "5:43",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1279-566H",
+"prefix": "",
+"trainNo": "566H"
+},
+{
+"time": "6:03",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1285-568H",
+"prefix": "",
+"trainNo": "568H"
+},
+{
+"time": "6:17",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1278-570H",
+"prefix": "",
+"trainNo": "570H"
+},
+{
+"time": "6:41",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1281-572H",
+"prefix": "",
+"trainNo": "572H"
+},
+{
+"time": "7:01",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1287-674H",
+"prefix": "",
+"trainNo": "674H"
+},
+{
+"time": "7:22",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1295-678H",
+"prefix": "",
+"trainNo": "678H"
+},
+{
+"time": "7:41",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1302-656H",
+"prefix": "",
+"trainNo": "656H"
+},
+{
+"time": "7:57",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1310-658H",
+"prefix": "",
+"trainNo": "658H"
+},
+{
+"time": "8:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1316-780H",
+"prefix": "",
+"trainNo": "780H"
+},
+{
+"time": "8:23",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1322-764H",
+"prefix": "",
+"trainNo": "764H"
+},
+{
+"time": "8:34",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1315-682H",
+"prefix": "",
+"trainNo": "682H"
+},
+{
+"time": "8:44",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1331-702C",
+"prefix": "",
+"trainNo": "702C"
+},
+{
+"time": "8:54",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1324-784H",
+"prefix": "",
+"trainNo": "784H"
+},
+{
+"time": "9:04",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1339-804C",
+"prefix": "",
+"trainNo": "804C"
+},
+{
+"time": "9:14",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1332-760H",
+"prefix": "",
+"trainNo": "760H"
+},
+{
+"time": "9:24",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1348-830C",
+"prefix": "",
+"trainNo": "830C"
+},
+{
+"time": "9:35",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1340-750H",
+"prefix": "",
+"trainNo": "750H"
+},
+{
+"time": "9:42",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1354-806A",
+"prefix": "",
+"trainNo": "806A"
+},
+{
+"time": "9:54",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1349-866H",
+"prefix": "",
+"trainNo": "866H"
+},
+{
+"time": "10:03",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1360-908A",
+"prefix": "",
+"trainNo": "908A"
+},
+{
+"time": "10:14",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1355-754H",
+"prefix": "",
+"trainNo": "754H"
+},
+{
+"time": "10:24",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1367-910A",
+"prefix": "",
+"trainNo": "910A"
+},
+{
+"time": "10:35",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1361-836T",
+"prefix": "",
+"trainNo": "836T"
+},
+{
+"time": "10:46",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1364-972H",
+"prefix": "",
+"trainNo": "972H"
+},
+{
+"time": "10:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1375-914A",
+"prefix": "",
+"trainNo": "914A"
+},
+{
+"time": "11:08",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1370-974H",
+"prefix": "",
+"trainNo": "974H"
+},
+{
+"time": "11:15",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1382-1000A",
+"prefix": "",
+"trainNo": "1000A"
+},
+{
+"time": "11:28",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1376-914H",
+"prefix": "",
+"trainNo": "914H"
+},
+{
+"time": "11:35",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1390-1002A",
+"prefix": "",
+"trainNo": "1002A"
+},
+{
+"time": "11:48",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1383-1076H",
+"prefix": "",
+"trainNo": "1076H"
+},
+{
+"time": "11:55",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1398-1004A",
+"prefix": "",
+"trainNo": "1004A"
+},
+{
+"time": "12:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1391-1056H",
+"prefix": "",
+"trainNo": "1056H"
+},
+{
+"time": "12:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1405-1130A",
+"prefix": "",
+"trainNo": "1130A"
+},
+{
+"time": "12:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1399-1080H",
+"prefix": "",
+"trainNo": "1080H"
+},
+{
+"time": "12:34",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1412-1106A",
+"prefix": "",
+"trainNo": "1106A"
+},
+{
+"time": "12:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1406-1182H",
+"prefix": "",
+"trainNo": "1182H"
+},
+{
+"time": "12:54",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1419-1108A",
+"prefix": "",
+"trainNo": "1108A"
+},
+{
+"time": "13:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1413-1184H",
+"prefix": "",
+"trainNo": "1184H"
+},
+{
+"time": "13:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1427-1210A",
+"prefix": "",
+"trainNo": "1210A"
+},
+{
+"time": "13:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1420-1160H",
+"prefix": "",
+"trainNo": "1160H"
+},
+{
+"time": "13:34",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1434-1212A",
+"prefix": "",
+"trainNo": "1212A"
+},
+{
+"time": "13:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1428-1250H",
+"prefix": "",
+"trainNo": "1250H"
+},
+{
+"time": "13:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1441-1214A",
+"prefix": "",
+"trainNo": "1214A"
+},
+{
+"time": "14:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1435-1266H",
+"prefix": "",
+"trainNo": "1266H"
+},
+{
+"time": "14:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1449-1300A",
+"prefix": "",
+"trainNo": "1300A"
+},
+{
+"time": "14:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1442-1254H",
+"prefix": "",
+"trainNo": "1254H"
+},
+{
+"time": "14:34",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1456-1302A",
+"prefix": "",
+"trainNo": "1302A"
+},
+{
+"time": "14:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1450-1336T",
+"prefix": "",
+"trainNo": "1336T"
+},
+{
+"time": "14:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1463-1304A",
+"prefix": "",
+"trainNo": "1304A"
+},
+{
+"time": "15:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1457-1324H",
+"prefix": "",
+"trainNo": "1324H"
+},
+{
+"time": "15:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1470-1430A",
+"prefix": "",
+"trainNo": "1430A"
+},
+{
+"time": "15:27",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1464-1374H",
+"prefix": "",
+"trainNo": "1374H"
+},
+{
+"time": "15:34",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1477-1406A",
+"prefix": "",
+"trainNo": "1406A"
+},
+{
+"time": "15:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1471-1414H",
+"prefix": "",
+"trainNo": "1414H"
+},
+{
+"time": "15:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1484-1408A",
+"prefix": "",
+"trainNo": "1408A"
+},
+{
+"time": "16:07",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1478-1476H",
+"prefix": "",
+"trainNo": "1476H"
+},
+{
+"time": "16:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1491-1510A",
+"prefix": "",
+"trainNo": "1510A"
+},
+{
+"time": "16:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1485-1456H",
+"prefix": "",
+"trainNo": "1456H"
+},
+{
+"time": "16:34",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1499-1512A",
+"prefix": "",
+"trainNo": "1512A"
+},
+{
+"time": "16:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1492-1580H",
+"prefix": "",
+"trainNo": "1580H"
+},
+{
+"time": "16:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1506-1514A",
+"prefix": "",
+"trainNo": "1514A"
+},
+{
+"time": "17:07",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1500-1582H",
+"prefix": "",
+"trainNo": "1582H"
+},
+{
+"time": "17:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1514-1600A",
+"prefix": "",
+"trainNo": "1600A"
+},
+{
+"time": "17:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1507-1584H",
+"prefix": "",
+"trainNo": "1584H"
+},
+{
+"time": "17:34",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1521-1602A",
+"prefix": "",
+"trainNo": "1602A"
+},
+{
+"time": "17:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1515-1660H",
+"prefix": "",
+"trainNo": "1660H"
+},
+{
+"time": "17:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1528-1604A",
+"prefix": "",
+"trainNo": "1604A"
+},
+{
+"time": "18:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1522-1650H",
+"prefix": "",
+"trainNo": "1650H"
+},
+{
+"time": "18:14",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1536-1730A",
+"prefix": "",
+"trainNo": "1730A"
+},
+{
+"time": "18:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1529-1666H",
+"prefix": "",
+"trainNo": "1666H"
+},
+{
+"time": "18:34",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1543-1706A",
+"prefix": "",
+"trainNo": "1706A"
+},
+{
+"time": "18:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1537-1754H",
+"prefix": "",
+"trainNo": "1754H"
+},
+{
+"time": "18:54",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1551-1708A",
+"prefix": "",
+"trainNo": "1708A"
+},
+{
+"time": "19:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1544-1736T",
+"prefix": "",
+"trainNo": "1736T"
+},
+{
+"time": "19:14",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1558-1810A",
+"prefix": "",
+"trainNo": "1810A"
+},
+{
+"time": "19:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1552-1724H",
+"prefix": "",
+"trainNo": "1724H"
+},
+{
+"time": "19:34",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1565-1812A",
+"prefix": "",
+"trainNo": "1812A"
+},
+{
+"time": "19:47",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1559-1874H",
+"prefix": "",
+"trainNo": "1874H"
+},
+{
+"time": "19:54",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1572-1814A",
+"prefix": "",
+"trainNo": "1814A"
+},
+{
+"time": "20:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1566-1814H",
+"prefix": "",
+"trainNo": "1814H"
+},
+{
+"time": "20:17",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1579-1900C",
+"prefix": "",
+"trainNo": "1900C"
+},
+{
+"time": "20:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1570-1820H",
+"prefix": "",
+"trainNo": "1820H"
+},
+{
+"time": "20:37",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1586-1926H",
+"prefix": "",
+"trainNo": "1926H"
+},
+{
+"time": "20:47",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1580-1956H",
+"prefix": "",
+"trainNo": "1956H"
+},
+{
+"time": "20:57",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1593-1904C",
+"prefix": "",
+"trainNo": "1904C"
+},
+{
+"time": "21:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1587-1980H",
+"prefix": "",
+"trainNo": "1980H"
+},
+{
+"time": "21:17",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1599-2050H",
+"prefix": "",
+"trainNo": "2050H"
+},
+{
+"time": "21:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1594-1988K",
+"prefix": "",
+"trainNo": "1988K"
+},
+{
+"time": "21:37",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1606-2066H",
+"prefix": "",
+"trainNo": "2066H"
+},
+{
+"time": "21:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1600-2084H",
+"prefix": "",
+"trainNo": "2084H"
+},
+{
+"time": "21:57",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1613-2054H",
+"prefix": "",
+"trainNo": "2054H"
+},
+{
+"time": "22:07",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1607-2060H",
+"prefix": "",
+"trainNo": "2060H"
+},
+{
+"time": "22:17",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1619-2174H",
+"prefix": "",
+"trainNo": "2174H"
+},
+{
+"time": "22:27",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1624-2158H",
+"prefix": "",
+"trainNo": "2158H"
+},
+{
+"time": "22:37",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1626-2124H",
+"prefix": "",
+"trainNo": "2124H"
+},
+{
+"time": "22:46",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1631-2114C",
+"prefix": "",
+"trainNo": "2114C"
+},
+{
+"time": "22:56",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1622-2130H",
+"prefix": "",
+"trainNo": "2130H"
+},
+{
+"time": "23:06",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1637-2214H",
+"prefix": "",
+"trainNo": "2214H"
+},
+{
+"time": "23:18",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "830100-1633-2128H",
+"prefix": "",
+"trainNo": "2128H"
+},
+{
+"time": "23:31",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1649-2226H",
+"prefix": "",
+"trainNo": "2226H"
+},
+{
+"time": "23:45",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "830100-1642-2286H",
+"prefix": "",
+"trainNo": "2286H"
+},
+{
+"time": "0:01",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1650-2222H",
+"prefix": "",
+"trainNo": "2222H"
+},
+{
+"time": "0:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "830100-1652-2176H",
+"prefix": "",
+"trainNo": "2176H"
+},
+{
+"time": "0:29",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "830100-1665-2368H",
+"prefix": "",
+"trainNo": "2368H"
+}
+]
+}

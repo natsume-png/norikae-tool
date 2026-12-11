@@ -1,0 +1,2730 @@
+{
+"meta": {
+"title": "京急本線 横浜駅 浦賀方面（青砥から来る電車の横浜発。横浜に着く時刻の代わり）　土曜",
+"sources": [
+{
+"name": "駅探 横浜駅 京急本線 浦賀方面",
+"url": "https://ekitan.com/timetable/railway/line-station/250-25/d2",
+"version": "2026-12-12 表示分（土曜ダイヤ）"
+}
+],
+"imported": "2026-12-11",
+"dayKind": "holiday",
+"note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
+},
+"station": "横浜",
+"line": "京急本線",
+"direction": "浦賀方面",
+"trains": [
+{
+"time": "5:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1265-532",
+"prefix": "",
+"trainNo": "532"
+},
+{
+"time": "5:20",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1264-536",
+"prefix": "",
+"trainNo": "536"
+},
+{
+"time": "5:35",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1275-538",
+"prefix": "",
+"trainNo": "538"
+},
+{
+"time": "5:42",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1278-570H",
+"prefix": "",
+"trainNo": "570H"
+},
+{
+"time": "5:49",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1266-540R45",
+"prefix": "",
+"trainNo": "540R45"
+},
+{
+"time": "6:00",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1273-500",
+"prefix": "",
+"trainNo": "500"
+},
+{
+"time": "6:06",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1281-572H",
+"prefix": "",
+"trainNo": "572H"
+},
+{
+"time": "6:15",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1289-644",
+"prefix": "",
+"trainNo": "644"
+},
+{
+"time": "6:26",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1287-674H",
+"prefix": "",
+"trainNo": "674H"
+},
+{
+"time": "6:29",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1277-502",
+"prefix": "",
+"trainNo": "502"
+},
+{
+"time": "6:36",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1678-602D",
+"prefix": "",
+"trainNo": "602D"
+},
+{
+"time": "6:40",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1292-650R49",
+"prefix": "",
+"trainNo": "650R49"
+},
+{
+"time": "6:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1295-678H",
+"prefix": "",
+"trainNo": "678H"
+},
+{
+"time": "6:50",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1283-504",
+"prefix": "",
+"trainNo": "504"
+},
+{
+"time": "6:59",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1290-608",
+"prefix": "",
+"trainNo": "608"
+},
+{
+"time": "7:06",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1302-656H",
+"prefix": "",
+"trainNo": "656H"
+},
+{
+"time": "7:11",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1308-652",
+"prefix": "",
+"trainNo": "652"
+},
+{
+"time": "7:16",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1683-752D",
+"prefix": "",
+"trainNo": "752D"
+},
+{
+"time": "7:21",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1310-658H",
+"prefix": "",
+"trainNo": "658H"
+},
+{
+"time": "7:24",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1296-606",
+"prefix": "",
+"trainNo": "606"
+},
+{
+"time": "7:32",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1325-756",
+"prefix": "",
+"trainNo": "756"
+},
+{
+"time": "7:35",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1316-780H",
+"prefix": "",
+"trainNo": "780H"
+},
+{
+"time": "7:39",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1686-728D",
+"prefix": "",
+"trainNo": "728D"
+},
+{
+"time": "7:44",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1300-610",
+"prefix": "",
+"trainNo": "610"
+},
+{
+"time": "7:48",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1322-764H",
+"prefix": "",
+"trainNo": "764H"
+},
+{
+"time": "7:53",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1689-734DX",
+"prefix": "",
+"trainNo": "734DX"
+},
+{
+"time": "7:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1305-612",
+"prefix": "",
+"trainNo": "612"
+},
+{
+"time": "7:59",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1315-682H",
+"prefix": "",
+"trainNo": "682H"
+},
+{
+"time": "8:03",
+"type": "急行",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1791-700DX",
+"prefix": "",
+"trainNo": "700DX"
+},
+{
+"time": "8:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1311-614",
+"prefix": "",
+"trainNo": "614"
+},
+{
+"time": "8:09",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1331-702C",
+"prefix": "",
+"trainNo": "702C"
+},
+{
+"time": "8:13",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1692-730DX",
+"prefix": "",
+"trainNo": "730DX"
+},
+{
+"time": "8:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1313-716",
+"prefix": "",
+"trainNo": "716"
+},
+{
+"time": "8:19",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1324-784H",
+"prefix": "",
+"trainNo": "784H"
+},
+{
+"time": "8:23",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1694-820D",
+"prefix": "",
+"trainNo": "820D"
+},
+{
+"time": "8:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1319-718",
+"prefix": "",
+"trainNo": "718"
+},
+{
+"time": "8:29",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1339-804C",
+"prefix": "",
+"trainNo": "804C"
+},
+{
+"time": "8:33",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1696-822D",
+"prefix": "",
+"trainNo": "822D"
+},
+{
+"time": "8:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1326-720",
+"prefix": "",
+"trainNo": "720"
+},
+{
+"time": "8:39",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1332-760H",
+"prefix": "",
+"trainNo": "760H"
+},
+{
+"time": "8:43",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1698-802D",
+"prefix": "",
+"trainNo": "802D"
+},
+{
+"time": "8:46",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1792-722",
+"prefix": "",
+"trainNo": "722"
+},
+{
+"time": "8:49",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1348-830C",
+"prefix": "",
+"trainNo": "830C"
+},
+{
+"time": "8:53",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1700-824DX",
+"prefix": "",
+"trainNo": "824DX"
+},
+{
+"time": "8:58",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1336-726",
+"prefix": "",
+"trainNo": "726"
+},
+{
+"time": "9:00",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1340-750H",
+"prefix": "",
+"trainNo": "750H"
+},
+{
+"time": "9:05",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1702-804DX",
+"prefix": "",
+"trainNo": "804DX"
+},
+{
+"time": "9:09",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1354-806A",
+"prefix": "",
+"trainNo": "806A"
+},
+{
+"time": "9:11",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1341-828",
+"prefix": "",
+"trainNo": "828"
+},
+{
+"time": "9:16",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1704-826DX",
+"prefix": "",
+"trainNo": "826DX"
+},
+{
+"time": "9:20",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1349-866H",
+"prefix": "",
+"trainNo": "866H"
+},
+{
+"time": "9:23",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1344-830",
+"prefix": "",
+"trainNo": "830"
+},
+{
+"time": "9:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1705-906D",
+"prefix": "",
+"trainNo": "906D"
+},
+{
+"time": "9:29",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1360-908A",
+"prefix": "",
+"trainNo": "908A"
+},
+{
+"time": "9:32",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1350-832",
+"prefix": "",
+"trainNo": "832"
+},
+{
+"time": "9:36",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1707-952D",
+"prefix": "",
+"trainNo": "952D"
+},
+{
+"time": "9:40",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1355-754H",
+"prefix": "",
+"trainNo": "754H"
+},
+{
+"time": "9:43",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1352-834",
+"prefix": "",
+"trainNo": "834"
+},
+{
+"time": "9:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1708-908D",
+"prefix": "",
+"trainNo": "908D"
+},
+{
+"time": "9:50",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1367-910A",
+"prefix": "",
+"trainNo": "910A"
+},
+{
+"time": "9:53",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1356-836",
+"prefix": "",
+"trainNo": "836"
+},
+{
+"time": "9:57",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1710-928DX",
+"prefix": "",
+"trainNo": "928DX"
+},
+{
+"time": "10:01",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1361-836T",
+"prefix": "",
+"trainNo": "836T"
+},
+{
+"time": "10:05",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1358-938",
+"prefix": "",
+"trainNo": "938"
+},
+{
+"time": "10:12",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1364-972H",
+"prefix": "",
+"trainNo": "972H"
+},
+{
+"time": "10:15",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1362-940",
+"prefix": "",
+"trainNo": "940"
+},
+{
+"time": "10:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1375-914A",
+"prefix": "",
+"trainNo": "914A"
+},
+{
+"time": "10:21",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1365-942",
+"prefix": "",
+"trainNo": "942"
+},
+{
+"time": "10:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1713-1000D",
+"prefix": "",
+"trainNo": "1000D"
+},
+{
+"time": "10:29",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1368-900",
+"prefix": "",
+"trainNo": "900"
+},
+{
+"time": "10:33",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1370-974H",
+"prefix": "",
+"trainNo": "974H"
+},
+{
+"time": "10:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1371-944R46",
+"prefix": "",
+"trainNo": "944R46"
+},
+{
+"time": "10:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1382-1000A",
+"prefix": "",
+"trainNo": "1000A"
+},
+{
+"time": "10:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1715-1016T",
+"prefix": "",
+"trainNo": "1016T"
+},
+{
+"time": "10:49",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1373-946",
+"prefix": "",
+"trainNo": "946"
+},
+{
+"time": "10:53",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1376-914H",
+"prefix": "",
+"trainNo": "914H"
+},
+{
+"time": "10:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1377-1048",
+"prefix": "",
+"trainNo": "1048"
+},
+{
+"time": "11:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1390-1002A",
+"prefix": "",
+"trainNo": "1002A"
+},
+{
+"time": "11:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1717-1002DX",
+"prefix": "",
+"trainNo": "1002DX"
+},
+{
+"time": "11:09",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1379-1002",
+"prefix": "",
+"trainNo": "1002"
+},
+{
+"time": "11:13",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1383-1076H",
+"prefix": "",
+"trainNo": "1076H"
+},
+{
+"time": "11:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1381-1050R50",
+"prefix": "",
+"trainNo": "1050R50"
+},
+{
+"time": "11:20",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1398-1004A",
+"prefix": "",
+"trainNo": "1004A"
+},
+{
+"time": "11:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1719-1104D",
+"prefix": "",
+"trainNo": "1104D"
+},
+{
+"time": "11:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1386-1004",
+"prefix": "",
+"trainNo": "1004"
+},
+{
+"time": "11:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1391-1056H",
+"prefix": "",
+"trainNo": "1056H"
+},
+{
+"time": "11:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1389-1008",
+"prefix": "",
+"trainNo": "1008"
+},
+{
+"time": "11:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1405-1130A",
+"prefix": "",
+"trainNo": "1130A"
+},
+{
+"time": "11:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1721-1106D",
+"prefix": "",
+"trainNo": "1106D"
+},
+{
+"time": "11:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1394-1052",
+"prefix": "",
+"trainNo": "1052"
+},
+{
+"time": "11:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1399-1080H",
+"prefix": "",
+"trainNo": "1080H"
+},
+{
+"time": "11:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1397-1006",
+"prefix": "",
+"trainNo": "1006"
+},
+{
+"time": "11:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1412-1106A",
+"prefix": "",
+"trainNo": "1106A"
+},
+{
+"time": "12:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1723-1108DX",
+"prefix": "",
+"trainNo": "1108DX"
+},
+{
+"time": "12:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1402-1156",
+"prefix": "",
+"trainNo": "1156"
+},
+{
+"time": "12:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1406-1182H",
+"prefix": "",
+"trainNo": "1182H"
+},
+{
+"time": "12:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1404-1158",
+"prefix": "",
+"trainNo": "1158"
+},
+{
+"time": "12:19",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1419-1108A",
+"prefix": "",
+"trainNo": "1108A"
+},
+{
+"time": "12:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1725-1210D",
+"prefix": "",
+"trainNo": "1210D"
+},
+{
+"time": "12:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1409-1110",
+"prefix": "",
+"trainNo": "1110"
+},
+{
+"time": "12:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1413-1184H",
+"prefix": "",
+"trainNo": "1184H"
+},
+{
+"time": "12:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1411-1112",
+"prefix": "",
+"trainNo": "1112"
+},
+{
+"time": "12:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1427-1210A",
+"prefix": "",
+"trainNo": "1210A"
+},
+{
+"time": "12:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1727-1200D",
+"prefix": "",
+"trainNo": "1200D"
+},
+{
+"time": "12:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1416-1114",
+"prefix": "",
+"trainNo": "1114"
+},
+{
+"time": "12:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1420-1160H",
+"prefix": "",
+"trainNo": "1160H"
+},
+{
+"time": "12:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1418-1116",
+"prefix": "",
+"trainNo": "1116"
+},
+{
+"time": "12:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1434-1212A",
+"prefix": "",
+"trainNo": "1212A"
+},
+{
+"time": "13:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1729-1216TX",
+"prefix": "",
+"trainNo": "1216TX"
+},
+{
+"time": "13:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1424-1218",
+"prefix": "",
+"trainNo": "1218"
+},
+{
+"time": "13:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1428-1250H",
+"prefix": "",
+"trainNo": "1250H"
+},
+{
+"time": "13:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1426-1220",
+"prefix": "",
+"trainNo": "1220"
+},
+{
+"time": "13:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1441-1214A",
+"prefix": "",
+"trainNo": "1214A"
+},
+{
+"time": "13:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1731-1302D",
+"prefix": "",
+"trainNo": "1302D"
+},
+{
+"time": "13:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1431-1222",
+"prefix": "",
+"trainNo": "1222"
+},
+{
+"time": "13:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1435-1266H",
+"prefix": "",
+"trainNo": "1266H"
+},
+{
+"time": "13:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1433-1226",
+"prefix": "",
+"trainNo": "1226"
+},
+{
+"time": "13:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1449-1300A",
+"prefix": "",
+"trainNo": "1300A"
+},
+{
+"time": "13:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1733-1304D",
+"prefix": "",
+"trainNo": "1304D"
+},
+{
+"time": "13:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1438-1228",
+"prefix": "",
+"trainNo": "1228"
+},
+{
+"time": "13:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1442-1254H",
+"prefix": "",
+"trainNo": "1254H"
+},
+{
+"time": "13:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1440-1230",
+"prefix": "",
+"trainNo": "1230"
+},
+{
+"time": "13:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1456-1302A",
+"prefix": "",
+"trainNo": "1302A"
+},
+{
+"time": "14:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1735-1306DX",
+"prefix": "",
+"trainNo": "1306DX"
+},
+{
+"time": "14:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1446-1332",
+"prefix": "",
+"trainNo": "1332"
+},
+{
+"time": "14:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1450-1336T",
+"prefix": "",
+"trainNo": "1336T"
+},
+{
+"time": "14:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1448-1334",
+"prefix": "",
+"trainNo": "1334"
+},
+{
+"time": "14:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1463-1304A",
+"prefix": "",
+"trainNo": "1304A"
+},
+{
+"time": "14:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1737-1408D",
+"prefix": "",
+"trainNo": "1408D"
+},
+{
+"time": "14:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1453-1336",
+"prefix": "",
+"trainNo": "1336"
+},
+{
+"time": "14:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1457-1324H",
+"prefix": "",
+"trainNo": "1324H"
+},
+{
+"time": "14:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1455-1354",
+"prefix": "",
+"trainNo": "1354"
+},
+{
+"time": "14:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1470-1430A",
+"prefix": "",
+"trainNo": "1430A"
+},
+{
+"time": "14:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1739-1410D",
+"prefix": "",
+"trainNo": "1410D"
+},
+{
+"time": "14:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1460-1338",
+"prefix": "",
+"trainNo": "1338"
+},
+{
+"time": "14:52",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1464-1374H",
+"prefix": "",
+"trainNo": "1374H"
+},
+{
+"time": "14:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1462-1340",
+"prefix": "",
+"trainNo": "1340"
+},
+{
+"time": "14:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1477-1406A",
+"prefix": "",
+"trainNo": "1406A"
+},
+{
+"time": "15:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1741-1400DX",
+"prefix": "",
+"trainNo": "1400DX"
+},
+{
+"time": "15:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1467-1442",
+"prefix": "",
+"trainNo": "1442"
+},
+{
+"time": "15:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1471-1414H",
+"prefix": "",
+"trainNo": "1414H"
+},
+{
+"time": "15:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1469-1400",
+"prefix": "",
+"trainNo": "1400"
+},
+{
+"time": "15:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1484-1408A",
+"prefix": "",
+"trainNo": "1408A"
+},
+{
+"time": "15:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1743-1516T",
+"prefix": "",
+"trainNo": "1516T"
+},
+{
+"time": "15:28",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1786-1444",
+"prefix": "",
+"trainNo": "1444"
+},
+{
+"time": "15:32",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1478-1476H",
+"prefix": "",
+"trainNo": "1476H"
+},
+{
+"time": "15:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1476-1446",
+"prefix": "",
+"trainNo": "1446"
+},
+{
+"time": "15:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1491-1510A",
+"prefix": "",
+"trainNo": "1510A"
+},
+{
+"time": "15:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1745-1502D",
+"prefix": "",
+"trainNo": "1502D"
+},
+{
+"time": "15:48",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1787-1448",
+"prefix": "",
+"trainNo": "1448"
+},
+{
+"time": "15:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1485-1456H",
+"prefix": "",
+"trainNo": "1456H"
+},
+{
+"time": "15:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1483-1402",
+"prefix": "",
+"trainNo": "1402"
+},
+{
+"time": "15:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1499-1512A",
+"prefix": "",
+"trainNo": "1512A"
+},
+{
+"time": "16:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1747-1504DX",
+"prefix": "",
+"trainNo": "1504DX"
+},
+{
+"time": "16:08",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1788-1550",
+"prefix": "",
+"trainNo": "1550"
+},
+{
+"time": "16:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1492-1580H",
+"prefix": "",
+"trainNo": "1580H"
+},
+{
+"time": "16:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1490-1504",
+"prefix": "",
+"trainNo": "1504"
+},
+{
+"time": "16:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1506-1514A",
+"prefix": "",
+"trainNo": "1514A"
+},
+{
+"time": "16:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1749-1606D",
+"prefix": "",
+"trainNo": "1606D"
+},
+{
+"time": "16:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1495-1508",
+"prefix": "",
+"trainNo": "1508"
+},
+{
+"time": "16:32",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1500-1582H",
+"prefix": "",
+"trainNo": "1582H"
+},
+{
+"time": "16:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1498-1552",
+"prefix": "",
+"trainNo": "1552"
+},
+{
+"time": "16:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1514-1600A",
+"prefix": "",
+"trainNo": "1600A"
+},
+{
+"time": "16:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1751-1608D",
+"prefix": "",
+"trainNo": "1608D"
+},
+{
+"time": "16:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1503-1506",
+"prefix": "",
+"trainNo": "1506"
+},
+{
+"time": "16:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1507-1584H",
+"prefix": "",
+"trainNo": "1584H"
+},
+{
+"time": "16:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1505-1556",
+"prefix": "",
+"trainNo": "1556"
+},
+{
+"time": "16:59",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1521-1602A",
+"prefix": "",
+"trainNo": "1602A"
+},
+{
+"time": "17:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1753-1610DX",
+"prefix": "",
+"trainNo": "1610DX"
+},
+{
+"time": "17:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1510-1658",
+"prefix": "",
+"trainNo": "1658"
+},
+{
+"time": "17:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1515-1660H",
+"prefix": "",
+"trainNo": "1660H"
+},
+{
+"time": "17:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1513-1610",
+"prefix": "",
+"trainNo": "1610"
+},
+{
+"time": "17:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1528-1604A",
+"prefix": "",
+"trainNo": "1604A"
+},
+{
+"time": "17:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1755-1700D",
+"prefix": "",
+"trainNo": "1700D"
+},
+{
+"time": "17:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1518-1612",
+"prefix": "",
+"trainNo": "1612"
+},
+{
+"time": "17:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1522-1650H",
+"prefix": "",
+"trainNo": "1650H"
+},
+{
+"time": "17:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1520-1614",
+"prefix": "",
+"trainNo": "1614"
+},
+{
+"time": "17:39",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1536-1730A",
+"prefix": "",
+"trainNo": "1730A"
+},
+{
+"time": "17:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1757-1716T",
+"prefix": "",
+"trainNo": "1716T"
+},
+{
+"time": "17:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1525-1616",
+"prefix": "",
+"trainNo": "1616"
+},
+{
+"time": "17:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1529-1666H",
+"prefix": "",
+"trainNo": "1666H"
+},
+{
+"time": "17:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1527-1618",
+"prefix": "",
+"trainNo": "1618"
+},
+{
+"time": "17:59",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1543-1706A",
+"prefix": "",
+"trainNo": "1706A"
+},
+{
+"time": "18:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1759-1702DX",
+"prefix": "",
+"trainNo": "1702DX"
+},
+{
+"time": "18:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1532-1720",
+"prefix": "",
+"trainNo": "1720"
+},
+{
+"time": "18:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1537-1754H",
+"prefix": "",
+"trainNo": "1754H"
+},
+{
+"time": "18:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1535-1722",
+"prefix": "",
+"trainNo": "1722"
+},
+{
+"time": "18:19",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1551-1708A",
+"prefix": "",
+"trainNo": "1708A"
+},
+{
+"time": "18:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1761-1804D",
+"prefix": "",
+"trainNo": "1804D"
+},
+{
+"time": "18:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1540-1726",
+"prefix": "",
+"trainNo": "1726"
+},
+{
+"time": "18:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1544-1736T",
+"prefix": "",
+"trainNo": "1736T"
+},
+{
+"time": "18:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1542-1728",
+"prefix": "",
+"trainNo": "1728"
+},
+{
+"time": "18:39",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1558-1810A",
+"prefix": "",
+"trainNo": "1810A"
+},
+{
+"time": "18:46",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1763-1806D",
+"prefix": "",
+"trainNo": "1806D"
+},
+{
+"time": "18:48",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1548-1730",
+"prefix": "",
+"trainNo": "1730"
+},
+{
+"time": "18:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1552-1724H",
+"prefix": "",
+"trainNo": "1724H"
+},
+{
+"time": "18:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1550-1732",
+"prefix": "",
+"trainNo": "1732"
+},
+{
+"time": "18:59",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1565-1812A",
+"prefix": "",
+"trainNo": "1812A"
+},
+{
+"time": "19:06",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1765-1808DX",
+"prefix": "",
+"trainNo": "1808DX"
+},
+{
+"time": "19:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1555-1834",
+"prefix": "",
+"trainNo": "1834"
+},
+{
+"time": "19:12",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1559-1874H",
+"prefix": "",
+"trainNo": "1874H"
+},
+{
+"time": "19:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1557-1836",
+"prefix": "",
+"trainNo": "1836"
+},
+{
+"time": "19:19",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1572-1814A",
+"prefix": "",
+"trainNo": "1814A"
+},
+{
+"time": "19:26",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1767-1910D",
+"prefix": "",
+"trainNo": "1910D"
+},
+{
+"time": "19:28",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1562-1854",
+"prefix": "",
+"trainNo": "1854"
+},
+{
+"time": "19:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1566-1814H",
+"prefix": "",
+"trainNo": "1814H"
+},
+{
+"time": "19:37",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1564-1838",
+"prefix": "",
+"trainNo": "1838"
+},
+{
+"time": "19:42",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1579-1900C",
+"prefix": "",
+"trainNo": "1900C"
+},
+{
+"time": "19:45",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1569-1840",
+"prefix": "",
+"trainNo": "1840"
+},
+{
+"time": "19:48",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1769-1900D",
+"prefix": "",
+"trainNo": "1900D"
+},
+{
+"time": "19:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1570-1820H",
+"prefix": "",
+"trainNo": "1820H"
+},
+{
+"time": "19:55",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1571-1842",
+"prefix": "",
+"trainNo": "1842"
+},
+{
+"time": "20:02",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1586-1926H",
+"prefix": "",
+"trainNo": "1926H"
+},
+{
+"time": "20:05",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1575-1900",
+"prefix": "",
+"trainNo": "1900"
+},
+{
+"time": "20:08",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1771-1916TX",
+"prefix": "",
+"trainNo": "1916TX"
+},
+{
+"time": "20:12",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1580-1956H",
+"prefix": "",
+"trainNo": "1956H"
+},
+{
+"time": "20:15",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1577-1944",
+"prefix": "",
+"trainNo": "1944"
+},
+{
+"time": "20:22",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1593-1904C",
+"prefix": "",
+"trainNo": "1904C"
+},
+{
+"time": "20:25",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1582-1946",
+"prefix": "",
+"trainNo": "1946"
+},
+{
+"time": "20:28",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1773-2002D",
+"prefix": "",
+"trainNo": "2002D"
+},
+{
+"time": "20:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1587-1980H",
+"prefix": "",
+"trainNo": "1980H"
+},
+{
+"time": "20:35",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1584-1948",
+"prefix": "",
+"trainNo": "1948"
+},
+{
+"time": "20:42",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1599-2050H",
+"prefix": "",
+"trainNo": "2050H"
+},
+{
+"time": "20:45",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1589-1902",
+"prefix": "",
+"trainNo": "1902"
+},
+{
+"time": "20:48",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1775-2004DX",
+"prefix": "",
+"trainNo": "2004DX"
+},
+{
+"time": "20:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1594-1988K",
+"prefix": "",
+"trainNo": "1988K"
+},
+{
+"time": "20:55",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1591-1950",
+"prefix": "",
+"trainNo": "1950"
+},
+{
+"time": "21:02",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1606-2066H",
+"prefix": "",
+"trainNo": "2066H"
+},
+{
+"time": "21:05",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1595-2008",
+"prefix": "",
+"trainNo": "2008"
+},
+{
+"time": "21:08",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1777-2006DX",
+"prefix": "",
+"trainNo": "2006DX"
+},
+{
+"time": "21:12",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1600-2084H",
+"prefix": "",
+"trainNo": "2084H"
+},
+{
+"time": "21:15",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1597-2052",
+"prefix": "",
+"trainNo": "2052"
+},
+{
+"time": "21:22",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1613-2054H",
+"prefix": "",
+"trainNo": "2054H"
+},
+{
+"time": "21:25",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1601-2006",
+"prefix": "",
+"trainNo": "2006"
+},
+{
+"time": "21:28",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1778-2108D",
+"prefix": "",
+"trainNo": "2108D"
+},
+{
+"time": "21:32",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1607-2060H",
+"prefix": "",
+"trainNo": "2060H"
+},
+{
+"time": "21:35",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1604-2056",
+"prefix": "",
+"trainNo": "2056"
+},
+{
+"time": "21:42",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1619-2174H",
+"prefix": "",
+"trainNo": "2174H"
+},
+{
+"time": "21:45",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1608-2058",
+"prefix": "",
+"trainNo": "2058"
+},
+{
+"time": "21:48",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1780-2110DX",
+"prefix": "",
+"trainNo": "2110DX"
+},
+{
+"time": "21:52",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1624-2158H",
+"prefix": "",
+"trainNo": "2158H"
+},
+{
+"time": "21:55",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1611-2010",
+"prefix": "",
+"trainNo": "2010"
+},
+{
+"time": "22:02",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1626-2124H",
+"prefix": "",
+"trainNo": "2124H"
+},
+{
+"time": "22:05",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1614-2112",
+"prefix": "",
+"trainNo": "2112"
+},
+{
+"time": "22:09",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1631-2114C",
+"prefix": "",
+"trainNo": "2114C"
+},
+{
+"time": "22:14",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1781-2100DX",
+"prefix": "",
+"trainNo": "2100DX"
+},
+{
+"time": "22:17",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1617-2114",
+"prefix": "",
+"trainNo": "2114"
+},
+{
+"time": "22:20",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1622-2130H",
+"prefix": "",
+"trainNo": "2130H"
+},
+{
+"time": "22:25",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1625-2118",
+"prefix": "",
+"trainNo": "2118"
+},
+{
+"time": "22:28",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1637-2214H",
+"prefix": "",
+"trainNo": "2214H"
+},
+{
+"time": "22:34",
+"type": "特急",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1639-2240T",
+"prefix": "",
+"trainNo": "2240T"
+},
+{
+"time": "22:37",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1627-2120",
+"prefix": "",
+"trainNo": "2120"
+},
+{
+"time": "22:43",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "820100-1633-2128H",
+"prefix": "",
+"trainNo": "2128H"
+},
+{
+"time": "22:48",
+"type": "急行",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1782-2202D",
+"prefix": "",
+"trainNo": "2202D"
+},
+{
+"time": "22:50",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1632-2122",
+"prefix": "",
+"trainNo": "2122"
+},
+{
+"time": "22:57",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1649-2226H",
+"prefix": "",
+"trainNo": "2226H"
+},
+{
+"time": "23:04",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1635-2226",
+"prefix": "",
+"trainNo": "2226"
+},
+{
+"time": "23:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1642-2286H",
+"prefix": "",
+"trainNo": "2286H"
+},
+{
+"time": "23:17",
+"type": "急行",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1783-2336D",
+"prefix": "",
+"trainNo": "2336D"
+},
+{
+"time": "23:20",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1641-2230",
+"prefix": "",
+"trainNo": "2230"
+},
+{
+"time": "23:27",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1650-2222H",
+"prefix": "",
+"trainNo": "2222H"
+},
+{
+"time": "23:31",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1648-2232",
+"prefix": "",
+"trainNo": "2232"
+},
+{
+"time": "23:37",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "820100-1652-2176H",
+"prefix": "",
+"trainNo": "2176H"
+},
+{
+"time": "23:43",
+"type": "特急",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1784-2316HX",
+"prefix": "",
+"trainNo": "2316HX"
+},
+{
+"time": "23:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": false,
+"tx": "820100-1653-2234",
+"prefix": "",
+"trainNo": "2234"
+},
+{
+"time": "23:49",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1654-2278H",
+"prefix": "",
+"trainNo": "2278H"
+},
+{
+"time": "23:55",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1665-2368H",
+"prefix": "",
+"trainNo": "2368H"
+},
+{
+"time": "0:01",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1657-2342",
+"prefix": "",
+"trainNo": "2342"
+},
+{
+"time": "0:11",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1661-2344",
+"prefix": "",
+"trainNo": "2344"
+},
+{
+"time": "0:22",
+"type": "特急",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1664-2262H",
+"prefix": "",
+"trainNo": "2262H"
+},
+{
+"time": "0:25",
+"type": "普通",
+"typeNote": "",
+"dest": "上大岡",
+"start": false,
+"tx": "820100-1667-2348",
+"prefix": "",
+"trainNo": "2348"
+}
+]
+}

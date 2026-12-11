@@ -1,0 +1,3260 @@
+{
+"meta": {
+"title": "京急本線 品川駅 浦賀方面（青砥から来る電車の品川発。品川に着く時刻の代わり）　土曜",
+"sources": [
+{
+"name": "駅探 品川駅 京急本線 浦賀方面",
+"url": "https://ekitan.com/timetable/railway/line-station/250-1/d2",
+"version": "2026-12-12 表示分（土曜ダイヤ）"
+}
+],
+"imported": "2026-12-11",
+"dayKind": "holiday",
+"note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
+},
+"station": "品川",
+"line": "京急本線",
+"direction": "浦賀方面",
+"trains": [
+{
+"time": "5:02",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1789-540",
+"prefix": "",
+"trainNo": "540"
+},
+{
+"time": "5:09",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": true,
+"tx": "820100-1268-584H",
+"prefix": "",
+"trainNo": "584H"
+},
+{
+"time": "5:18",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1273-500",
+"prefix": "",
+"trainNo": "500"
+},
+{
+"time": "5:28",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1262-478SH",
+"prefix": "",
+"trainNo": "478SH"
+},
+{
+"time": "5:35",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1277-502",
+"prefix": "",
+"trainNo": "502"
+},
+{
+"time": "5:40",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1269-568K",
+"prefix": "",
+"trainNo": "568K"
+},
+{
+"time": "5:43",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1281-572H",
+"prefix": "",
+"trainNo": "572H"
+},
+{
+"time": "5:52",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1274-510K",
+"prefix": "",
+"trainNo": "510K"
+},
+{
+"time": "5:54",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1283-504",
+"prefix": "",
+"trainNo": "504"
+},
+{
+"time": "6:01",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1284-514H",
+"prefix": "",
+"trainNo": "514H"
+},
+{
+"time": "6:03",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1287-674H",
+"prefix": "",
+"trainNo": "674H"
+},
+{
+"time": "6:11",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1280-500K",
+"prefix": "",
+"trainNo": "500K"
+},
+{
+"time": "6:13",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1290-608",
+"prefix": "",
+"trainNo": "608"
+},
+{
+"time": "6:22",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1293-652H",
+"prefix": "",
+"trainNo": "652H"
+},
+{
+"time": "6:25",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1295-678H",
+"prefix": "",
+"trainNo": "678H"
+},
+{
+"time": "6:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1296-606",
+"prefix": "",
+"trainNo": "606"
+},
+{
+"time": "6:31",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1286-520N",
+"prefix": "",
+"trainNo": "520N"
+},
+{
+"time": "6:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1300-610",
+"prefix": "",
+"trainNo": "610"
+},
+{
+"time": "6:40",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1301-628H",
+"prefix": "",
+"trainNo": "628H"
+},
+{
+"time": "6:43",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1302-656H",
+"prefix": "",
+"trainNo": "656H"
+},
+{
+"time": "6:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1305-612",
+"prefix": "",
+"trainNo": "612"
+},
+{
+"time": "6:51",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1294-526T",
+"prefix": "",
+"trainNo": "526T"
+},
+{
+"time": "6:54",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1311-614",
+"prefix": "",
+"trainNo": "614"
+},
+{
+"time": "6:57",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1310-658H",
+"prefix": "",
+"trainNo": "658H"
+},
+{
+"time": "7:02",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1298-604K",
+"prefix": "",
+"trainNo": "604K"
+},
+{
+"time": "7:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1313-716",
+"prefix": "",
+"trainNo": "716"
+},
+{
+"time": "7:11",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1316-780H",
+"prefix": "",
+"trainNo": "780H"
+},
+{
+"time": "7:13",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1303-528N",
+"prefix": "",
+"trainNo": "528N"
+},
+{
+"time": "7:17",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1319-718",
+"prefix": "",
+"trainNo": "718"
+},
+{
+"time": "7:22",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1307-558K",
+"prefix": "",
+"trainNo": "558K"
+},
+{
+"time": "7:25",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": true,
+"tx": "820100-1322-764H",
+"prefix": "",
+"trainNo": "764H"
+},
+{
+"time": "7:28",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1326-720",
+"prefix": "",
+"trainNo": "720"
+},
+{
+"time": "7:32",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1312-622N",
+"prefix": "",
+"trainNo": "622N"
+},
+{
+"time": "7:36",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1315-682H",
+"prefix": "",
+"trainNo": "682H"
+},
+{
+"time": "7:38",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1792-722",
+"prefix": "",
+"trainNo": "722"
+},
+{
+"time": "7:42",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1317-606K",
+"prefix": "",
+"trainNo": "606K"
+},
+{
+"time": "7:46",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1331-702C",
+"prefix": "",
+"trainNo": "702C"
+},
+{
+"time": "7:48",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1334-724",
+"prefix": "",
+"trainNo": "724"
+},
+{
+"time": "7:52",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1321-704T",
+"prefix": "",
+"trainNo": "704T"
+},
+{
+"time": "7:56",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1324-784H",
+"prefix": "",
+"trainNo": "784H"
+},
+{
+"time": "7:58",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1336-726",
+"prefix": "",
+"trainNo": "726"
+},
+{
+"time": "8:02",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1327-680K",
+"prefix": "",
+"trainNo": "680K"
+},
+{
+"time": "8:06",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1339-804C",
+"prefix": "",
+"trainNo": "804C"
+},
+{
+"time": "8:08",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1341-828",
+"prefix": "",
+"trainNo": "828"
+},
+{
+"time": "8:12",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1330-602T",
+"prefix": "",
+"trainNo": "602T"
+},
+{
+"time": "8:16",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1332-760H",
+"prefix": "",
+"trainNo": "760H"
+},
+{
+"time": "8:18",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1344-830",
+"prefix": "",
+"trainNo": "830"
+},
+{
+"time": "8:22",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1345-820N",
+"prefix": "",
+"trainNo": "820N"
+},
+{
+"time": "8:26",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1348-830C",
+"prefix": "",
+"trainNo": "830C"
+},
+{
+"time": "8:29",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1350-832",
+"prefix": "",
+"trainNo": "832"
+},
+{
+"time": "8:33",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1338-768K",
+"prefix": "",
+"trainNo": "768K"
+},
+{
+"time": "8:38",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1340-750H",
+"prefix": "",
+"trainNo": "750H"
+},
+{
+"time": "8:40",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1352-834",
+"prefix": "",
+"trainNo": "834"
+},
+{
+"time": "8:43",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1343-732N",
+"prefix": "",
+"trainNo": "732N"
+},
+{
+"time": "8:49",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1354-806A",
+"prefix": "",
+"trainNo": "806A"
+},
+{
+"time": "8:50",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1356-836",
+"prefix": "",
+"trainNo": "836"
+},
+{
+"time": "8:53",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1346-710T",
+"prefix": "",
+"trainNo": "710T"
+},
+{
+"time": "8:57",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1349-866H",
+"prefix": "",
+"trainNo": "866H"
+},
+{
+"time": "9:00",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1358-938",
+"prefix": "",
+"trainNo": "938"
+},
+{
+"time": "9:03",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1351-770K",
+"prefix": "",
+"trainNo": "770K"
+},
+{
+"time": "9:09",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1360-908A",
+"prefix": "",
+"trainNo": "908A"
+},
+{
+"time": "9:10",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1362-940",
+"prefix": "",
+"trainNo": "940"
+},
+{
+"time": "9:13",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1353-868H",
+"prefix": "",
+"trainNo": "868H"
+},
+{
+"time": "9:17",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1355-754H",
+"prefix": "",
+"trainNo": "754H"
+},
+{
+"time": "9:20",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1365-942",
+"prefix": "",
+"trainNo": "942"
+},
+{
+"time": "9:24",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1357-872K",
+"prefix": "",
+"trainNo": "872K"
+},
+{
+"time": "9:28",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1367-910A",
+"prefix": "",
+"trainNo": "910A"
+},
+{
+"time": "9:30",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1368-900",
+"prefix": "",
+"trainNo": "900"
+},
+{
+"time": "9:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1359-870H",
+"prefix": "",
+"trainNo": "870H"
+},
+{
+"time": "9:38",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1361-836T",
+"prefix": "",
+"trainNo": "836T"
+},
+{
+"time": "9:40",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1793-944",
+"prefix": "",
+"trainNo": "944"
+},
+{
+"time": "9:44",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1363-816T",
+"prefix": "",
+"trainNo": "816T"
+},
+{
+"time": "9:49",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1364-972H",
+"prefix": "",
+"trainNo": "972H"
+},
+{
+"time": "9:51",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1373-946",
+"prefix": "",
+"trainNo": "946"
+},
+{
+"time": "9:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1366-750K",
+"prefix": "",
+"trainNo": "750K"
+},
+{
+"time": "9:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1375-914A",
+"prefix": "",
+"trainNo": "914A"
+},
+{
+"time": "10:01",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1377-1048",
+"prefix": "",
+"trainNo": "1048"
+},
+{
+"time": "10:05",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1369-800K",
+"prefix": "",
+"trainNo": "800K"
+},
+{
+"time": "10:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1379-1002",
+"prefix": "",
+"trainNo": "1002"
+},
+{
+"time": "10:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1370-974H",
+"prefix": "",
+"trainNo": "974H"
+},
+{
+"time": "10:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1372-852K",
+"prefix": "",
+"trainNo": "852K"
+},
+{
+"time": "10:16",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1785-1050",
+"prefix": "",
+"trainNo": "1050"
+},
+{
+"time": "10:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1382-1000A",
+"prefix": "",
+"trainNo": "1000A"
+},
+{
+"time": "10:25",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1374-974K",
+"prefix": "",
+"trainNo": "974K"
+},
+{
+"time": "10:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1386-1004",
+"prefix": "",
+"trainNo": "1004"
+},
+{
+"time": "10:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1376-914H",
+"prefix": "",
+"trainNo": "914H"
+},
+{
+"time": "10:35",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1378-954K",
+"prefix": "",
+"trainNo": "954K"
+},
+{
+"time": "10:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1389-1008",
+"prefix": "",
+"trainNo": "1008"
+},
+{
+"time": "10:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1390-1002A",
+"prefix": "",
+"trainNo": "1002A"
+},
+{
+"time": "10:45",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1380-902K",
+"prefix": "",
+"trainNo": "902K"
+},
+{
+"time": "10:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1394-1052",
+"prefix": "",
+"trainNo": "1052"
+},
+{
+"time": "10:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1383-1076H",
+"prefix": "",
+"trainNo": "1076H"
+},
+{
+"time": "10:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1385-930T",
+"prefix": "",
+"trainNo": "930T"
+},
+{
+"time": "10:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1397-1006",
+"prefix": "",
+"trainNo": "1006"
+},
+{
+"time": "11:00",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1398-1004A",
+"prefix": "",
+"trainNo": "1004A"
+},
+{
+"time": "11:05",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1388-1076K",
+"prefix": "",
+"trainNo": "1076K"
+},
+{
+"time": "11:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1402-1156",
+"prefix": "",
+"trainNo": "1156"
+},
+{
+"time": "11:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1391-1056H",
+"prefix": "",
+"trainNo": "1056H"
+},
+{
+"time": "11:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1393-956K",
+"prefix": "",
+"trainNo": "956K"
+},
+{
+"time": "11:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1404-1158",
+"prefix": "",
+"trainNo": "1158"
+},
+{
+"time": "11:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1405-1130A",
+"prefix": "",
+"trainNo": "1130A"
+},
+{
+"time": "11:25",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1396-904K",
+"prefix": "",
+"trainNo": "904K"
+},
+{
+"time": "11:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1409-1110",
+"prefix": "",
+"trainNo": "1110"
+},
+{
+"time": "11:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1399-1080H",
+"prefix": "",
+"trainNo": "1080H"
+},
+{
+"time": "11:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1401-1058K",
+"prefix": "",
+"trainNo": "1058K"
+},
+{
+"time": "11:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1411-1112",
+"prefix": "",
+"trainNo": "1112"
+},
+{
+"time": "11:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1412-1106A",
+"prefix": "",
+"trainNo": "1106A"
+},
+{
+"time": "11:45",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1403-1170SH",
+"prefix": "",
+"trainNo": "1170SH"
+},
+{
+"time": "11:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1416-1114",
+"prefix": "",
+"trainNo": "1114"
+},
+{
+"time": "11:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1406-1182H",
+"prefix": "",
+"trainNo": "1182H"
+},
+{
+"time": "11:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1408-1060K",
+"prefix": "",
+"trainNo": "1060K"
+},
+{
+"time": "11:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1418-1116",
+"prefix": "",
+"trainNo": "1116"
+},
+{
+"time": "12:00",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1419-1108A",
+"prefix": "",
+"trainNo": "1108A"
+},
+{
+"time": "12:05",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1410-1006K",
+"prefix": "",
+"trainNo": "1006K"
+},
+{
+"time": "12:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1424-1218",
+"prefix": "",
+"trainNo": "1218"
+},
+{
+"time": "12:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1413-1184H",
+"prefix": "",
+"trainNo": "1184H"
+},
+{
+"time": "12:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1415-1062K",
+"prefix": "",
+"trainNo": "1062K"
+},
+{
+"time": "12:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1426-1220",
+"prefix": "",
+"trainNo": "1220"
+},
+{
+"time": "12:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1427-1210A",
+"prefix": "",
+"trainNo": "1210A"
+},
+{
+"time": "12:25",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1417-1152K",
+"prefix": "",
+"trainNo": "1152K"
+},
+{
+"time": "12:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1431-1222",
+"prefix": "",
+"trainNo": "1222"
+},
+{
+"time": "12:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1420-1160H",
+"prefix": "",
+"trainNo": "1160H"
+},
+{
+"time": "12:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1422-1000T",
+"prefix": "",
+"trainNo": "1000T"
+},
+{
+"time": "12:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1433-1226",
+"prefix": "",
+"trainNo": "1226"
+},
+{
+"time": "12:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1434-1212A",
+"prefix": "",
+"trainNo": "1212A"
+},
+{
+"time": "12:45",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1425-1178SH",
+"prefix": "",
+"trainNo": "1178SH"
+},
+{
+"time": "12:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1438-1228",
+"prefix": "",
+"trainNo": "1228"
+},
+{
+"time": "12:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1428-1250H",
+"prefix": "",
+"trainNo": "1250H"
+},
+{
+"time": "12:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1430-1064K",
+"prefix": "",
+"trainNo": "1064K"
+},
+{
+"time": "12:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1440-1230",
+"prefix": "",
+"trainNo": "1230"
+},
+{
+"time": "13:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1441-1214A",
+"prefix": "",
+"trainNo": "1214A"
+},
+{
+"time": "13:05",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1432-1230T",
+"prefix": "",
+"trainNo": "1230T"
+},
+{
+"time": "13:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1446-1332",
+"prefix": "",
+"trainNo": "1332"
+},
+{
+"time": "13:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1435-1266H",
+"prefix": "",
+"trainNo": "1266H"
+},
+{
+"time": "13:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1437-1166K",
+"prefix": "",
+"trainNo": "1166K"
+},
+{
+"time": "13:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1448-1334",
+"prefix": "",
+"trainNo": "1334"
+},
+{
+"time": "13:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1449-1300A",
+"prefix": "",
+"trainNo": "1300A"
+},
+{
+"time": "13:25",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1439-1168SH",
+"prefix": "",
+"trainNo": "1168SH"
+},
+{
+"time": "13:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1453-1336",
+"prefix": "",
+"trainNo": "1336"
+},
+{
+"time": "13:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1442-1254H",
+"prefix": "",
+"trainNo": "1254H"
+},
+{
+"time": "13:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1444-1168K",
+"prefix": "",
+"trainNo": "1168K"
+},
+{
+"time": "13:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1455-1354",
+"prefix": "",
+"trainNo": "1354"
+},
+{
+"time": "13:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1456-1302A",
+"prefix": "",
+"trainNo": "1302A"
+},
+{
+"time": "13:45",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1447-1358K",
+"prefix": "",
+"trainNo": "1358K"
+},
+{
+"time": "13:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1460-1338",
+"prefix": "",
+"trainNo": "1338"
+},
+{
+"time": "13:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1450-1336T",
+"prefix": "",
+"trainNo": "1336T"
+},
+{
+"time": "13:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1452-1170K",
+"prefix": "",
+"trainNo": "1170K"
+},
+{
+"time": "13:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1462-1340",
+"prefix": "",
+"trainNo": "1340"
+},
+{
+"time": "14:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1463-1304A",
+"prefix": "",
+"trainNo": "1304A"
+},
+{
+"time": "14:05",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1454-1200K",
+"prefix": "",
+"trainNo": "1200K"
+},
+{
+"time": "14:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1467-1442",
+"prefix": "",
+"trainNo": "1442"
+},
+{
+"time": "14:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1457-1324H",
+"prefix": "",
+"trainNo": "1324H"
+},
+{
+"time": "14:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1459-1272K",
+"prefix": "",
+"trainNo": "1272K"
+},
+{
+"time": "14:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1469-1400",
+"prefix": "",
+"trainNo": "1400"
+},
+{
+"time": "14:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1470-1430A",
+"prefix": "",
+"trainNo": "1430A"
+},
+{
+"time": "14:25",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1461-1362K",
+"prefix": "",
+"trainNo": "1362K"
+},
+{
+"time": "14:26",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1786-1444",
+"prefix": "",
+"trainNo": "1444"
+},
+{
+"time": "14:30",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1464-1374H",
+"prefix": "",
+"trainNo": "1374H"
+},
+{
+"time": "14:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1466-1220H",
+"prefix": "",
+"trainNo": "1220H"
+},
+{
+"time": "14:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1476-1446",
+"prefix": "",
+"trainNo": "1446"
+},
+{
+"time": "14:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1477-1406A",
+"prefix": "",
+"trainNo": "1406A"
+},
+{
+"time": "14:45",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1468-1302K",
+"prefix": "",
+"trainNo": "1302K"
+},
+{
+"time": "14:46",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1787-1448",
+"prefix": "",
+"trainNo": "1448"
+},
+{
+"time": "14:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1471-1414H",
+"prefix": "",
+"trainNo": "1414H"
+},
+{
+"time": "14:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1473-1250K",
+"prefix": "",
+"trainNo": "1250K"
+},
+{
+"time": "14:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1483-1402",
+"prefix": "",
+"trainNo": "1402"
+},
+{
+"time": "15:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1484-1408A",
+"prefix": "",
+"trainNo": "1408A"
+},
+{
+"time": "15:05",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1475-1464K",
+"prefix": "",
+"trainNo": "1464K"
+},
+{
+"time": "15:06",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1788-1550",
+"prefix": "",
+"trainNo": "1550"
+},
+{
+"time": "15:10",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1478-1476H",
+"prefix": "",
+"trainNo": "1476H"
+},
+{
+"time": "15:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1480-1374K",
+"prefix": "",
+"trainNo": "1374K"
+},
+{
+"time": "15:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1490-1504",
+"prefix": "",
+"trainNo": "1504"
+},
+{
+"time": "15:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1491-1510A",
+"prefix": "",
+"trainNo": "1510A"
+},
+{
+"time": "15:25",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1482-1304K",
+"prefix": "",
+"trainNo": "1304K"
+},
+{
+"time": "15:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1495-1508",
+"prefix": "",
+"trainNo": "1508"
+},
+{
+"time": "15:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1485-1456H",
+"prefix": "",
+"trainNo": "1456H"
+},
+{
+"time": "15:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1487-1354K",
+"prefix": "",
+"trainNo": "1354K"
+},
+{
+"time": "15:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1498-1552",
+"prefix": "",
+"trainNo": "1552"
+},
+{
+"time": "15:40",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1499-1512A",
+"prefix": "",
+"trainNo": "1512A"
+},
+{
+"time": "15:45",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1489-1568K",
+"prefix": "",
+"trainNo": "1568K"
+},
+{
+"time": "15:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1503-1506",
+"prefix": "",
+"trainNo": "1506"
+},
+{
+"time": "15:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1492-1580H",
+"prefix": "",
+"trainNo": "1580H"
+},
+{
+"time": "15:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1494-1376K",
+"prefix": "",
+"trainNo": "1376K"
+},
+{
+"time": "15:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1505-1556",
+"prefix": "",
+"trainNo": "1556"
+},
+{
+"time": "16:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1506-1514A",
+"prefix": "",
+"trainNo": "1514A"
+},
+{
+"time": "16:05",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1497-1406K",
+"prefix": "",
+"trainNo": "1406K"
+},
+{
+"time": "16:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1510-1658",
+"prefix": "",
+"trainNo": "1658"
+},
+{
+"time": "16:10",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1500-1582H",
+"prefix": "",
+"trainNo": "1582H"
+},
+{
+"time": "16:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1502-1456K",
+"prefix": "",
+"trainNo": "1456K"
+},
+{
+"time": "16:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1513-1610",
+"prefix": "",
+"trainNo": "1610"
+},
+{
+"time": "16:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1514-1600A",
+"prefix": "",
+"trainNo": "1600A"
+},
+{
+"time": "16:25",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1504-1572K",
+"prefix": "",
+"trainNo": "1572K"
+},
+{
+"time": "16:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1518-1612",
+"prefix": "",
+"trainNo": "1612"
+},
+{
+"time": "16:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1507-1584H",
+"prefix": "",
+"trainNo": "1584H"
+},
+{
+"time": "16:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1509-1470H",
+"prefix": "",
+"trainNo": "1470H"
+},
+{
+"time": "16:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1520-1614",
+"prefix": "",
+"trainNo": "1614"
+},
+{
+"time": "16:40",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1521-1602A",
+"prefix": "",
+"trainNo": "1602A"
+},
+{
+"time": "16:45",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1512-1578SH",
+"prefix": "",
+"trainNo": "1578SH"
+},
+{
+"time": "16:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1525-1616",
+"prefix": "",
+"trainNo": "1616"
+},
+{
+"time": "16:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1515-1660H",
+"prefix": "",
+"trainNo": "1660H"
+},
+{
+"time": "16:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1517-1460K",
+"prefix": "",
+"trainNo": "1460K"
+},
+{
+"time": "16:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1527-1618",
+"prefix": "",
+"trainNo": "1618"
+},
+{
+"time": "17:00",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1528-1604A",
+"prefix": "",
+"trainNo": "1604A"
+},
+{
+"time": "17:05",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1519-1650K",
+"prefix": "",
+"trainNo": "1650K"
+},
+{
+"time": "17:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1532-1720",
+"prefix": "",
+"trainNo": "1720"
+},
+{
+"time": "17:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1522-1650H",
+"prefix": "",
+"trainNo": "1650H"
+},
+{
+"time": "17:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1524-1552K",
+"prefix": "",
+"trainNo": "1552K"
+},
+{
+"time": "17:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1535-1722",
+"prefix": "",
+"trainNo": "1722"
+},
+{
+"time": "17:20",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1536-1730A",
+"prefix": "",
+"trainNo": "1730A"
+},
+{
+"time": "17:25",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1526-1568SH",
+"prefix": "",
+"trainNo": "1568SH"
+},
+{
+"time": "17:26",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1540-1726",
+"prefix": "",
+"trainNo": "1726"
+},
+{
+"time": "17:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1529-1666H",
+"prefix": "",
+"trainNo": "1666H"
+},
+{
+"time": "17:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1531-1500T",
+"prefix": "",
+"trainNo": "1500T"
+},
+{
+"time": "17:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1542-1728",
+"prefix": "",
+"trainNo": "1728"
+},
+{
+"time": "17:40",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1543-1706A",
+"prefix": "",
+"trainNo": "1706A"
+},
+{
+"time": "17:45",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1534-1754K",
+"prefix": "",
+"trainNo": "1754K"
+},
+{
+"time": "17:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1548-1730",
+"prefix": "",
+"trainNo": "1730"
+},
+{
+"time": "17:50",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1537-1754H",
+"prefix": "",
+"trainNo": "1754H"
+},
+{
+"time": "17:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1539-1530T",
+"prefix": "",
+"trainNo": "1530T"
+},
+{
+"time": "17:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1550-1732",
+"prefix": "",
+"trainNo": "1732"
+},
+{
+"time": "18:00",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1551-1708A",
+"prefix": "",
+"trainNo": "1708A"
+},
+{
+"time": "18:05",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1541-1600K",
+"prefix": "",
+"trainNo": "1600K"
+},
+{
+"time": "18:06",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1555-1834",
+"prefix": "",
+"trainNo": "1834"
+},
+{
+"time": "18:10",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1544-1736T",
+"prefix": "",
+"trainNo": "1736T"
+},
+{
+"time": "18:14",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1546-1666K",
+"prefix": "",
+"trainNo": "1666K"
+},
+{
+"time": "18:16",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1557-1836",
+"prefix": "",
+"trainNo": "1836"
+},
+{
+"time": "18:20",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1558-1810A",
+"prefix": "",
+"trainNo": "1810A"
+},
+{
+"time": "18:25",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1549-1756K",
+"prefix": "",
+"trainNo": "1756K"
+},
+{
+"time": "18:26",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": true,
+"tx": "820100-1562-1854",
+"prefix": "",
+"trainNo": "1854"
+},
+{
+"time": "18:30",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1552-1724H",
+"prefix": "",
+"trainNo": "1724H"
+},
+{
+"time": "18:34",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1554-1658K",
+"prefix": "",
+"trainNo": "1658K"
+},
+{
+"time": "18:36",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1564-1838",
+"prefix": "",
+"trainNo": "1838"
+},
+{
+"time": "18:40",
+"type": "快特",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1565-1812A",
+"prefix": "",
+"trainNo": "1812A"
+},
+{
+"time": "18:45",
+"type": "エアポート快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1556-1702K",
+"prefix": "",
+"trainNo": "1702K"
+},
+{
+"time": "18:46",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1569-1840",
+"prefix": "",
+"trainNo": "1840"
+},
+{
+"time": "18:50",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1559-1874H",
+"prefix": "",
+"trainNo": "1874H"
+},
+{
+"time": "18:54",
+"type": "特急",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1561-1670K",
+"prefix": "",
+"trainNo": "1670K"
+},
+{
+"time": "18:56",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1571-1842",
+"prefix": "",
+"trainNo": "1842"
+},
+{
+"time": "18:59",
+"type": "快特",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1572-1814A",
+"prefix": "",
+"trainNo": "1814A"
+},
+{
+"time": "19:01",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1575-1900",
+"prefix": "",
+"trainNo": "1900"
+},
+{
+"time": "19:04",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1563-1808K",
+"prefix": "",
+"trainNo": "1808K"
+},
+{
+"time": "19:09",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1566-1814H",
+"prefix": "",
+"trainNo": "1814H"
+},
+{
+"time": "19:11",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1577-1944",
+"prefix": "",
+"trainNo": "1944"
+},
+{
+"time": "19:14",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1568-1762K",
+"prefix": "",
+"trainNo": "1762K"
+},
+{
+"time": "19:19",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1579-1900C",
+"prefix": "",
+"trainNo": "1900C"
+},
+{
+"time": "19:21",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1582-1946",
+"prefix": "",
+"trainNo": "1946"
+},
+{
+"time": "19:24",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1573-1704K",
+"prefix": "",
+"trainNo": "1704K"
+},
+{
+"time": "19:29",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1570-1820H",
+"prefix": "",
+"trainNo": "1820H"
+},
+{
+"time": "19:31",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1584-1948",
+"prefix": "",
+"trainNo": "1948"
+},
+{
+"time": "19:34",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1576-1876SH",
+"prefix": "",
+"trainNo": "1876SH"
+},
+{
+"time": "19:39",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1586-1926H",
+"prefix": "",
+"trainNo": "1926H"
+},
+{
+"time": "19:41",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1589-1902",
+"prefix": "",
+"trainNo": "1902"
+},
+{
+"time": "19:44",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1578-1878K",
+"prefix": "",
+"trainNo": "1878K"
+},
+{
+"time": "19:49",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1580-1956H",
+"prefix": "",
+"trainNo": "1956H"
+},
+{
+"time": "19:51",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1591-1950",
+"prefix": "",
+"trainNo": "1950"
+},
+{
+"time": "19:54",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1583-1900T",
+"prefix": "",
+"trainNo": "1900T"
+},
+{
+"time": "19:59",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1593-1904C",
+"prefix": "",
+"trainNo": "1904C"
+},
+{
+"time": "20:01",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1595-2008",
+"prefix": "",
+"trainNo": "2008"
+},
+{
+"time": "20:04",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1585-1806K",
+"prefix": "",
+"trainNo": "1806K"
+},
+{
+"time": "20:09",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1587-1980H",
+"prefix": "",
+"trainNo": "1980H"
+},
+{
+"time": "20:11",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1597-2052",
+"prefix": "",
+"trainNo": "2052"
+},
+{
+"time": "20:14",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1590-1834N",
+"prefix": "",
+"trainNo": "1834N"
+},
+{
+"time": "20:19",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1599-2050H",
+"prefix": "",
+"trainNo": "2050H"
+},
+{
+"time": "20:21",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1601-2006",
+"prefix": "",
+"trainNo": "2006"
+},
+{
+"time": "20:24",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1592-1966K",
+"prefix": "",
+"trainNo": "1966K"
+},
+{
+"time": "20:29",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1594-1988K",
+"prefix": "",
+"trainNo": "1988K"
+},
+{
+"time": "20:31",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1604-2056",
+"prefix": "",
+"trainNo": "2056"
+},
+{
+"time": "20:34",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1596-1928N",
+"prefix": "",
+"trainNo": "1928N"
+},
+{
+"time": "20:39",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1606-2066H",
+"prefix": "",
+"trainNo": "2066H"
+},
+{
+"time": "20:41",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1608-2058",
+"prefix": "",
+"trainNo": "2058"
+},
+{
+"time": "20:44",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1598-1970H",
+"prefix": "",
+"trainNo": "1970H"
+},
+{
+"time": "20:49",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1600-2084H",
+"prefix": "",
+"trainNo": "2084H"
+},
+{
+"time": "20:51",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1611-2010",
+"prefix": "",
+"trainNo": "2010"
+},
+{
+"time": "20:54",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1603-1932N",
+"prefix": "",
+"trainNo": "1932N"
+},
+{
+"time": "20:59",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1613-2054H",
+"prefix": "",
+"trainNo": "2054H"
+},
+{
+"time": "21:01",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1614-2112",
+"prefix": "",
+"trainNo": "2112"
+},
+{
+"time": "21:04",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1605-2020T",
+"prefix": "",
+"trainNo": "2020T"
+},
+{
+"time": "21:09",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1607-2060H",
+"prefix": "",
+"trainNo": "2060H"
+},
+{
+"time": "21:11",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1617-2114",
+"prefix": "",
+"trainNo": "2114"
+},
+{
+"time": "21:14",
+"type": "快特",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1610-1926N",
+"prefix": "",
+"trainNo": "1926N"
+},
+{
+"time": "21:19",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1619-2174H",
+"prefix": "",
+"trainNo": "2174H"
+},
+{
+"time": "21:21",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1620-2116",
+"prefix": "",
+"trainNo": "2116"
+},
+{
+"time": "21:24",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1612-1968H",
+"prefix": "",
+"trainNo": "1968H"
+},
+{
+"time": "21:29",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1624-2158H",
+"prefix": "",
+"trainNo": "2158H"
+},
+{
+"time": "21:31",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1625-2118",
+"prefix": "",
+"trainNo": "2118"
+},
+{
+"time": "21:34",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1616-2038N",
+"prefix": "",
+"trainNo": "2038N"
+},
+{
+"time": "21:39",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": true,
+"tx": "820100-1626-2124H",
+"prefix": "",
+"trainNo": "2124H"
+},
+{
+"time": "21:40",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": true,
+"tx": "820100-1627-2120",
+"prefix": "",
+"trainNo": "2120"
+},
+{
+"time": "21:43",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1618-2152K",
+"prefix": "",
+"trainNo": "2152K"
+},
+{
+"time": "21:47",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1631-2114C",
+"prefix": "",
+"trainNo": "2114C"
+},
+{
+"time": "21:51",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1632-2122",
+"prefix": "",
+"trainNo": "2122"
+},
+{
+"time": "21:55",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1622-2130H",
+"prefix": "",
+"trainNo": "2130H"
+},
+{
+"time": "21:58",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1623-2100T",
+"prefix": "",
+"trainNo": "2100T"
+},
+{
+"time": "22:00",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1635-2226",
+"prefix": "",
+"trainNo": "2226"
+},
+{
+"time": "22:04",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": true,
+"tx": "820100-1637-2214H",
+"prefix": "",
+"trainNo": "2214H"
+},
+{
+"time": "22:07",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1640-2228",
+"prefix": "",
+"trainNo": "2228"
+},
+{
+"time": "22:11",
+"type": "特急",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1639-2240T",
+"prefix": "",
+"trainNo": "2240T"
+},
+{
+"time": "22:14",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1630-2030N",
+"prefix": "",
+"trainNo": "2030N"
+},
+{
+"time": "22:18",
+"type": "普通",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": true,
+"tx": "820100-1641-2230",
+"prefix": "",
+"trainNo": "2230"
+},
+{
+"time": "22:21",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "820100-1633-2128H",
+"prefix": "",
+"trainNo": "2128H"
+},
+{
+"time": "22:23",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": true,
+"tx": "820100-1645-2268H",
+"prefix": "",
+"trainNo": "2268H"
+},
+{
+"time": "22:29",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1634-2134N",
+"prefix": "",
+"trainNo": "2134N"
+},
+{
+"time": "22:31",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1648-2232",
+"prefix": "",
+"trainNo": "2232"
+},
+{
+"time": "22:34",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": true,
+"tx": "820100-1649-2226H",
+"prefix": "",
+"trainNo": "2226H"
+},
+{
+"time": "22:36",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1638-2182H",
+"prefix": "",
+"trainNo": "2182H"
+},
+{
+"time": "22:43",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1651-2286K",
+"prefix": "",
+"trainNo": "2286K"
+},
+{
+"time": "22:44",
+"type": "普通",
+"typeNote": "",
+"dest": "浦賀",
+"start": true,
+"tx": "820100-1653-2234",
+"prefix": "",
+"trainNo": "2234"
+},
+{
+"time": "22:48",
+"type": "特急",
+"typeNote": "",
+"dest": "三崎口",
+"start": false,
+"tx": "820100-1642-2286H",
+"prefix": "",
+"trainNo": "2286H"
+},
+{
+"time": "22:54",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1655-2238",
+"prefix": "",
+"trainNo": "2238"
+},
+{
+"time": "22:57",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1646-2112T",
+"prefix": "",
+"trainNo": "2112T"
+},
+{
+"time": "23:05",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1650-2222H",
+"prefix": "",
+"trainNo": "2222H"
+},
+{
+"time": "23:06",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1657-2342",
+"prefix": "",
+"trainNo": "2342"
+},
+{
+"time": "23:09",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": true,
+"tx": "820100-1658-2380H",
+"prefix": "",
+"trainNo": "2380H"
+},
+{
+"time": "23:14",
+"type": "特急",
+"typeNote": "",
+"dest": "三浦海岸",
+"start": false,
+"tx": "820100-1652-2176H",
+"prefix": "",
+"trainNo": "2176H"
+},
+{
+"time": "23:20",
+"type": "普通",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": true,
+"tx": "820100-1661-2344",
+"prefix": "",
+"trainNo": "2344"
+},
+{
+"time": "23:23",
+"type": "急行",
+"typeNote": "",
+"dest": "逗子・葉山",
+"start": false,
+"tx": "820100-1654-2278H",
+"prefix": "",
+"trainNo": "2278H"
+},
+{
+"time": "23:29",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": true,
+"tx": "820100-1663-2366H",
+"prefix": "",
+"trainNo": "2366H"
+},
+{
+"time": "23:33",
+"type": "特急",
+"typeNote": "",
+"dest": "京急久里浜",
+"start": false,
+"tx": "820100-1665-2368H",
+"prefix": "",
+"trainNo": "2368H"
+},
+{
+"time": "23:36",
+"type": "普通",
+"typeNote": "",
+"dest": "上大岡",
+"start": true,
+"tx": "820100-1667-2348",
+"prefix": "",
+"trainNo": "2348"
+},
+{
+"time": "23:42",
+"type": "急行",
+"typeNote": "",
+"dest": "羽田空港第１・第２ターミナル",
+"start": false,
+"tx": "820100-1659-2306T",
+"prefix": "",
+"trainNo": "2306T"
+},
+{
+"time": "23:45",
+"type": "特急",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1668-2384H",
+"prefix": "",
+"trainNo": "2384H"
+},
+{
+"time": "23:49",
+"type": "普通",
+"typeNote": "",
+"dest": "神奈川新町",
+"start": true,
+"tx": "820100-1671-2302",
+"prefix": "",
+"trainNo": "2302"
+},
+{
+"time": "0:00",
+"type": "特急",
+"typeNote": "",
+"dest": "金沢文庫",
+"start": false,
+"tx": "820100-1664-2262H",
+"prefix": "",
+"trainNo": "2262H"
+},
+{
+"time": "0:06",
+"type": "普通",
+"typeNote": "",
+"dest": "京急川崎",
+"start": true,
+"tx": "820100-1672-2408",
+"prefix": "",
+"trainNo": "2408"
+}
+]
+}
