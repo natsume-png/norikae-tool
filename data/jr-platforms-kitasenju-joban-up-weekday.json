@@ -7,11 +7,11 @@
 "sources": [
 {
 "name": "JR東日本 時刻表 北千住きたせんじゅ（各列車の停車駅一覧ページの番線）",
-"url": "https://timetables.jreast.co.jp/2612/timetable/tt0571/0571020.html",
-"version": "2612"
+"url": "https://timetables.jreast.co.jp/2701/timetable/tt0571/0571020.html",
+"version": "2701"
 }
 ],
-"imported": "2026-12-09",
+"imported": "2026-12-25",
 "note": "time は駅時刻表の発車時刻、platform はその列車のページに書いてある番線。engine.js が縦の時刻表の同じ駅の時刻と結ぶ。"
 },
 "trains": [
@@ -24,7 +24,7 @@
 "days": "",
 "platform": "3",
 "dep": "04:45",
-"url": "https://timetables.jreast.co.jp/2612/train/055/056741.html"
+"url": "https://timetables.jreast.co.jp/2701/train/055/056531.html"
 },
 {
 "time": "5:13",
@@ -35,7 +35,7 @@
 "days": "",
 "platform": "3",
 "dep": "05:13",
-"url": "https://timetables.jreast.co.jp/2612/train/010/012291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/012291.html"
 },
 {
 "time": "5:32",
@@ -46,7 +46,7 @@
 "days": "",
 "platform": "3",
 "dep": "05:32",
-"url": "https://timetables.jreast.co.jp/2612/train/010/013281.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/013281.html"
 },
 {
 "time": "5:53",
@@ -57,7 +57,7 @@
 "days": "",
 "platform": "3",
 "dep": "05:53",
-"url": "https://timetables.jreast.co.jp/2612/train/010/014011.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/014011.html"
 },
 {
 "time": "6:04",
@@ -68,7 +68,7 @@
 "days": "",
 "platform": "3",
 "dep": "06:04",
-"url": "https://timetables.jreast.co.jp/2612/train/010/013871.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/013871.html"
 },
 {
 "time": "6:15",
@@ -79,7 +79,7 @@
 "days": "",
 "platform": "3",
 "dep": "06:15",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050531.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050351.html"
 },
 {
 "time": "6:23",
@@ -90,7 +90,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "06:23",
-"url": "https://timetables.jreast.co.jp/2612/train/010/013251.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/013251.html"
 },
 {
 "time": "6:34",
@@ -101,7 +101,7 @@
 "days": "",
 "platform": "3",
 "dep": "06:34",
-"url": "https://timetables.jreast.co.jp/2612/train/015/015491.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/015491.html"
 },
 {
 "time": "6:42",
@@ -112,7 +112,7 @@
 "days": "",
 "platform": "3",
 "dep": "06:42",
-"url": "https://timetables.jreast.co.jp/2612/train/005/008961.html"
+"url": "https://timetables.jreast.co.jp/2701/train/005/008961.html"
 },
 {
 "time": "6:51",
@@ -123,7 +123,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "06:51",
-"url": "https://timetables.jreast.co.jp/2612/train/015/015091.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/015091.html"
 },
 {
 "time": "6:58",
@@ -134,7 +134,7 @@
 "days": "",
 "platform": "3",
 "dep": "06:58",
-"url": "https://timetables.jreast.co.jp/2612/train/010/014931.html"
+"url": "https://timetables.jreast.co.jp/2701/train/010/014931.html"
 },
 {
 "time": "7:08",
@@ -145,7 +145,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "07:08",
-"url": "https://timetables.jreast.co.jp/2612/train/055/056751.html"
+"url": "https://timetables.jreast.co.jp/2701/train/055/056541.html"
 },
 {
 "time": "7:12",
@@ -156,7 +156,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "07:12",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050541.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050361.html"
 },
 {
 "time": "7:20",
@@ -167,7 +167,7 @@
 "days": "",
 "platform": "3",
 "dep": "07:20",
-"url": "https://timetables.jreast.co.jp/2612/train/015/015521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/015521.html"
 },
 {
 "time": "7:24",
@@ -178,7 +178,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "07:24",
-"url": "https://timetables.jreast.co.jp/2612/train/085/086821.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/086521.html"
 },
 {
 "time": "7:29",
@@ -189,7 +189,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "07:29",
-"url": "https://timetables.jreast.co.jp/2612/train/130/132701.html"
+"url": "https://timetables.jreast.co.jp/2701/train/130/132031.html"
 },
 {
 "time": "7:33",
@@ -200,7 +200,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "07:33",
-"url": "https://timetables.jreast.co.jp/2612/train/015/017021.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/017021.html"
 },
 {
 "time": "7:37",
@@ -211,7 +211,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "07:37",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050561.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050381.html"
 },
 {
 "time": "7:41",
@@ -222,7 +222,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "07:41",
-"url": "https://timetables.jreast.co.jp/2612/train/085/087941.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087601.html"
 },
 {
 "time": "7:45",
@@ -233,7 +233,7 @@
 "days": "",
 "platform": "3",
 "dep": "07:45",
-"url": "https://timetables.jreast.co.jp/2612/train/040/042211.html"
+"url": "https://timetables.jreast.co.jp/2701/train/040/042081.html"
 },
 {
 "time": "7:52",
@@ -244,7 +244,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "07:52",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093651.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093311.html"
 },
 {
 "time": "7:56",
@@ -255,7 +255,7 @@
 "days": "",
 "platform": "3",
 "dep": "07:56",
-"url": "https://timetables.jreast.co.jp/2612/train/015/017081.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/017081.html"
 },
 {
 "time": "8:01",
@@ -266,7 +266,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "08:01",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050571.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050391.html"
 },
 {
 "time": "8:05",
@@ -277,7 +277,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:05",
-"url": "https://timetables.jreast.co.jp/2612/train/080/081071.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080771.html"
 },
 {
 "time": "8:09",
@@ -288,7 +288,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "08:09",
-"url": "https://timetables.jreast.co.jp/2612/train/085/087961.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087621.html"
 },
 {
 "time": "8:12",
@@ -299,7 +299,7 @@
 "days": "",
 "platform": "3",
 "dep": "08:12",
-"url": "https://timetables.jreast.co.jp/2612/train/040/042221.html"
+"url": "https://timetables.jreast.co.jp/2701/train/040/042091.html"
 },
 {
 "time": "8:16",
@@ -310,7 +310,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "08:16",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050581.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050401.html"
 },
 {
 "time": "8:20",
@@ -321,7 +321,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:20",
-"url": "https://timetables.jreast.co.jp/2612/train/015/017041.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/017041.html"
 },
 {
 "time": "8:26",
@@ -332,7 +332,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:26",
-"url": "https://timetables.jreast.co.jp/2612/train/085/087971.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087631.html"
 },
 {
 "time": "8:29",
@@ -343,7 +343,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "08:29",
-"url": "https://timetables.jreast.co.jp/2612/train/050/051111.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050931.html"
 },
 {
 "time": "8:33",
@@ -354,7 +354,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:33",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077791.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077491.html"
 },
 {
 "time": "8:38",
@@ -365,7 +365,7 @@
 "days": "",
 "platform": "3",
 "dep": "08:38",
-"url": "https://timetables.jreast.co.jp/2612/train/015/018861.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/018861.html"
 },
 {
 "time": "8:44",
@@ -376,7 +376,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:44",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077801.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077501.html"
 },
 {
 "time": "8:51",
@@ -387,7 +387,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "08:51",
-"url": "https://timetables.jreast.co.jp/2612/train/055/056781.html"
+"url": "https://timetables.jreast.co.jp/2701/train/055/056571.html"
 },
 {
 "time": "9:00",
@@ -398,7 +398,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:00",
-"url": "https://timetables.jreast.co.jp/2612/train/110/112981.html"
+"url": "https://timetables.jreast.co.jp/2701/train/110/112471.html"
 },
 {
 "time": "9:08",
@@ -409,7 +409,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:08",
-"url": "https://timetables.jreast.co.jp/2612/train/015/018881.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/018881.html"
 },
 {
 "time": "9:17",
@@ -420,7 +420,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:17",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077811.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077511.html"
 },
 {
 "time": "9:27",
@@ -431,7 +431,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:27",
-"url": "https://timetables.jreast.co.jp/2612/train/015/018811.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/018811.html"
 },
 {
 "time": "9:36",
@@ -442,7 +442,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:36",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077821.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077521.html"
 },
 {
 "time": "9:48",
@@ -453,7 +453,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "09:48",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077841.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077541.html"
 },
 {
 "time": "9:50",
@@ -464,7 +464,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "09:50",
-"url": "https://timetables.jreast.co.jp/2612/train/015/019821.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/019821.html"
 },
 {
 "time": "10:00",
@@ -475,7 +475,7 @@
 "days": "",
 "platform": "2",
 "dep": "10:00",
-"url": "https://timetables.jreast.co.jp/2612/train/015/019541.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/019541.html"
 },
 {
 "time": "10:04",
@@ -486,7 +486,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "10:04",
-"url": "https://timetables.jreast.co.jp/2612/train/110/113001.html"
+"url": "https://timetables.jreast.co.jp/2701/train/110/112491.html"
 },
 {
 "time": "10:16",
@@ -497,7 +497,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "10:16",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106771.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106381.html"
 },
 {
 "time": "10:29",
@@ -508,7 +508,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "10:29",
-"url": "https://timetables.jreast.co.jp/2612/train/085/087981.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087641.html"
 },
 {
 "time": "10:38",
@@ -519,7 +519,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "10:38",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106791.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106401.html"
 },
 {
 "time": "10:49",
@@ -530,7 +530,7 @@
 "days": "",
 "platform": "3",
 "dep": "10:49",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077861.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077561.html"
 },
 {
 "time": "10:50",
@@ -541,7 +541,7 @@
 "days": "",
 "platform": "2",
 "dep": "10:50",
-"url": "https://timetables.jreast.co.jp/2612/train/085/088001.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087661.html"
 },
 {
 "time": "11:00",
@@ -552,7 +552,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "11:00",
-"url": "https://timetables.jreast.co.jp/2612/train/085/086831.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/086531.html"
 },
 {
 "time": "11:10",
@@ -563,7 +563,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "11:10",
-"url": "https://timetables.jreast.co.jp/2612/train/130/132611.html"
+"url": "https://timetables.jreast.co.jp/2701/train/130/131941.html"
 },
 {
 "time": "11:19",
@@ -574,7 +574,7 @@
 "days": "",
 "platform": "3",
 "dep": "11:19",
-"url": "https://timetables.jreast.co.jp/2612/train/065/066951.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066701.html"
 },
 {
 "time": "11:29",
@@ -585,7 +585,7 @@
 "days": "",
 "platform": "2",
 "dep": "11:29",
-"url": "https://timetables.jreast.co.jp/2612/train/100/101561.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/101171.html"
 },
 {
 "time": "11:38",
@@ -596,7 +596,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "11:38",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093661.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093321.html"
 },
 {
 "time": "11:48",
@@ -607,7 +607,7 @@
 "days": "",
 "platform": "3",
 "dep": "11:48",
-"url": "https://timetables.jreast.co.jp/2612/train/085/088011.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087671.html"
 },
 {
 "time": "12:00",
@@ -618,7 +618,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "12:00",
-"url": "https://timetables.jreast.co.jp/2612/train/020/023671.html"
+"url": "https://timetables.jreast.co.jp/2701/train/020/023641.html"
 },
 {
 "time": "12:09",
@@ -629,7 +629,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "12:09",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077871.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077571.html"
 },
 {
 "time": "12:19",
@@ -640,7 +640,7 @@
 "days": "",
 "platform": "3",
 "dep": "12:19",
-"url": "https://timetables.jreast.co.jp/2612/train/080/081141.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080841.html"
 },
 {
 "time": "12:29",
@@ -651,7 +651,7 @@
 "days": "",
 "platform": "2",
 "dep": "12:29",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077891.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077591.html"
 },
 {
 "time": "12:38",
@@ -662,7 +662,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "12:38",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106801.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106411.html"
 },
 {
 "time": "12:48",
@@ -673,7 +673,7 @@
 "days": "",
 "platform": "3",
 "dep": "12:48",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077901.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077601.html"
 },
 {
 "time": "13:01",
@@ -684,7 +684,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "13:01",
-"url": "https://timetables.jreast.co.jp/2612/train/085/086851.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/086551.html"
 },
 {
 "time": "13:10",
@@ -695,7 +695,7 @@
 "days": "",
 "platform": "3",
 "dep": "13:10",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077611.html"
 },
 {
 "time": "13:19",
@@ -706,7 +706,7 @@
 "days": "",
 "platform": "3",
 "dep": "13:19",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106811.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106421.html"
 },
 {
 "time": "13:29",
@@ -717,7 +717,7 @@
 "days": "",
 "platform": "2",
 "dep": "13:29",
-"url": "https://timetables.jreast.co.jp/2612/train/035/038171.html"
+"url": "https://timetables.jreast.co.jp/2701/train/035/038041.html"
 },
 {
 "time": "13:38",
@@ -728,7 +728,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "13:38",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093671.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093331.html"
 },
 {
 "time": "13:48",
@@ -739,7 +739,7 @@
 "days": "",
 "platform": "3",
 "dep": "13:48",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077921.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077621.html"
 },
 {
 "time": "14:01",
@@ -750,7 +750,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "14:01",
-"url": "https://timetables.jreast.co.jp/2612/train/020/023691.html"
+"url": "https://timetables.jreast.co.jp/2701/train/020/023661.html"
 },
 {
 "time": "14:10",
@@ -761,7 +761,7 @@
 "days": "",
 "platform": "3",
 "dep": "14:10",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077931.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077631.html"
 },
 {
 "time": "14:19",
@@ -772,7 +772,7 @@
 "days": "",
 "platform": "3",
 "dep": "14:19",
-"url": "https://timetables.jreast.co.jp/2612/train/065/066961.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066711.html"
 },
 {
 "time": "14:29",
@@ -783,7 +783,7 @@
 "days": "",
 "platform": "2",
 "dep": "14:29",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077941.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077641.html"
 },
 {
 "time": "14:38",
@@ -794,7 +794,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "14:38",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106821.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106431.html"
 },
 {
 "time": "14:48",
@@ -805,7 +805,7 @@
 "days": "",
 "platform": "3",
 "dep": "14:48",
-"url": "https://timetables.jreast.co.jp/2612/train/035/038191.html"
+"url": "https://timetables.jreast.co.jp/2701/train/035/038061.html"
 },
 {
 "time": "15:01",
@@ -816,7 +816,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "15:01",
-"url": "https://timetables.jreast.co.jp/2612/train/085/086871.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/086571.html"
 },
 {
 "time": "15:10",
@@ -827,7 +827,7 @@
 "days": "",
 "platform": "3",
 "dep": "15:10",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077951.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077651.html"
 },
 {
 "time": "15:19",
@@ -838,7 +838,7 @@
 "days": "",
 "platform": "3",
 "dep": "15:19",
-"url": "https://timetables.jreast.co.jp/2612/train/080/081151.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080851.html"
 },
 {
 "time": "15:29",
@@ -849,7 +849,7 @@
 "days": "",
 "platform": "2",
 "dep": "15:29",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077961.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077661.html"
 },
 {
 "time": "15:38",
@@ -860,7 +860,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "15:38",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093681.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093341.html"
 },
 {
 "time": "15:49",
@@ -871,7 +871,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "15:49",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077971.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077671.html"
 },
 {
 "time": "16:01",
@@ -882,7 +882,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "16:01",
-"url": "https://timetables.jreast.co.jp/2612/train/020/023711.html"
+"url": "https://timetables.jreast.co.jp/2701/train/020/023681.html"
 },
 {
 "time": "16:09",
@@ -893,7 +893,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "16:09",
-"url": "https://timetables.jreast.co.jp/2612/train/035/038201.html"
+"url": "https://timetables.jreast.co.jp/2701/train/035/038071.html"
 },
 {
 "time": "16:19",
@@ -904,7 +904,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "16:19",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106831.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106441.html"
 },
 {
 "time": "16:30",
@@ -915,7 +915,7 @@
 "days": "",
 "platform": "2",
 "dep": "16:30",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106841.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106451.html"
 },
 {
 "time": "16:40",
@@ -926,7 +926,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "16:40",
-"url": "https://timetables.jreast.co.jp/2612/train/075/077991.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077691.html"
 },
 {
 "time": "16:46",
@@ -937,7 +937,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "16:46",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078011.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077711.html"
 },
 {
 "time": "16:50",
@@ -948,7 +948,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "16:50",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106851.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106461.html"
 },
 {
 "time": "17:00",
@@ -959,7 +959,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "17:00",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106861.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106471.html"
 },
 {
 "time": "17:07",
@@ -970,7 +970,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "17:07",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078031.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077731.html"
 },
 {
 "time": "17:14",
@@ -981,7 +981,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "17:14",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106881.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106491.html"
 },
 {
 "time": "17:20",
@@ -992,7 +992,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "17:20",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078051.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077751.html"
 },
 {
 "time": "17:31",
@@ -1003,7 +1003,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "17:31",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093741.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093401.html"
 },
 {
 "time": "17:39",
@@ -1014,7 +1014,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "17:39",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078071.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077771.html"
 },
 {
 "time": "17:48",
@@ -1025,7 +1025,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "17:48",
-"url": "https://timetables.jreast.co.jp/2612/train/050/051121.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050941.html"
 },
 {
 "time": "18:00",
@@ -1036,7 +1036,7 @@
 "days": "",
 "platform": "2",
 "dep": "18:00",
-"url": "https://timetables.jreast.co.jp/2612/train/100/101501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/101111.html"
 },
 {
 "time": "18:07",
@@ -1047,7 +1047,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "18:07",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106891.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106501.html"
 },
 {
 "time": "18:17",
@@ -1058,7 +1058,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "18:17",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078091.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077791.html"
 },
 {
 "time": "18:24",
@@ -1069,7 +1069,7 @@
 "days": "",
 "platform": "3",
 "dep": "18:24",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106901.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106511.html"
 },
 {
 "time": "18:30",
@@ -1080,7 +1080,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "18:30",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078111.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077811.html"
 },
 {
 "time": "18:38",
@@ -1091,7 +1091,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "18:38",
-"url": "https://timetables.jreast.co.jp/2612/train/090/093751.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093411.html"
 },
 {
 "time": "18:45",
@@ -1102,7 +1102,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "18:45",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078131.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077831.html"
 },
 {
 "time": "18:51",
@@ -1113,7 +1113,7 @@
 "days": "",
 "platform": "3",
 "dep": "18:51",
-"url": "https://timetables.jreast.co.jp/2612/train/015/018801.html"
+"url": "https://timetables.jreast.co.jp/2701/train/015/018801.html"
 },
 {
 "time": "19:00",
@@ -1124,7 +1124,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "19:00",
-"url": "https://timetables.jreast.co.jp/2612/train/050/051181.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/051001.html"
 },
 {
 "time": "19:03",
@@ -1135,7 +1135,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:03",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078151.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077851.html"
 },
 {
 "time": "19:10",
@@ -1146,7 +1146,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:10",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106521.html"
 },
 {
 "time": "19:15",
@@ -1157,7 +1157,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:15",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078171.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077871.html"
 },
 {
 "time": "19:22",
@@ -1168,7 +1168,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:22",
-"url": "https://timetables.jreast.co.jp/2612/train/065/066971.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066721.html"
 },
 {
 "time": "19:30",
@@ -1179,7 +1179,7 @@
 "days": "",
 "platform": "2",
 "dep": "19:30",
-"url": "https://timetables.jreast.co.jp/2612/train/065/066981.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066731.html"
 },
 {
 "time": "19:34",
@@ -1190,7 +1190,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:34",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078191.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077891.html"
 },
 {
 "time": "19:39",
@@ -1201,7 +1201,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:39",
-"url": "https://timetables.jreast.co.jp/2612/train/080/081081.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080781.html"
 },
 {
 "time": "19:46",
@@ -1212,7 +1212,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:46",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078211.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077911.html"
 },
 {
 "time": "19:52",
@@ -1223,7 +1223,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "19:52",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106921.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106531.html"
 },
 {
 "time": "20:00",
@@ -1234,7 +1234,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "20:00",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078231.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077931.html"
 },
 {
 "time": "20:10",
@@ -1245,7 +1245,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "20:10",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106931.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106541.html"
 },
 {
 "time": "20:17",
@@ -1256,7 +1256,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "20:17",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078251.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077951.html"
 },
 {
 "time": "20:30",
@@ -1267,7 +1267,7 @@
 "days": "平日運転",
 "platform": "2",
 "dep": "20:30",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106951.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106561.html"
 },
 {
 "time": "20:38",
@@ -1278,7 +1278,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "20:38",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078271.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077971.html"
 },
 {
 "time": "20:49",
@@ -1289,7 +1289,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "20:49",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106961.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106571.html"
 },
 {
 "time": "20:59",
@@ -1300,7 +1300,7 @@
 "days": "",
 "platform": "2",
 "dep": "20:59",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077991.html"
 },
 {
 "time": "21:03",
@@ -1311,7 +1311,7 @@
 "days": "",
 "platform": "3",
 "dep": "21:03",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106971.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106581.html"
 },
 {
 "time": "21:13",
@@ -1322,7 +1322,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "21:13",
-"url": "https://timetables.jreast.co.jp/2612/train/050/050591.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050411.html"
 },
 {
 "time": "21:22",
@@ -1333,7 +1333,7 @@
 "days": "",
 "platform": "3",
 "dep": "21:22",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106981.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106591.html"
 },
 {
 "time": "21:34",
@@ -1344,7 +1344,7 @@
 "days": "",
 "platform": "3",
 "dep": "21:34",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078301.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078001.html"
 },
 {
 "time": "21:44",
@@ -1355,7 +1355,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "21:44",
-"url": "https://timetables.jreast.co.jp/2612/train/105/106991.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106601.html"
 },
 {
 "time": "21:59",
@@ -1366,7 +1366,7 @@
 "days": "",
 "platform": "2",
 "dep": "21:59",
-"url": "https://timetables.jreast.co.jp/2612/train/085/088021.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087681.html"
 },
 {
 "time": "22:06",
@@ -1377,7 +1377,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "22:06",
-"url": "https://timetables.jreast.co.jp/2612/train/065/066991.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066741.html"
 },
 {
 "time": "22:18",
@@ -1388,7 +1388,7 @@
 "days": "",
 "platform": "3",
 "dep": "22:18",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078311.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078011.html"
 },
 {
 "time": "22:35",
@@ -1399,7 +1399,7 @@
 "days": "",
 "platform": "3",
 "dep": "22:35",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107001.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106611.html"
 },
 {
 "time": "22:43",
@@ -1410,7 +1410,7 @@
 "days": "",
 "platform": "3",
 "dep": "22:43",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078021.html"
 },
 {
 "time": "22:54",
@@ -1421,7 +1421,7 @@
 "days": "",
 "platform": "3",
 "dep": "22:54",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107011.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106621.html"
 },
 {
 "time": "23:05",
@@ -1432,7 +1432,7 @@
 "days": "",
 "platform": "3",
 "dep": "23:05",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078331.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078031.html"
 },
 {
 "time": "23:14",
@@ -1443,7 +1443,7 @@
 "days": "",
 "platform": "3",
 "dep": "23:14",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078341.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078041.html"
 },
 {
 "time": "23:24",
@@ -1454,7 +1454,7 @@
 "days": "",
 "platform": "3",
 "dep": "23:24",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107021.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106631.html"
 },
 {
 "time": "23:31",
@@ -1465,7 +1465,7 @@
 "days": "",
 "platform": "3",
 "dep": "23:31",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107031.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106641.html"
 },
 {
 "time": "23:41",
@@ -1476,7 +1476,7 @@
 "days": "",
 "platform": "3",
 "dep": "23:41",
-"url": "https://timetables.jreast.co.jp/2612/train/075/078351.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/078051.html"
 },
 {
 "time": "23:52",
@@ -1487,7 +1487,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "23:52",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107041.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106651.html"
 },
 {
 "time": "0:03",
@@ -1498,7 +1498,7 @@
 "days": "",
 "platform": "3",
 "dep": "24:03",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107051.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106661.html"
 },
 {
 "time": "0:15",
@@ -1509,7 +1509,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "24:15",
-"url": "https://timetables.jreast.co.jp/2612/train/105/107061.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106671.html"
 },
 {
 "time": "0:24",
@@ -1520,7 +1520,7 @@
 "days": "平日運転",
 "platform": "3",
 "dep": "24:24",
-"url": "https://timetables.jreast.co.jp/2612/train/065/067001.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066751.html"
 }
 ]
 }

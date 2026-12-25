@@ -4,11 +4,11 @@
 "sources": [
 {
 "name": "JR東日本 時刻表 品川駅 上野東京ライン(常磐線)（各列車の停車駅一覧ページ）",
-"url": "https://timetables.jreast.co.jp/2612/timetable/tt0788/0788110.html",
-"version": "2612"
+"url": "https://timetables.jreast.co.jp/2701/timetable/tt0788/0788110.html",
+"version": "2701"
 }
 ],
-"imported": "2026-11-20",
+"imported": "2026-12-25",
 "note": "stops の arr=着, dep=発（時刻表どおり）。platform=番線。type は駅時刻表の印（空=普通、快=快速、特快=特別快速、特ひ/特と=特急）、misc の ◆ は運転日注意（日付限定）。name は列車ページの題名。days は運転日。"
 },
 "trains": [
@@ -196,7 +196,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050241.html"
 },
 {
 "shinagawaDep": "6:45",
@@ -280,7 +280,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/047901.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/047741.html"
 },
 {
 "shinagawaDep": "7:15",
@@ -376,7 +376,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050111.html"
 },
 {
 "shinagawaDep": "7:22",
@@ -502,7 +502,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077261.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076961.html"
 },
 {
 "shinagawaDep": "7:43",
@@ -640,7 +640,7 @@
 "platform": "1"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076641.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076341.html"
 },
 {
 "shinagawaDep": "8:13",
@@ -706,7 +706,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076121.html"
 },
 {
 "shinagawaDep": "8:43",
@@ -796,7 +796,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050301.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050121.html"
 },
 {
 "shinagawaDep": "9:09",
@@ -922,7 +922,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076991.html"
 },
 {
 "shinagawaDep": "9:15",
@@ -988,7 +988,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076441.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076141.html"
 },
 {
 "shinagawaDep": "9:38",
@@ -1114,7 +1114,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087871.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087531.html"
 },
 {
 "shinagawaDep": "9:45",
@@ -1186,7 +1186,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/047911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/047751.html"
 },
 {
 "shinagawaDep": "9:52",
@@ -1312,7 +1312,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077311.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077011.html"
 },
 {
 "shinagawaDep": "10:14",
@@ -1378,7 +1378,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048361.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048201.html"
 },
 {
 "shinagawaDep": "10:17",
@@ -1504,7 +1504,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077331.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077031.html"
 },
 {
 "shinagawaDep": "10:36",
@@ -1630,7 +1630,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077351.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077051.html"
 },
 {
 "shinagawaDep": "10:45",
@@ -1726,7 +1726,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048371.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048211.html"
 },
 {
 "shinagawaDep": "10:52",
@@ -1798,7 +1798,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184831.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183181.html"
 },
 {
 "shinagawaDep": "10:55",
@@ -1924,7 +1924,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050301.html"
 },
 {
 "shinagawaDep": "11:15",
@@ -1990,7 +1990,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048221.html"
 },
 {
 "shinagawaDep": "11:17",
@@ -2116,7 +2116,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077371.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077071.html"
 },
 {
 "shinagawaDep": "11:35",
@@ -2242,7 +2242,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077081.html"
 },
 {
 "shinagawaDep": "11:45",
@@ -2314,7 +2314,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048391.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048231.html"
 },
 {
 "shinagawaDep": "11:55",
@@ -2440,7 +2440,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077391.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077091.html"
 },
 {
 "shinagawaDep": "12:15",
@@ -2506,7 +2506,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048401.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048241.html"
 },
 {
 "shinagawaDep": "12:17",
@@ -2632,7 +2632,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050321.html"
 },
 {
 "shinagawaDep": "12:35",
@@ -2758,7 +2758,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077411.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077111.html"
 },
 {
 "shinagawaDep": "12:45",
@@ -2896,7 +2896,7 @@
 "platform": "6"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/060/064381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/060/064131.html"
 },
 {
 "shinagawaDep": "12:52",
@@ -2968,7 +2968,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184841.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183191.html"
 },
 {
 "shinagawaDep": "12:55",
@@ -3094,7 +3094,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077121.html"
 },
 {
 "shinagawaDep": "13:15",
@@ -3160,7 +3160,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076461.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076161.html"
 },
 {
 "shinagawaDep": "13:17",
@@ -3286,7 +3286,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077131.html"
 },
 {
 "shinagawaDep": "13:35",
@@ -3412,7 +3412,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/100/101281.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/100891.html"
 },
 {
 "shinagawaDep": "13:45",
@@ -3484,7 +3484,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048411.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048251.html"
 },
 {
 "shinagawaDep": "13:52",
@@ -3574,7 +3574,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184851.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183201.html"
 },
 {
 "shinagawaDep": "13:55",
@@ -3754,7 +3754,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077441.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077141.html"
 },
 {
 "shinagawaDep": "14:15",
@@ -3820,7 +3820,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048261.html"
 },
 {
 "shinagawaDep": "14:17",
@@ -4006,7 +4006,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077451.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077151.html"
 },
 {
 "shinagawaDep": "14:35",
@@ -4186,7 +4186,7 @@
 "platform": "6"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077461.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077161.html"
 },
 {
 "shinagawaDep": "14:45",
@@ -4276,7 +4276,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048271.html"
 },
 {
 "shinagawaDep": "14:55",
@@ -4378,7 +4378,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077181.html"
 },
 {
 "shinagawaDep": "15:15",
@@ -4444,7 +4444,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048441.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048281.html"
 },
 {
 "shinagawaDep": "15:17",
@@ -4570,7 +4570,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077201.html"
 },
 {
 "shinagawaDep": "15:35",
@@ -4804,7 +4804,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/130/132401.html"
+"url": "https://timetables.jreast.co.jp/2701/train/130/131731.html"
 },
 {
 "shinagawaDep": "15:45",
@@ -4888,7 +4888,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/095/098771.html"
+"url": "https://timetables.jreast.co.jp/2701/train/095/098391.html"
 },
 {
 "shinagawaDep": "15:55",
@@ -4990,7 +4990,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077511.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077211.html"
 },
 {
 "shinagawaDep": "16:15",
@@ -5056,7 +5056,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048451.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048291.html"
 },
 {
 "shinagawaDep": "16:17",
@@ -5182,7 +5182,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077221.html"
 },
 {
 "shinagawaDep": "16:35",
@@ -5416,7 +5416,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077531.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077231.html"
 },
 {
 "shinagawaDep": "16:45",
@@ -5566,7 +5566,7 @@
 "platform": "1"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/095/098781.html"
+"url": "https://timetables.jreast.co.jp/2701/train/095/098401.html"
 },
 {
 "shinagawaDep": "16:55",
@@ -5752,7 +5752,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077541.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077241.html"
 },
 {
 "shinagawaDep": "17:06",
@@ -5842,7 +5842,7 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051041.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050861.html"
 },
 {
 "shinagawaDep": "17:15",
@@ -5920,7 +5920,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050141.html"
 },
 {
 "shinagawaDep": "17:22",
@@ -6106,7 +6106,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077561.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077261.html"
 },
 {
 "shinagawaDep": "17:30",
@@ -6196,7 +6196,7 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106551.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106161.html"
 },
 {
 "shinagawaDep": "17:45",
@@ -6286,7 +6286,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048461.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048301.html"
 },
 {
 "shinagawaDep": "17:48",
@@ -6466,7 +6466,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077581.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077281.html"
 },
 {
 "shinagawaDep": "18:07",
@@ -6598,7 +6598,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051081.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050901.html"
 },
 {
 "shinagawaDep": "18:15",
@@ -6706,7 +6706,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076471.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076171.html"
 },
 {
 "shinagawaDep": "18:24",
@@ -6892,7 +6892,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050511.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050331.html"
 },
 {
 "shinagawaDep": "18:33",
@@ -7024,7 +7024,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051071.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050891.html"
 },
 {
 "shinagawaDep": "18:45",
@@ -7120,7 +7120,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048471.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048311.html"
 },
 {
 "shinagawaDep": "18:55",
@@ -7306,7 +7306,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077641.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077341.html"
 },
 {
 "shinagawaDep": "19:03",
@@ -7314,7 +7314,7 @@
 "destMark": "勝",
 "misc": "◆",
 "name": "時刻表（停車駅一覧）\n特急ときわ 97号（品川－勝田）",
-"days": "１２月２５日までの金曜・１月８日～２月２６日の金曜と１２月２８日運転",
+"days": "１２月２５・２８日と１月８日～２月２６日の金曜運転",
 "origin": "品川",
 "stops": [
 {
@@ -7384,7 +7384,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/130/132811.html"
+"url": "https://timetables.jreast.co.jp/2701/train/130/132141.html"
 },
 {
 "shinagawaDep": "19:09",
@@ -7474,7 +7474,7 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106581.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106191.html"
 },
 {
 "shinagawaDep": "19:15",
@@ -7558,7 +7558,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076491.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076191.html"
 },
 {
 "shinagawaDep": "19:27",
@@ -7744,7 +7744,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077681.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077381.html"
 },
 {
 "shinagawaDep": "19:34",
@@ -7876,7 +7876,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106601.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106211.html"
 },
 {
 "shinagawaDep": "19:45",
@@ -7966,7 +7966,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048321.html"
 },
 {
 "shinagawaDep": "19:54",
@@ -8092,7 +8092,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077721.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077421.html"
 },
 {
 "shinagawaDep": "20:04",
@@ -8182,7 +8182,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/065/066941.html"
+"url": "https://timetables.jreast.co.jp/2701/train/065/066691.html"
 },
 {
 "shinagawaDep": "20:15",
@@ -8290,7 +8290,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076511.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076211.html"
 },
 {
 "shinagawaDep": "20:25",
@@ -8416,7 +8416,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077741.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077441.html"
 },
 {
 "shinagawaDep": "20:33",
@@ -8548,7 +8548,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/080/081061.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080761.html"
 },
 {
 "shinagawaDep": "20:45",
@@ -8644,7 +8644,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048491.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048331.html"
 },
 {
 "shinagawaDep": "20:54",
@@ -8770,7 +8770,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077761.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077461.html"
 },
 {
 "shinagawaDep": "21:06",
@@ -8860,7 +8860,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106641.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106251.html"
 },
 {
 "shinagawaDep": "21:15",
@@ -8956,7 +8956,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050331.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050151.html"
 },
 {
 "shinagawaDep": "21:26",
@@ -9046,7 +9046,7 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106661.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106271.html"
 },
 {
 "shinagawaDep": "21:39",
@@ -9172,7 +9172,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077781.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077481.html"
 },
 {
 "shinagawaDep": "21:45",
@@ -9268,7 +9268,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076221.html"
 },
 {
 "shinagawaDep": "21:55",
@@ -9454,7 +9454,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/100/101321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/100931.html"
 },
 {
 "shinagawaDep": "22:07",
@@ -9544,7 +9544,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106681.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106291.html"
 },
 {
 "shinagawaDep": "22:15",
@@ -9610,7 +9610,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076531.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076231.html"
 },
 {
 "shinagawaDep": "22:26",
@@ -9742,7 +9742,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106691.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106301.html"
 },
 {
 "shinagawaDep": "22:36",
@@ -9928,7 +9928,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087571.html"
 },
 {
 "shinagawaDep": "22:45",
@@ -10018,7 +10018,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050341.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050161.html"
 },
 {
 "shinagawaDep": "22:56",
@@ -10144,7 +10144,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087921.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087581.html"
 }
 ]
 }

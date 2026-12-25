@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-25",
  "jr": {
-  "siteVersion": "2612",
+  "siteVersion": "2701",
   "dataVersions": [
    "2612"
   ],
-  "changed": false,
+  "changed": true,
   "missing": []
  },
  "ekitan": [
@@ -172,49 +172,49 @@
   {
    "name": "toei-asakusa-nihombashi-nishimagome",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-shinagawa-down",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-yokohama-down",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-yokohama-up",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "toei-asakusa-nihombashi-oshiage",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-kurihama-kitakurihama-down",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   },
   {
    "name": "keikyu-kurihama-miurakaigan-down",
    "dayKind": "holiday",
-   "status": "新しい曜日種別（data に無い）"
+   "status": "同じ"
   }
  ],
  "bus": [
   {
-   "title": "【金町営業所】（金63系統）水元公園循環線　2026年の運行終了につきまして",
-   "link": "https://www.keiseibus.co.jp/%e3%80%90%e9%87%91%e7%94%ba%e5%96%b6%e6%a5%ad%e6%89%80%e3%80%91%ef%bc%88%e9%87%9163%e7%b3%bb%e7%b5%b1%ef%bc%89%e6%b0%b4%e5%85%83%e5%85%ac%e5%9c%92%e5%be%aa%e7%92%b0%e7%b7%9a%e3%80%802026%e5%b9%b4/",
-   "date": "2026-12-01"
+   "title": "【京成バス東京】東京BRT線　新豊洲停留所新設につきまして",
+   "link": "https://www.keiseibus.co.jp/%e3%80%90%e4%ba%ac%e6%88%90%e3%83%90%e3%82%b9%e6%9d%b1%e4%ba%ac%e3%80%91%e6%9d%b1%e4%ba%acbrt%e7%b7%9a%e3%80%80%e6%96%b0%e8%b1%8a%e6%b4%b2%e5%81%9c%e7%95%99%e6%89%80%e6%96%b0%e8%a8%ad%e3%81%ab/",
+   "date": "2026-12-18"
   },
   {
-   "title": "【京成バス東京】東京木更津線　迂回運行による『君津製鉄所』乗入再開について",
-   "link": "https://www.keiseibus.co.jp/%e3%80%90%e4%ba%ac%e6%88%90%e3%83%90%e3%82%b9%e6%9d%b1%e4%ba%ac%e3%80%91%e6%9d%b1%e4%ba%ac%e6%9c%a8%e6%9b%b4%e6%b4%a5%e7%b7%9a%e3%80%80%e8%bf%82%e5%9b%9e%e9%81%8b%e8%a1%8c%e3%81%ab%e3%82%88%e3%82%8b/",
-   "date": "2026-12-07"
+   "title": "【京成バス東京・葛飾営業所】浅草寺初詣に伴う道路規制による迂回運行のお知らせ1/1～1/3",
+   "link": "https://www.keiseibus.co.jp/%e3%80%90%e4%ba%ac%e6%88%90%e3%83%90%e3%82%b9%e6%9d%b1%e4%ba%ac%e3%83%bb%e8%91%9b%e9%a3%be%e5%96%b6%e6%a5%ad%e6%89%80%e3%80%91%e6%b5%85%e8%8d%89%e5%af%ba%e5%88%9d%e8%a9%a3%e3%81%ab%e4%bc%b4%e3%81%86/",
+   "date": "2026-12-16"
   }
  ]
 }

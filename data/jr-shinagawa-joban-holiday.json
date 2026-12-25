@@ -4,126 +4,18 @@
 "sources": [
 {
 "name": "JR東日本 時刻表 品川駅 上野東京ライン(常磐線)（各列車の停車駅一覧ページ）",
-"url": "https://timetables.jreast.co.jp/2612/timetable/tt0788/0788111.html",
-"version": "2612"
+"url": "https://timetables.jreast.co.jp/2701/timetable/tt0788/0788111.html",
+"version": "2701"
 }
 ],
-"imported": "2026-11-20",
+"imported": "2026-12-25",
 "note": "stops の arr=着, dep=発（時刻表どおり）。platform=番線。type は駅時刻表の印（空=普通、快=快速、特快=特別快速、特ひ/特と=特急）、misc の ◆ は運転日注意（日付限定）。name は列車ページの題名。days は運転日。"
 },
 "trains": [
 {
-"shinagawaDep": "5:12",
-"type": "特と百",
-"destMark": "",
-"misc": "◆",
-"name": "時刻表（停車駅一覧）\n特急ときわ３１号（百里基地航空祭３１号）（品川－勝田）",
-"days": "１２月６日運転",
-"origin": "品川",
-"stops": [
-{
-"station": "品川",
-"arr": null,
-"dep": "05:12",
-"platform": "9"
-},
-{
-"station": "東京",
-"arr": "05:20",
-"dep": "05:21",
-"platform": "7"
-},
-{
-"station": "上野",
-"arr": "05:26",
-"dep": "05:27",
-"platform": "8"
-},
-{
-"station": "柏",
-"arr": "05:46",
-"dep": "05:46",
-"platform": null
-},
-{
-"station": "石岡",
-"arr": "06:20",
-"dep": "06:21",
-"platform": null
-},
-{
-"station": "水戸",
-"arr": "06:49",
-"dep": "06:50",
-"platform": "4"
-},
-{
-"station": "勝田",
-"arr": "06:55",
-"dep": null,
-"platform": null
-}
-],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184971.html"
-},
-{
-"shinagawaDep": "5:46",
-"type": "特と百",
-"destMark": "",
-"misc": "◆",
-"name": "時刻表（停車駅一覧）\n特急ときわ３５号（百里基地航空祭３５号）（品川－勝田）",
-"days": "１２月６日運転",
-"origin": "品川",
-"stops": [
-{
-"station": "品川",
-"arr": null,
-"dep": "05:46",
-"platform": "10"
-},
-{
-"station": "東京",
-"arr": "05:54",
-"dep": "05:55",
-"platform": "8"
-},
-{
-"station": "上野",
-"arr": "06:01",
-"dep": "06:02",
-"platform": "8"
-},
-{
-"station": "柏",
-"arr": "06:21",
-"dep": "06:21",
-"platform": null
-},
-{
-"station": "石岡",
-"arr": "06:56",
-"dep": "06:57",
-"platform": null
-},
-{
-"station": "水戸",
-"arr": "07:16",
-"dep": "07:17",
-"platform": "4"
-},
-{
-"station": "勝田",
-"arr": "07:22",
-"dep": null,
-"platform": null
-}
-],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184981.html"
-},
-{
 "shinagawaDep": "6:25",
 "type": "特と勝",
-"destMark": "",
+"destMark": "勝",
 "misc": "◆",
 "name": "時刻表（停車駅一覧）\n特急ときわ３３号（勝田全国マラソン３３号）（品川－勝田）",
 "days": "１月３１日運転",
@@ -166,12 +58,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183261.html"
 },
 {
 "shinagawaDep": "6:35",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -352,7 +244,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050251.html"
 },
 {
 "shinagawaDep": "6:45",
@@ -436,12 +328,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/047901.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/047741.html"
 },
 {
 "shinagawaDep": "6:52",
 "type": "特と勝",
-"destMark": "",
+"destMark": "勝",
 "misc": "◆",
 "name": "時刻表（停車駅一覧）\n特急ときわ３５号（勝田全国マラソン３５号）（品川－勝田）",
 "days": "１月３１日運転",
@@ -484,7 +376,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184921.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183271.html"
 },
 {
 "shinagawaDep": "7:15",
@@ -580,12 +472,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050111.html"
 },
 {
 "shinagawaDep": "7:23",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -706,7 +598,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077271.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076971.html"
 },
 {
 "shinagawaDep": "7:43",
@@ -844,12 +736,12 @@
 "platform": "1"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076652.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076351.html"
 },
 {
 "shinagawaDep": "8:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 53号（品川－勝田）",
 "days": "土曜・休日運転",
@@ -910,7 +802,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076131.html"
 },
 {
 "shinagawaDep": "8:45",
@@ -1000,12 +892,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050311.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050131.html"
 },
 {
 "shinagawaDep": "8:56",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1126,12 +1018,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/100/101631.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/101241.html"
 },
 {
 "shinagawaDep": "9:09",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1252,12 +1144,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077301.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077001.html"
 },
 {
 "shinagawaDep": "9:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 55号（品川－勝田）",
 "days": "土曜・休日運転",
@@ -1318,12 +1210,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076451.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076151.html"
 },
 {
 "shinagawaDep": "9:23",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1444,7 +1336,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087881.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087541.html"
 },
 {
 "shinagawaDep": "9:45",
@@ -1516,12 +1408,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/047911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/047751.html"
 },
 {
 "shinagawaDep": "9:55",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1642,12 +1534,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077021.html"
 },
 {
 "shinagawaDep": "10:14",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 57号（品川－勝田）",
 "days": "",
@@ -1708,12 +1600,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048361.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048201.html"
 },
 {
 "shinagawaDep": "10:16",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1834,12 +1726,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077341.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077041.html"
 },
 {
 "shinagawaDep": "10:33",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -1960,7 +1852,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077361.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077061.html"
 },
 {
 "shinagawaDep": "10:45",
@@ -2056,7 +1948,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048371.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048211.html"
 },
 {
 "shinagawaDep": "10:52",
@@ -2128,12 +2020,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184832.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183182.html"
 },
 {
 "shinagawaDep": "10:55",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -2254,12 +2146,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050491.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050311.html"
 },
 {
 "shinagawaDep": "11:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 59号（品川－勝田）",
 "days": "",
@@ -2320,12 +2212,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048221.html"
 },
 {
 "shinagawaDep": "11:17",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -2446,12 +2338,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077371.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077071.html"
 },
 {
 "shinagawaDep": "11:35",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -2572,7 +2464,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077081.html"
 },
 {
 "shinagawaDep": "11:45",
@@ -2644,12 +2536,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048391.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048231.html"
 },
 {
 "shinagawaDep": "11:55",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -2770,12 +2662,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077401.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077101.html"
 },
 {
 "shinagawaDep": "12:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 61号（品川－勝田）",
 "days": "",
@@ -2836,12 +2728,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048401.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048241.html"
 },
 {
 "shinagawaDep": "12:17",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -2962,12 +2854,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050321.html"
 },
 {
 "shinagawaDep": "12:35",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -3088,7 +2980,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077411.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077111.html"
 },
 {
 "shinagawaDep": "12:45",
@@ -3226,7 +3118,7 @@
 "platform": "6"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/060/064381.html"
+"url": "https://timetables.jreast.co.jp/2701/train/060/064131.html"
 },
 {
 "shinagawaDep": "12:52",
@@ -3298,12 +3190,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184841.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183191.html"
 },
 {
 "shinagawaDep": "12:55",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -3424,12 +3316,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077121.html"
 },
 {
 "shinagawaDep": "13:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 63号（品川－勝田）",
 "days": "",
@@ -3490,12 +3382,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076461.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076161.html"
 },
 {
 "shinagawaDep": "13:17",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -3616,12 +3508,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077131.html"
 },
 {
 "shinagawaDep": "13:36",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -3742,7 +3634,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/100/101291.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/100901.html"
 },
 {
 "shinagawaDep": "13:45",
@@ -3814,7 +3706,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048411.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048251.html"
 },
 {
 "shinagawaDep": "13:52",
@@ -3904,7 +3796,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/184851.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/183201.html"
 },
 {
 "shinagawaDep": "13:55",
@@ -4084,12 +3976,12 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077441.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077141.html"
 },
 {
 "shinagawaDep": "14:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 65号（品川－勝田）",
 "days": "",
@@ -4150,12 +4042,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048421.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048261.html"
 },
 {
 "shinagawaDep": "14:17",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "",
@@ -4336,7 +4228,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077451.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077151.html"
 },
 {
 "shinagawaDep": "14:35",
@@ -4516,7 +4408,7 @@
 "platform": "6"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077471.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077171.html"
 },
 {
 "shinagawaDep": "14:45",
@@ -4606,12 +4498,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048431.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048271.html"
 },
 {
 "shinagawaDep": "14:55",
 "type": "特快",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -4708,12 +4600,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077181.html"
 },
 {
 "shinagawaDep": "15:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 67号（品川－勝田）",
 "days": "",
@@ -4774,12 +4666,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048441.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048281.html"
 },
 {
 "shinagawaDep": "15:17",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -4900,7 +4792,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077201.html"
 },
 {
 "shinagawaDep": "15:35",
@@ -5134,7 +5026,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/130/132401.html"
+"url": "https://timetables.jreast.co.jp/2701/train/130/131731.html"
 },
 {
 "shinagawaDep": "15:45",
@@ -5218,12 +5110,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/095/098771.html"
+"url": "https://timetables.jreast.co.jp/2701/train/095/098391.html"
 },
 {
 "shinagawaDep": "15:55",
 "type": "特快",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -5320,12 +5212,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077511.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077211.html"
 },
 {
 "shinagawaDep": "16:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 69号（品川－勝田）",
 "days": "",
@@ -5386,12 +5278,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048451.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048291.html"
 },
 {
 "shinagawaDep": "16:17",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -5512,7 +5404,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077221.html"
 },
 {
 "shinagawaDep": "16:35",
@@ -5746,7 +5638,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077531.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077231.html"
 },
 {
 "shinagawaDep": "16:45",
@@ -5896,12 +5788,12 @@
 "platform": "1"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/095/098781.html"
+"url": "https://timetables.jreast.co.jp/2701/train/095/098401.html"
 },
 {
 "shinagawaDep": "16:54",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -6082,7 +5974,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077551.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077251.html"
 },
 {
 "shinagawaDep": "17:06",
@@ -6172,12 +6064,12 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051051.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050871.html"
 },
 {
 "shinagawaDep": "17:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 71号（品川－勝田）",
 "days": "",
@@ -6250,12 +6142,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050141.html"
 },
 {
 "shinagawaDep": "17:17",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -6436,7 +6328,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077572.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077271.html"
 },
 {
 "shinagawaDep": "17:35",
@@ -6568,7 +6460,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106562.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106172.html"
 },
 {
 "shinagawaDep": "17:45",
@@ -6658,15 +6550,15 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048461.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048301.html"
 },
 {
 "shinagawaDep": "17:53",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "◆,■",
 "name": "時刻表（停車駅一覧）\n特急ときわ 95号（品川－勝田）",
-"days": "１２月６・１３・２０・２７日・１月１１・１７・２４日・２月７・１４・２１・２８日運転",
+"days": "１２月２７日・１月１１・１７・２４日・２月７・１４・２１・２８日運転",
 "origin": "品川",
 "stops": [
 {
@@ -6736,7 +6628,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/180/182831.html"
+"url": "https://timetables.jreast.co.jp/2701/train/180/181861.html"
 },
 {
 "shinagawaDep": "17:53",
@@ -6916,7 +6808,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077591.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077291.html"
 },
 {
 "shinagawaDep": "18:04",
@@ -7048,7 +6940,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051082.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050902.html"
 },
 {
 "shinagawaDep": "18:15",
@@ -7156,12 +7048,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076181.html"
 },
 {
 "shinagawaDep": "18:24",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -7342,7 +7234,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050341.html"
 },
 {
 "shinagawaDep": "18:33",
@@ -7474,7 +7366,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/051072.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050892.html"
 },
 {
 "shinagawaDep": "18:45",
@@ -7570,12 +7462,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048471.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048311.html"
 },
 {
 "shinagawaDep": "18:54",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -7756,7 +7648,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077651.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077351.html"
 },
 {
 "shinagawaDep": "19:02",
@@ -7846,12 +7738,12 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/107171.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106781.html"
 },
 {
 "shinagawaDep": "19:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 75号（品川－勝田）",
 "days": "土曜・休日運転",
@@ -7930,12 +7822,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076501.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076201.html"
 },
 {
 "shinagawaDep": "19:26",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "土曜・休日運転",
@@ -8116,7 +8008,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077691.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077391.html"
 },
 {
 "shinagawaDep": "19:33",
@@ -8206,7 +8098,7 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/107181.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106791.html"
 },
 {
 "shinagawaDep": "19:45",
@@ -8296,12 +8188,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048481.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048321.html"
 },
 {
 "shinagawaDep": "19:54",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -8422,7 +8314,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077731.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077431.html"
 },
 {
 "shinagawaDep": "20:02",
@@ -8512,7 +8404,7 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/107191.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106801.html"
 },
 {
 "shinagawaDep": "20:15",
@@ -8620,12 +8512,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076511.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076211.html"
 },
 {
 "shinagawaDep": "20:25",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -8746,7 +8638,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077751.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077451.html"
 },
 {
 "shinagawaDep": "20:32",
@@ -8878,7 +8770,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/080/081062.html"
+"url": "https://timetables.jreast.co.jp/2701/train/080/080762.html"
 },
 {
 "shinagawaDep": "20:45",
@@ -8974,12 +8866,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/045/048491.html"
+"url": "https://timetables.jreast.co.jp/2701/train/045/048331.html"
 },
 {
 "shinagawaDep": "20:54",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "土曜・休日運転",
@@ -9100,7 +8992,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077771.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077471.html"
 },
 {
 "shinagawaDep": "21:06",
@@ -9190,12 +9082,12 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106651.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106261.html"
 },
 {
 "shinagawaDep": "21:15",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 79号（品川－勝田）",
 "days": "",
@@ -9286,7 +9178,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050331.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050151.html"
 },
 {
 "shinagawaDep": "21:27",
@@ -9376,12 +9268,12 @@
 "platform": "4"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/090/093731.html"
+"url": "https://timetables.jreast.co.jp/2701/train/090/093391.html"
 },
 {
 "shinagawaDep": "21:39",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -9502,7 +9394,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/077781.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/077481.html"
 },
 {
 "shinagawaDep": "21:45",
@@ -9598,12 +9490,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076521.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076221.html"
 },
 {
 "shinagawaDep": "21:55",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "",
@@ -9784,7 +9676,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/100/101321.html"
+"url": "https://timetables.jreast.co.jp/2701/train/100/100931.html"
 },
 {
 "shinagawaDep": "22:07",
@@ -9874,12 +9766,12 @@
 "platform": "5"
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106681.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106291.html"
 },
 {
 "shinagawaDep": "22:15",
 "type": "特と",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 83号（品川－土浦）",
 "days": "",
@@ -9940,7 +9832,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/075/076531.html"
+"url": "https://timetables.jreast.co.jp/2701/train/075/076231.html"
 },
 {
 "shinagawaDep": "22:26",
@@ -10072,12 +9964,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/105/106692.html"
+"url": "https://timetables.jreast.co.jp/2701/train/105/106302.html"
 },
 {
 "shinagawaDep": "22:36",
 "type": "",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－勝田",
 "days": "",
@@ -10258,12 +10150,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087911.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087571.html"
 },
 {
 "shinagawaDep": "22:45",
 "type": "特と",
-"destMark": "",
+"destMark": "勝",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n特急ときわ 85号（品川－勝田）",
 "days": "",
@@ -10348,12 +10240,12 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/050/050341.html"
+"url": "https://timetables.jreast.co.jp/2701/train/050/050161.html"
 },
 {
 "shinagawaDep": "22:56",
 "type": "",
-"destMark": "土",
+"destMark": "",
 "misc": "",
 "name": "時刻表（停車駅一覧）\n品川－土浦",
 "days": "",
@@ -10474,7 +10366,7 @@
 "platform": null
 }
 ],
-"url": "https://timetables.jreast.co.jp/2612/train/085/087921.html"
+"url": "https://timetables.jreast.co.jp/2701/train/085/087581.html"
 }
 ]
 }
