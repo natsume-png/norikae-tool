@@ -1,14 +1,14 @@
 {
 "meta": {
-"title": "京成押上線 京成立石駅 青砥方面（青砥止まりの電車の青砥着の目安＝立石発+3分）　土曜",
+"title": "京成押上線 京成立石駅 青砥方面（青砥止まりの電車の青砥着の目安＝立石発+3分）　休日",
 "sources": [
 {
 "name": "駅探 京成立石駅 京成押上線 青砥方面",
 "url": "https://ekitan.com/timetable/railway/line-station/258-4/d2",
-"version": "2026-12-26 表示分（土曜ダイヤ）"
+"version": "2027-01-02 表示分（休日ダイヤ）"
 }
 ],
-"imported": "2026-12-25",
+"imported": "2027-01-01",
 "dayKind": "holiday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
@@ -22,7 +22,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2681-505T",
+"tx": "960100-7016-505T",
 "prefix": "",
 "trainNo": "505T"
 },
@@ -32,7 +32,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2683-557K",
+"tx": "960100-7018-557K",
 "prefix": "",
 "trainNo": "557K"
 },
@@ -42,7 +42,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2684-501T",
+"tx": "960100-7019-501T",
 "prefix": "",
 "trainNo": "501T"
 },
@@ -52,7 +52,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2685-509T",
+"tx": "960100-7020-509T",
 "prefix": "",
 "trainNo": "509T"
 },
@@ -62,7 +62,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2687-565K",
+"tx": "960100-7022-565K",
 "prefix": "",
 "trainNo": "565K"
 },
@@ -72,7 +72,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2688-509K",
+"tx": "960100-7023-509K",
 "prefix": "",
 "trainNo": "509K"
 },
@@ -82,7 +82,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2689-529T",
+"tx": "960100-7024-529T",
 "prefix": "",
 "trainNo": "529T"
 },
@@ -92,7 +92,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2690-657K",
+"tx": "960100-7025-657K",
 "prefix": "",
 "trainNo": "657K"
 },
@@ -102,7 +102,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2691-585H",
+"tx": "960100-7026-585H",
 "prefix": "",
 "trainNo": "585H"
 },
@@ -112,7 +112,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2692-511Tb",
+"tx": "960100-7027-511Tb",
 "prefix": "",
 "trainNo": "511Tb"
 },
@@ -122,7 +122,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2694-609K",
+"tx": "960100-7029-609K",
 "prefix": "",
 "trainNo": "609K"
 },
@@ -132,7 +132,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2695-613T",
+"tx": "960100-7030-613T",
 "prefix": "",
 "trainNo": "613T"
 },
@@ -142,7 +142,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2696-605T",
+"tx": "960100-7031-605T",
 "prefix": "",
 "trainNo": "605T"
 },
@@ -152,7 +152,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2697-669K",
+"tx": "960100-7032-669K",
 "prefix": "",
 "trainNo": "669K"
 },
@@ -162,7 +162,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2699-617T",
+"tx": "960100-7034-617T",
 "prefix": "",
 "trainNo": "617T"
 },
@@ -172,7 +172,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2700-561H",
+"tx": "960100-7035-561H",
 "prefix": "",
 "trainNo": "561H"
 },
@@ -182,7 +182,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2701-615H",
+"tx": "960100-7036-615H",
 "prefix": "",
 "trainNo": "615H"
 },
@@ -192,7 +192,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2702-563H",
+"tx": "960100-7037-563H",
 "prefix": "",
 "trainNo": "563H"
 },
@@ -202,7 +202,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2704-755Ka",
+"tx": "960100-7039-755Ka",
 "prefix": "",
 "trainNo": "755Ka"
 },
@@ -212,7 +212,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2705-687H",
+"tx": "960100-7040-687H",
 "prefix": "",
 "trainNo": "687H"
 },
@@ -222,7 +222,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2706-667H",
+"tx": "960100-7041-667H",
 "prefix": "",
 "trainNo": "667H"
 },
@@ -232,7 +232,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2707-727N",
+"tx": "960100-7042-727N",
 "prefix": "",
 "trainNo": "727N"
 },
@@ -242,7 +242,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2709-731T",
+"tx": "960100-7044-731T",
 "prefix": "",
 "trainNo": "731T"
 },
@@ -252,7 +252,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2710-669H",
+"tx": "960100-7045-669H",
 "prefix": "",
 "trainNo": "669H"
 },
@@ -262,7 +262,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2711-727T",
+"tx": "960100-7046-727T",
 "prefix": "",
 "trainNo": "727T"
 },
@@ -272,7 +272,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2713-757K",
+"tx": "960100-7048-757K",
 "prefix": "",
 "trainNo": "757K"
 },
@@ -282,7 +282,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2714-671H",
+"tx": "960100-7049-671H",
 "prefix": "",
 "trainNo": "671H"
 },
@@ -292,7 +292,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2715-729N",
+"tx": "960100-7050-729N",
 "prefix": "",
 "trainNo": "729N"
 },
@@ -302,7 +302,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2716-831N",
+"tx": "960100-7051-831N",
 "prefix": "",
 "trainNo": "831N"
 },
@@ -312,7 +312,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2718-773H",
+"tx": "960100-7053-773H",
 "prefix": "",
 "trainNo": "773H"
 },
@@ -322,7 +322,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2719-823N",
+"tx": "960100-7054-823N",
 "prefix": "",
 "trainNo": "823N"
 },
@@ -332,7 +332,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2721-801T",
+"tx": "960100-7056-801T",
 "prefix": "",
 "trainNo": "801T"
 },
@@ -342,7 +342,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2722-775H",
+"tx": "960100-7057-775H",
 "prefix": "",
 "trainNo": "775H"
 },
@@ -352,7 +352,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2723-805T",
+"tx": "960100-7058-805T",
 "prefix": "",
 "trainNo": "805T"
 },
@@ -362,7 +362,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2725-821T",
+"tx": "960100-7060-821T",
 "prefix": "",
 "trainNo": "821T"
 },
@@ -372,7 +372,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2726-881K",
+"tx": "960100-7061-881K",
 "prefix": "",
 "trainNo": "881K"
 },
@@ -382,7 +382,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2727-777H",
+"tx": "960100-7062-777H",
 "prefix": "",
 "trainNo": "777H"
 },
@@ -392,7 +392,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2728-803T",
+"tx": "960100-7063-803T",
 "prefix": "",
 "trainNo": "803T"
 },
@@ -402,7 +402,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2729-967Ka",
+"tx": "960100-7064-967Ka",
 "prefix": "",
 "trainNo": "967Ka"
 },
@@ -412,7 +412,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2731-821N",
+"tx": "960100-7066-821N",
 "prefix": "",
 "trainNo": "821N"
 },
@@ -422,7 +422,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2732-969K",
+"tx": "960100-7067-969K",
 "prefix": "",
 "trainNo": "969K"
 },
@@ -432,7 +432,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2733-857H",
+"tx": "960100-7068-857H",
 "prefix": "",
 "trainNo": "857H"
 },
@@ -442,7 +442,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2734-933N",
+"tx": "960100-7069-933N",
 "prefix": "",
 "trainNo": "933N"
 },
@@ -452,7 +452,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2735-911T",
+"tx": "960100-7070-911T",
 "prefix": "",
 "trainNo": "911T"
 },
@@ -462,7 +462,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2737-881H",
+"tx": "960100-7072-881H",
 "prefix": "",
 "trainNo": "881H"
 },
@@ -472,7 +472,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2739-907Tb",
+"tx": "960100-7074-907Tb",
 "prefix": "",
 "trainNo": "907Tb"
 },
@@ -482,7 +482,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2741-883H",
+"tx": "960100-7076-883H",
 "prefix": "",
 "trainNo": "883H"
 },
@@ -492,7 +492,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2743-1039N",
+"tx": "960100-7078-1039N",
 "prefix": "",
 "trainNo": "1039N"
 },
@@ -502,7 +502,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2745-985H",
+"tx": "960100-7080-985H",
 "prefix": "",
 "trainNo": "985H"
 },
@@ -512,7 +512,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2747-1085K",
+"tx": "960100-7082-1085K",
 "prefix": "",
 "trainNo": "1085K"
 },
@@ -522,7 +522,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2749-961H",
+"tx": "960100-7084-961H",
 "prefix": "",
 "trainNo": "961H"
 },
@@ -532,7 +532,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2751-1083Kb",
+"tx": "960100-7086-1083Kb",
 "prefix": "",
 "trainNo": "1083Kb"
 },
@@ -542,7 +542,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2753-1051H",
+"tx": "960100-7088-1051H",
 "prefix": "",
 "trainNo": "1051H"
 },
@@ -552,7 +552,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2755-1109T",
+"tx": "960100-7090-1109T",
 "prefix": "",
 "trainNo": "1109T"
 },
@@ -562,7 +562,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2757-1067H",
+"tx": "960100-7092-1067H",
 "prefix": "",
 "trainNo": "1067H"
 },
@@ -572,7 +572,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2759-1123N",
+"tx": "960100-7094-1123N",
 "prefix": "",
 "trainNo": "1123N"
 },
@@ -582,7 +582,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2761-1055H",
+"tx": "960100-7096-1055H",
 "prefix": "",
 "trainNo": "1055H"
 },
@@ -592,7 +592,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2763-1135Nb",
+"tx": "960100-7098-1135Nb",
 "prefix": "",
 "trainNo": "1135Nb"
 },
@@ -602,7 +602,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2765-1037T",
+"tx": "960100-7100-1037T",
 "prefix": "",
 "trainNo": "1037T"
 },
@@ -612,7 +612,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2767-1225N",
+"tx": "960100-7102-1225N",
 "prefix": "",
 "trainNo": "1225N"
 },
@@ -622,7 +622,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2769-1125H",
+"tx": "960100-7104-1125H",
 "prefix": "",
 "trainNo": "1125H"
 },
@@ -632,7 +632,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2771-1221N",
+"tx": "960100-7106-1221N",
 "prefix": "",
 "trainNo": "1221N"
 },
@@ -642,7 +642,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2773-1175H",
+"tx": "960100-7108-1175H",
 "prefix": "",
 "trainNo": "1175H"
 },
@@ -652,7 +652,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2775-1233N",
+"tx": "960100-7110-1233N",
 "prefix": "",
 "trainNo": "1233N"
 },
@@ -662,7 +662,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2777-1115H",
+"tx": "960100-7112-1115H",
 "prefix": "",
 "trainNo": "1115H"
 },
@@ -672,7 +672,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2779-1327N",
+"tx": "960100-7114-1327N",
 "prefix": "",
 "trainNo": "1327N"
 },
@@ -682,7 +682,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2781-1277H",
+"tx": "960100-7116-1277H",
 "prefix": "",
 "trainNo": "1277H"
 },
@@ -692,7 +692,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2783-1337N",
+"tx": "960100-7118-1337N",
 "prefix": "",
 "trainNo": "1337N"
 },
@@ -702,7 +702,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2785-1257H",
+"tx": "960100-7120-1257H",
 "prefix": "",
 "trainNo": "1257H"
 },
@@ -712,7 +712,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2787-1385K",
+"tx": "960100-7122-1385K",
 "prefix": "",
 "trainNo": "1385K"
 },
@@ -722,7 +722,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2789-1281H",
+"tx": "960100-7124-1281H",
 "prefix": "",
 "trainNo": "1281H"
 },
@@ -732,7 +732,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2791-1431N",
+"tx": "960100-7126-1431N",
 "prefix": "",
 "trainNo": "1431N"
 },
@@ -742,7 +742,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2793-1383H",
+"tx": "960100-7128-1383H",
 "prefix": "",
 "trainNo": "1383H"
 },
@@ -752,7 +752,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2795-1439N",
+"tx": "960100-7130-1439N",
 "prefix": "",
 "trainNo": "1439N"
 },
@@ -762,7 +762,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2797-1385H",
+"tx": "960100-7132-1385H",
 "prefix": "",
 "trainNo": "1385H"
 },
@@ -772,7 +772,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2799-1407Tb",
+"tx": "960100-7134-1407Tb",
 "prefix": "",
 "trainNo": "1407Tb"
 },
@@ -782,7 +782,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2801-1361H",
+"tx": "960100-7136-1361H",
 "prefix": "",
 "trainNo": "1361H"
 },
@@ -792,7 +792,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2803-1535N",
+"tx": "960100-7138-1535N",
 "prefix": "",
 "trainNo": "1535N"
 },
@@ -802,7 +802,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2805-1451H",
+"tx": "960100-7140-1451H",
 "prefix": "",
 "trainNo": "1451H"
 },
@@ -812,7 +812,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2807-1525N",
+"tx": "960100-7142-1525N",
 "prefix": "",
 "trainNo": "1525N"
 },
@@ -822,7 +822,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2809-1467H",
+"tx": "960100-7144-1467H",
 "prefix": "",
 "trainNo": "1467H"
 },
@@ -832,7 +832,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2811-1523Nb",
+"tx": "960100-7146-1523Nb",
 "prefix": "",
 "trainNo": "1523Nb"
 },
@@ -842,7 +842,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2813-1455H",
+"tx": "960100-7148-1455H",
 "prefix": "",
 "trainNo": "1455H"
 },
@@ -852,7 +852,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2815-1683K",
+"tx": "960100-7150-1683K",
 "prefix": "",
 "trainNo": "1683K"
 },
@@ -862,7 +862,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2817-1537T",
+"tx": "960100-7152-1537T",
 "prefix": "",
 "trainNo": "1537T"
 },
@@ -872,7 +872,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2819-1627N",
+"tx": "960100-7154-1627N",
 "prefix": "",
 "trainNo": "1627N"
 },
@@ -882,7 +882,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2821-1525H",
+"tx": "960100-7156-1525H",
 "prefix": "",
 "trainNo": "1525H"
 },
@@ -892,7 +892,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2823-1637N",
+"tx": "960100-7158-1637N",
 "prefix": "",
 "trainNo": "1637N"
 },
@@ -902,7 +902,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2825-1575H",
+"tx": "960100-7160-1575H",
 "prefix": "",
 "trainNo": "1575H"
 },
@@ -912,7 +912,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2827-1725T",
+"tx": "960100-7162-1725T",
 "prefix": "",
 "trainNo": "1725T"
 },
@@ -922,7 +922,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2829-1615H",
+"tx": "960100-7164-1615H",
 "prefix": "",
 "trainNo": "1615H"
 },
@@ -932,7 +932,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2831-1721N",
+"tx": "960100-7166-1721N",
 "prefix": "",
 "trainNo": "1721N"
 },
@@ -942,7 +942,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2833-1677H",
+"tx": "960100-7168-1677H",
 "prefix": "",
 "trainNo": "1677H"
 },
@@ -952,7 +952,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2835-1733Nb",
+"tx": "960100-7170-1733Nb",
 "prefix": "",
 "trainNo": "1733Nb"
 },
@@ -962,7 +962,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2837-1657H",
+"tx": "960100-7172-1657H",
 "prefix": "",
 "trainNo": "1657H"
 },
@@ -972,7 +972,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2839-1839N",
+"tx": "960100-7174-1839N",
 "prefix": "",
 "trainNo": "1839N"
 },
@@ -982,7 +982,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2841-1781H",
+"tx": "960100-7176-1781H",
 "prefix": "",
 "trainNo": "1781H"
 },
@@ -992,7 +992,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2843-1827T",
+"tx": "960100-7178-1827T",
 "prefix": "",
 "trainNo": "1827T"
 },
@@ -1002,7 +1002,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2845-1783H",
+"tx": "960100-7180-1783H",
 "prefix": "",
 "trainNo": "1783H"
 },
@@ -1012,7 +1012,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2847-1823Tb",
+"tx": "960100-7182-1823Tb",
 "prefix": "",
 "trainNo": "1823Tb"
 },
@@ -1022,7 +1022,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2849-1785H",
+"tx": "960100-7184-1785H",
 "prefix": "",
 "trainNo": "1785H"
 },
@@ -1032,7 +1032,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2851-1931N",
+"tx": "960100-7186-1931N",
 "prefix": "",
 "trainNo": "1931N"
 },
@@ -1042,7 +1042,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2853-1861H",
+"tx": "960100-7188-1861H",
 "prefix": "",
 "trainNo": "1861H"
 },
@@ -1052,7 +1052,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2855-1985K",
+"tx": "960100-7190-1985K",
 "prefix": "",
 "trainNo": "1985K"
 },
@@ -1062,7 +1062,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2857-1865H",
+"tx": "960100-7192-1865H",
 "prefix": "",
 "trainNo": "1865H"
 },
@@ -1072,7 +1072,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2859-1913Tb",
+"tx": "960100-7194-1913Tb",
 "prefix": "",
 "trainNo": "1913Tb"
 },
@@ -1082,7 +1082,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2861-1831H",
+"tx": "960100-7196-1831H",
 "prefix": "",
 "trainNo": "1831H"
 },
@@ -1092,7 +1092,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2862-1977H",
+"tx": "960100-7197-1977H",
 "prefix": "",
 "trainNo": "1977H"
 },
@@ -1102,7 +1102,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2864-2079K",
+"tx": "960100-7199-2079K",
 "prefix": "",
 "trainNo": "2079K"
 },
@@ -1112,7 +1112,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2865-1929H",
+"tx": "960100-7200-1929H",
 "prefix": "",
 "trainNo": "1929H"
 },
@@ -1122,7 +1122,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2866-2001T",
+"tx": "960100-7201-2001T",
 "prefix": "",
 "trainNo": "2001T"
 },
@@ -1132,7 +1132,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2867-2025N",
+"tx": "960100-7202-2025N",
 "prefix": "",
 "trainNo": "2025N"
 },
@@ -1142,7 +1142,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2869-1937T",
+"tx": "960100-7204-1937T",
 "prefix": "",
 "trainNo": "1937T"
 },
@@ -1152,7 +1152,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2870-2035N",
+"tx": "960100-7205-2035N",
 "prefix": "",
 "trainNo": "2035N"
 },
@@ -1162,7 +1162,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2871-2023Nb",
+"tx": "960100-7206-2023Nb",
 "prefix": "",
 "trainNo": "2023Nb"
 },
@@ -1172,7 +1172,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2872-2067K",
+"tx": "960100-7207-2067K",
 "prefix": "",
 "trainNo": "2067K"
 },
@@ -1182,7 +1182,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2873-2029N",
+"tx": "960100-7208-2029N",
 "prefix": "",
 "trainNo": "2029N"
 },
@@ -1192,7 +1192,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2875-2151K",
+"tx": "960100-7210-2151K",
 "prefix": "",
 "trainNo": "2151K"
 },
@@ -1202,7 +1202,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2876-2133N",
+"tx": "960100-7211-2133N",
 "prefix": "",
 "trainNo": "2133N"
 },
@@ -1212,7 +1212,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2877-2023H",
+"tx": "960100-7212-2023H",
 "prefix": "",
 "trainNo": "2023H"
 },
@@ -1222,7 +1222,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2878-2121T",
+"tx": "960100-7213-2121T",
 "prefix": "",
 "trainNo": "2121T"
 },
@@ -1232,7 +1232,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2879-2165H",
+"tx": "960100-7214-2165H",
 "prefix": "",
 "trainNo": "2165H"
 },
@@ -1242,7 +1242,7 @@
 "typeNote": "",
 "dest": "印西牧の原",
 "start": false,
-"tx": "960100-2880-2127N",
+"tx": "960100-7215-2127N",
 "prefix": "",
 "trainNo": "2127N"
 },
@@ -1252,7 +1252,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2882-2285K",
+"tx": "960100-7217-2285K",
 "prefix": "",
 "trainNo": "2285K"
 },
@@ -1262,7 +1262,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2883-2239N",
+"tx": "960100-7218-2239N",
 "prefix": "",
 "trainNo": "2239N"
 },
@@ -1272,7 +1272,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2884-2235T",
+"tx": "960100-7219-2235T",
 "prefix": "",
 "trainNo": "2235T"
 },
@@ -1282,7 +1282,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2885-2211K",
+"tx": "960100-7220-2211K",
 "prefix": "",
 "trainNo": "2211K"
 },
@@ -1292,7 +1292,7 @@
 "typeNote": "",
 "dest": "青砥",
 "start": false,
-"tx": "960100-2886-2201T",
+"tx": "960100-7221-2201T",
 "prefix": "",
 "trainNo": "2201T"
 },
@@ -1302,7 +1302,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2887-2231N",
+"tx": "960100-7222-2231N",
 "prefix": "",
 "trainNo": "2231N"
 },
@@ -1312,7 +1312,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2888-2189K",
+"tx": "960100-7223-2189K",
 "prefix": "",
 "trainNo": "2189K"
 },
@@ -1322,7 +1322,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2889-2353K",
+"tx": "960100-7224-2353K",
 "prefix": "",
 "trainNo": "2353K"
 },
@@ -1332,7 +1332,7 @@
 "typeNote": "",
 "dest": "印旛日本医大",
 "start": false,
-"tx": "960100-2890-2335N",
+"tx": "960100-7225-2335N",
 "prefix": "",
 "trainNo": "2335N"
 },
@@ -1342,7 +1342,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2891-2387K",
+"tx": "960100-7226-2387K",
 "prefix": "",
 "trainNo": "2387K"
 },
@@ -1352,7 +1352,7 @@
 "typeNote": "",
 "dest": "京成高砂",
 "start": false,
-"tx": "960100-2892-2325N",
+"tx": "960100-7227-2325N",
 "prefix": "",
 "trainNo": "2325N"
 }

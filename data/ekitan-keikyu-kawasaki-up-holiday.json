@@ -1,14 +1,14 @@
 {
 "meta": {
-"title": "京急本線 京急川崎駅 泉岳寺方面（上り。都営浅草線・京成線直通で青砥へ）　土曜",
+"title": "京急本線 京急川崎駅 泉岳寺方面（上り。都営浅草線・京成線直通で青砥へ）　休日",
 "sources": [
 {
 "name": "駅探 京急川崎駅 京急本線 泉岳寺方面",
 "url": "https://ekitan.com/timetable/railway/line-station/250-14/d1",
-"version": "2026-12-26 表示分（土曜ダイヤ）"
+"version": "2027-01-02 表示分（休日ダイヤ）"
 }
 ],
-"imported": "2026-12-25",
+"imported": "2027-01-01",
 "dayKind": "holiday",
 "note": "time は発車時刻。start=true はこの駅が始発。prefix は駅探の列車IDの英字（千代田線 綾瀬：A=JRから直通。空=メトロ線内始発）。trainNo は列車番号。typeNote は種別の補足（例: 都営浅草線内通過）。"
 },
